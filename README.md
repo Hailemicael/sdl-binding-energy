@@ -1,8 +1,8 @@
 # Few-Label Binding-Energy Prediction with Protein Language Models
 
 From SKEMPI to SARS-CoV-2 peptides.
-Statistical Deep Learning course project, Department of Applied Engineering
-Technology, North Carolina A&T State University.
+Statistical Deep Learning course project, Department of Computer Science,
+North Carolina A&T State University.
 
 **Paper:** [`report/paper_cvpr.pdf`](report/paper_cvpr.pdf) (CVPR 2017 format).
 
