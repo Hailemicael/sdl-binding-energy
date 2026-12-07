@@ -185,11 +185,11 @@ For two sequences $a,b$ in the same group we predict $y_b-y_a$. We use four metr
 \begin{itemize}
 \item \textbf{Pair Spearman $\rho$ (main metric).} The rank correlation between
 predicted and true differences, $\rho=\mathrm{Spearman}\big(\hat f(a,b),\,y_b-y_a\big)$,
-over all test pairs pooled over the test complexes.
-\item \textbf{Per-complex Spearman.} The same correlation inside each test complex,
-averaged (meta-learning).
-\item \textbf{RMSE.} $\sqrt{\frac{1}{n}\sum_i(\hat y_i-y_i)^2}$ in kcal/mol, on hBD-2,
-against the ``predict the training mean'' baseline.
+over all test pairs pooled over the test complexes (averaged per complex in the
+meta-learning tables).
+\item \textbf{MAE and RMSE.} $\frac1n\sum_i|\hat y_i-y_i|$ and $\sqrt{\frac1n\sum_i(\hat y_i-y_i)^2}$
+in kcal/mol, on pair differences (SKEMPI) and on energies (hBD-2, against the
+``predict the training mean'' baseline); MAE is in Table~\ref{tab:mae}.
 \item \textbf{Out-of-fold $\rho$.} Repeated five-fold Spearman on hBD-2, with a bootstrap 95\% interval.
 \end{itemize}
 We give mean $\pm$ SD over seeds and use paired Wilcoxon signed-rank tests, with each
@@ -485,13 +485,11 @@ reliable gain. Applied to SARS-CoV-2 peptide energies from MM-GBSA, the same too
 only $\rho\approx0.1$; a size-matched control and a reliability analysis show that
 label noise is the main limit.
 
-\textbf{Lessons.} Run a size-matched control early, estimate reliability from replicates
-before comparing models, and use the right unit of replication for tests.
+\textbf{Lessons.} Run a size-matched control early and estimate label reliability from replicates first.
 \textbf{Future work.} (i) Replicate the strongest hBD-2 binders and re-estimate the
 ceiling. (ii) Use MM-GBSA energy components as a real cheap fidelity. (iii) Model the
 time series of each trajectory. (iv) Add structure-aware encoders and larger SKEMPI
-seed counts. \textbf{Applications.} The workflow applies to any model trained on
-single-run simulation labels, such as docking scores.
+seed counts. 
 
 \noindent\textbf{Reproducibility and acknowledgements.} Tables and figures come from stored run outputs; code is at
 \url{https://github.com/Hailemicael/sdl-binding-energy}. This is
@@ -612,6 +610,23 @@ expected noise. All have one run. Full list: \texttt{results/resimulate\_priorit
 
 \section{Additional SKEMPI Results}
 \label{app:skempi}
+
+\begin{table}[H]
+\caption{SKEMPI pair MAE and RMSE in kcal/mol on held-out complexes (lower is better),
+mean $\pm$ SD over three seeds. Same runs as Table~\ref{tab:methods}.}\label{tab:mae}
+\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{MAE} & \multicolumn{3}{c}{RMSE}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Budget & ESM-2 & LSTM & GRU & ESM-2 & LSTM & GRU\\
+\midrule
+$k=3$ & $\mathbf{2.00}\pm.63$ & $2.49\pm.37$ & $2.45\pm.27$ & $\mathbf{2.74}\pm.73$ & $3.35\pm.36$ & $3.26\pm.28$\\
+$k=8$ & $1.87\pm.67$ & $2.08\pm.39$ & $\mathbf{1.79}\pm.56$ & $2.54\pm.79$ & $2.79\pm.39$ & $\mathbf{2.40}\pm.65$\\
+all labels & $\mathbf{1.56}\pm.45$ & $1.64\pm.30$ & $1.69\pm.41$ & $\mathbf{2.11}\pm.48$ & $2.21\pm.28$ & $2.27\pm.43$\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{table}[H]
 \caption{Reptile and MAML on SKEMPI test complexes. Cell values are mean per-complex
