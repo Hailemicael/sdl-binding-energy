@@ -1,0 +1,23 @@
+stage=skempi esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=0.0 seed=6
+  rows 4692  groups 154  train 3373 (labelled 3373) val 545 test 774
+  pairs train 60000 val 3000 test 8000  triples 40000
+  ep0 sup=5.754 con=0.000 val_group_rho=+0.055 val_pair_rho=+0.093 (75s)
+  ep1 sup=3.548 con=0.000 val_group_rho=-0.053 val_pair_rho=+0.049 (146s)
+  ep2 sup=2.597 con=0.000 val_group_rho=+0.016 val_pair_rho=+0.126 (217s)
+  ep3 sup=1.662 con=0.000 val_group_rho=+0.033 val_pair_rho=+0.095 (288s)
+  early stop at ep3 (best ep0)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:418: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+
+TEST {
+  "test_pair_spearman": 0.7272206239876117,
+  "test_pair_rmse": 2.1736873696223467,
+  "test_pair_mae": 1.6767806675563495,
+  "test_group_spearman_mean": 0.03181931514778796,
+  "test_group_spearman_median": -0.03571428571428572,
+  "test_n_groups_scored": 25,
+  "test_loop_violation": 0.5106350779533386,
+  "test_pred_sd": 3.235142230987549,
+  "test_norm_loop_violation": 0.15784007054226604
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi_stage1_extra/result_antisym_lam0.0_all_seed6.json  (6.8 min)

@@ -1,0 +1,24 @@
+stage=hbd2 esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=0.0 seed=9
+  rows 281  groups 1  train 183 (labelled 183) val 42 test 56
+  pairs train 16653 val 861 test 1540  triples 40000
+  ep0 sup=285.939 con=0.000 val_group_rho=+0.055 val_pair_rho=+0.055 (4s)
+  ep1 sup=174.048 con=0.000 val_group_rho=+0.324 val_pair_rho=+0.324 (8s)
+  ep2 sup=101.327 con=0.000 val_group_rho=+0.146 val_pair_rho=+0.146 (12s)
+  ep3 sup=45.593 con=0.000 val_group_rho=+0.125 val_pair_rho=+0.125 (17s)
+  ep4 sup=23.388 con=0.000 val_group_rho=+0.168 val_pair_rho=+0.168 (22s)
+  early stop at ep4 (best ep1)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:418: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+
+TEST {
+  "test_pair_spearman": -0.05269714880339075,
+  "test_pair_rmse": 19.738997212604097,
+  "test_pair_mae": 15.516929700876211,
+  "test_group_spearman_mean": -0.05269714880339075,
+  "test_group_spearman_median": -0.05269714880339075,
+  "test_n_groups_scored": 1,
+  "test_loop_violation": 2.2444708347320557,
+  "test_pred_sd": 8.37285041809082,
+  "test_norm_loop_violation": 0.2680653209667444
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_hbd2_direct/result_antisym_lam0.0_all_seed9.json  (0.4 min)

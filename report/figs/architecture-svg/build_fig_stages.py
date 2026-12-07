@@ -151,8 +151,8 @@ add(f'<rect x="{xr(0.44):.1f}" y="{TOP}" width="{xr(0.71)-xr(0.44):.1f}" height=
 txt((xr(0.44)+xr(0.71))/2, 292, "attainable", 16, fill=ORANGE, style="italic")
 add(f'<path d="M{xr(0):.1f},{TOP} L{xr(0):.1f},{BOT}" stroke="{MID}" stroke-width="1.6" stroke-dasharray="5 4"/>')
 for name, val, sd, fill, y in (("SKEMPI 2.0", 0.327, 0.225, NAVY, 336),
-                               ("hBD-2, two-stage", 0.053, None, "#ffffff", 392),
-                               ("hBD-2, direct", 0.095, None, "#ffffff", 436)):
+                               ("hBD-2, two-stage", 0.036, None, "#ffffff", 392),
+                               ("hBD-2, direct", 0.048, None, "#ffffff", 436)):
     txt(PX0 - 8, y + 6, name, 17, anchor="end", fill=MID)
     if sd:
         add(f'<path d="M{xr(val-sd):.1f},{y} L{xr(val+sd):.1f},{y}" stroke="{INK}" stroke-width="2"/>')

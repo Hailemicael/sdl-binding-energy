@@ -62,7 +62,7 @@ def lora(dn):
 ms = ["Ridge", "GP", "LoRA", "Fine-tune"]
 h = {"Ridge": (gp_h["esm2_t12_35M_UR50D|ridge"]["pair_spearman"]["mean"], gp_h["esm2_t12_35M_UR50D|ridge"]["pair_spearman"]["sd"]),
      "GP": (gp_h["esm2_t12_35M_UR50D|gp_white"]["pair_spearman"]["mean"], gp_h["esm2_t12_35M_UR50D|gp_white"]["pair_spearman"]["sd"]),
-     "LoRA": lora("lora_hbd2"), "Fine-tune": (0.095, 0.05)}
+     "LoRA": lora("lora_hbd2"), "Fine-tune": lora("ft_hbd2_direct")}
 s183 = {"Ridge": (gp_s["budget183|ridge"]["pair_spearman"]["mean"], gp_s["budget183|ridge"]["pair_spearman"]["sd"]),
         "GP": (gp_s["budget183|gp_white"]["pair_spearman"]["mean"], gp_s["budget183|gp_white"]["pair_spearman"]["sd"]),
         "LoRA": lora("lora_skempi_n183"), "Fine-tune": (np.nan, 0)}

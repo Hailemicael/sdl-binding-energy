@@ -2477,11 +2477,11 @@
 <circle cx="1018.6" cy="336" r="7" fill="#2E5F8A" stroke="#111111" stroke-width="2"/>
 <text x="1018.575" y="320" font-size="15" text-anchor="middle" fill="#4a4f55" font-weight="normal" font-style="normal">+0.327</text>
 <text x="892" y="398" font-size="17" text-anchor="end" fill="#4a4f55" font-weight="normal" font-style="normal">hBD-2, two-stage</text>
-<circle cx="956.9" cy="392" r="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
-<text x="969.925" y="397" font-size="15" text-anchor="start" fill="#4a4f55" font-weight="normal" font-style="normal">+0.053</text>
+<circle cx="953.1" cy="392" r="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="966.1" y="397" font-size="15" text-anchor="start" fill="#4a4f55" font-weight="normal" font-style="normal">+0.036</text>
 <text x="892" y="442" font-size="17" text-anchor="end" fill="#4a4f55" font-weight="normal" font-style="normal">hBD-2, direct</text>
-<circle cx="966.4" cy="436" r="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
-<text x="979.375" y="441" font-size="15" text-anchor="start" fill="#4a4f55" font-weight="normal" font-style="normal">+0.095</text>
+<circle cx="955.8" cy="436" r="7" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="968.8" y="441" font-size="15" text-anchor="start" fill="#4a4f55" font-weight="normal" font-style="normal">+0.048</text>
 <path d="M900,470 L1170,470" stroke="#111111" stroke-width="2"/>
 <path d="M900.0,470 L900.0,476" stroke="#111111" stroke-width="2"/>
 <text x="900.0" y="494" font-size="15" text-anchor="middle" fill="#111111" font-weight="normal" font-style="normal">−0.2</text>

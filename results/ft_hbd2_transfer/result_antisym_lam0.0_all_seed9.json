@@ -1,0 +1,81 @@
+{
+  "result": {
+    "stage": "hbd2",
+    "esm": "facebook/esm2_t12_35M_UR50D",
+    "arch": "antisym",
+    "lam": 0.0,
+    "seed": 9,
+    "n_labels": 183,
+    "best_epoch": 1,
+    "val_score": 0.1006185704274331,
+    "n_test_pairs": 1540,
+    "n_test_groups": 1,
+    "test_pair_spearman": 0.05988698829339847,
+    "test_pair_rmse": 19.649164762983574,
+    "test_pair_mae": 15.72011680959649,
+    "test_group_spearman_mean": 0.05988698829339847,
+    "test_group_spearman_median": 0.05988698829339847,
+    "test_n_groups_scored": 1,
+    "test_loop_violation": 3.437573194503784,
+    "test_pred_sd": 10.35647964477539,
+    "test_norm_loop_violation": 0.3319248733557799,
+    "minutes": 0.4
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "sup": 291.4902481842041,
+      "con": 0.0,
+      "pair_spearman": -0.22699394187682398,
+      "pair_rmse": 17.970466032751997,
+      "pair_mae": 14.594678026187157,
+      "group_spearman_mean": -0.22699394187682398,
+      "group_spearman_median": -0.22699394187682398,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 1,
+      "sup": 188.91858325958253,
+      "con": 0.0,
+      "pair_spearman": 0.1006185704274331,
+      "pair_rmse": 17.72469949189908,
+      "pair_mae": 14.34702270816843,
+      "group_spearman_mean": 0.1006185704274331,
+      "group_spearman_median": 0.1006185704274331,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 2,
+      "sup": 117.62289583206177,
+      "con": 0.0,
+      "pair_spearman": 0.029574711310292514,
+      "pair_rmse": 18.601692986436852,
+      "pair_mae": 15.129398434923639,
+      "group_spearman_mean": 0.029574711310292514,
+      "group_spearman_median": 0.029574711310292514,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 3,
+      "sup": 56.62694316864014,
+      "con": 0.0,
+      "pair_spearman": 0.02371871843212247,
+      "pair_rmse": 19.86954083424955,
+      "pair_mae": 16.144282007760147,
+      "group_spearman_mean": 0.02371871843212247,
+      "group_spearman_median": 0.02371871843212247,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 4,
+      "sup": 24.514813446998595,
+      "con": 0.0,
+      "pair_spearman": 0.03520878151985487,
+      "pair_rmse": 21.544409549465136,
+      "pair_mae": 17.56284685458317,
+      "group_spearman_mean": 0.03520878151985487,
+      "group_spearman_median": 0.03520878151985487,
+      "n_groups_scored": 1
+    }
+  ]
+}

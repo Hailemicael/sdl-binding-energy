@@ -210,15 +210,16 @@ def table_stage2():
             with open(f) as fh:
                 v.append(json.load(fh)["result"][METRIC])
         rows.append((label, v))
-    lines = [r"\begin{tabular}{lcccc}", r"\toprule",
-             r"Initialisation & seed 0 & seed 1 & seed 2 & Mean \\",
-             r"\midrule"]
+    n = max(len(v) for _, v in rows)
+    lines = [r"\begin{tabular}{l" + "c" * n + r"cc}", r"\toprule",
+             "Initialisation & " + " & ".join(str(i) for i in range(n)) +
+             r" & Mean & SD \\", r"\midrule"]
     for label, v in rows:
         if not v:
             continue
         lines.append(label + " & " +
-                     " & ".join(f"${x:+.3f}$" for x in v) +
-                     f" & ${np.mean(v):+.3f}$ \\\\")
+                     " & ".join(f"${x:+.2f}$" for x in v) +
+                     f" & ${np.mean(v):+.3f}$ & ${np.std(v):.3f}$ \\\\")
     lines += [r"\bottomrule", r"\end{tabular}"]
     write("stage2.tex", "\n".join(lines) + "\n")
 

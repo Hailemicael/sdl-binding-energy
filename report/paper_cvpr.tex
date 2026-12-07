@@ -356,8 +356,8 @@ Method & (183) & (183) & (all)\\
 Ridge & $+0.10\pm.08$ & $+0.17\pm.17$ & $+0.38\pm.24$\\
 GP & $+0.09\pm.10$ & $+0.27\pm.16$ & $\mathbf{+0.46}\pm.27$\\
 LoRA (rank 8) & $+0.08\pm.11$ & $+0.27\pm.26$ & $+0.30\pm.37$\\
-Fine-tune ESM-2 & $+0.10\pm.05$ & -- & $+0.37\pm.34$\\
-Two-stage transfer & $+0.05\pm.09$ & -- & --\\
+Fine-tune ESM-2 & $+0.05\pm.08$ & -- & $+0.37\pm.34$\\
+Two-stage transfer & $+0.04\pm.09$ & -- & --\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -377,7 +377,7 @@ times as much. Data size matters on clean data (Fig.~\ref{fig:curve}), but it is
 main limit here. Predicting the training mean gives MAE $9.8$ and RMSE $12.4$ kcal/mol on
 hBD-2, and ridge gives $9.9$ and $12.6$ (Table~\ref{tab:hmae}), so no model beats a constant. Five-fold out-of-fold
 $\rho$ over all 281 peptides lies between $-0.09$ and $+0.10$. Transfer from SKEMPI is no
-better than starting from ESM-2 ($0.05$ against $0.10$).
+better than starting from ESM-2 ($0.04$ against $0.05$ over 10 seeds).
 
 \subsection{How reliable are the labels?}
 
@@ -559,8 +559,8 @@ $\sigma_{\rm between}=12.01$. $R=1$ is the present data.}\label{tab:ceiling}
 \begin{table}[H]
 \caption{hBD-2 error in kcal/mol (lower is better), mean $\pm$ SD. ``Pair'' is the error on
 predicted versus true energy differences over 8{,}000 test pairs; ``sequence'' is the error
-on the 56 test energies. Frozen-embedding rows: 10 splits; fine-tuned rows: 3 seeds (0--2), pair
-error only, to be compared with the training mean on the same three splits. Predicting the training mean (a difference of zero) is not beaten by any model.}
+on the 56 test energies. All rows use the same 10 splits; fine-tuned rows report pair error only.
+The fine-tuned models are worse than the training mean on 9 of 10 splits. Predicting the training mean (a difference of zero) is not beaten by any model.}
 \label{tab:hmae}
 \centering\footnotesize\setlength{\tabcolsep}{5pt}
 \begin{tabular}{@{}lcccc@{}}
@@ -570,9 +570,8 @@ error only, to be compared with the training mean on the same three splits. Pred
 Training mean & $\mathbf{14.00}\pm.97$ & $\mathbf{17.58}\pm1.29$ & $\mathbf{9.78}\pm.67$ & $\mathbf{12.40}\pm.87$\\
 Ridge & $14.33\pm.96$ & $17.94\pm1.25$ & $9.94\pm.65$ & $12.64\pm.83$\\
 GP (learned noise) & $14.01\pm.99$ & $17.58\pm1.29$ & $9.79\pm.68$ & $12.40\pm.87$\\
-Training mean, seeds 0--2 & $13.18\pm.82$ & $16.43\pm.99$ & -- & --\\
-Fine-tuned ESM-2 & $14.60\pm1.03$ & $18.07\pm1.10$ & -- & --\\
-Two-stage transfer & $14.90\pm1.53$ & $18.43\pm1.91$ & -- & --\\
+Fine-tuned ESM-2 & $15.33\pm1.46$ & $19.12\pm1.79$ & -- & --\\
+Two-stage transfer & $15.79\pm2.04$ & $19.67\pm2.46$ & -- & --\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -605,10 +604,12 @@ mean gives RMSE 12.4, which no model beats.}
 \centering\small\input{tables/app_lora}
 \end{table}
 \begin{table}[H]
-\caption{hBD-2: two-stage (SKEMPI $\to$ hBD-2) and direct fine-tuning, per seed.}\label{tab:stage2}
-\centering\small\setlength{\tabcolsep}{6pt}\input{tables/stage2}
+\caption{hBD-2 pair $\rho$: two-stage (SKEMPI $\to$ hBD-2) and direct fine-tuning, per
+seed (0--9), with mean and SD.}\label{tab:stage2}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\resizebox{\columnwidth}{!}{\input{tables/stage2}}
 \end{table}
-LoRA's seed spread is wide on every dataset (hBD-2: $-0.10$ to $+0.23$), and the best epoch
+Fine-tuning picks epoch 0 or 1 as best in 16 of the 20 runs, so validation prefers an
+almost untrained encoder, another sign that the labels are fit noise. LoRA's seed spread is wide on every dataset (hBD-2: $-0.10$ to $+0.23$), and the best epoch
 is often one of the first, a sign of fitting noise early. Reptile on hBD-2 is a single group,
 so each cell is one task and six numbers decide everything (Reptile + adapt $+0.15$ and $+0.11$
 at $k=3$ and $8$ against $+0.15$ and $+0.10$ for fine-tuned + adapt); we draw no conclusion.

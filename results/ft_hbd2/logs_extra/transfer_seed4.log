@@ -1,0 +1,29 @@
+stage=hbd2 esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=0.0 seed=4
+  rows 281  groups 1  train 183 (labelled 183) val 42 test 56
+  pairs train 16653 val 861 test 1540  triples 40000
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:335: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(a.init, map_location=dev)
+  initialised from /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi_stage1_extra/best_antisym_lam0.0_all_seed4.pt (<All keys matched successfully>)
+  ep0 sup=283.224 con=0.000 val_group_rho=+0.069 val_pair_rho=+0.069 (4s)
+  ep1 sup=159.851 con=0.000 val_group_rho=+0.105 val_pair_rho=+0.105 (9s)
+  ep2 sup=84.151 con=0.000 val_group_rho=+0.166 val_pair_rho=+0.166 (14s)
+  ep3 sup=35.226 con=0.000 val_group_rho=+0.262 val_pair_rho=+0.262 (18s)
+  ep4 sup=19.343 con=0.000 val_group_rho=+0.205 val_pair_rho=+0.205 (22s)
+  ep5 sup=10.247 con=0.000 val_group_rho=+0.221 val_pair_rho=+0.221 (27s)
+  ep6 sup=7.553 con=0.000 val_group_rho=+0.231 val_pair_rho=+0.231 (31s)
+  early stop at ep6 (best ep3)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:418: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+
+TEST {
+  "test_pair_spearman": -0.09665238669574873,
+  "test_pair_rmse": 23.723107242399784,
+  "test_pair_mae": 19.442981406335708,
+  "test_group_spearman_mean": -0.09665238669574873,
+  "test_group_spearman_median": -0.09665238669574873,
+  "test_n_groups_scored": 1,
+  "test_loop_violation": 1.791711449623108,
+  "test_pred_sd": 13.76012897491455,
+  "test_norm_loop_violation": 0.13021036742384418
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_hbd2_transfer/result_antisym_lam0.0_all_seed4.json  (0.5 min)
