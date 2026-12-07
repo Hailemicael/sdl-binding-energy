@@ -81,7 +81,7 @@ def card(s, x, y, w, h, head, body, accent=TEAL, num=None, body_size=17):
         hy = y + 1.05
     else: hy = y + 0.3
     text(s, cx, hy, w - 0.6, 0.45, head, size=19, bold=True, color=NAVY, font=HEAD)
-    text(s, cx, hy + 0.55, w - 0.6, h - (hy - y) - 0.8, body, size=body_size, color=INK)
+    text(s, cx, hy + 0.55, w - 0.6, h - (hy - y) - 0.8, body, size=body_size, color=INK, space=8)
 
 def stat(s, x, y, w, big, label, color=TEAL, big_size=54):
     text(s, x, y, w, 0.95, big, size=big_size, bold=True, font=HEAD, color=color)
@@ -172,13 +172,13 @@ pic_w = 9.1; pic_h = pic_w * 2136 / 3600
 s.shapes.add_picture(FIG, Inches((13.333 - pic_w) / 2), Inches(1.5), Inches(pic_w), Inches(pic_h))
 
 # ---------------------------------------------------------------- 7 method detail
-s = slide("Why antisymmetry, and how we train", "Method", notes="The prediction is g of (za, zb) minus g of (zb, za). That makes f(a,b) = -f(b,a) and f(a,a) = 0 true for every parameter setting. Loss is squared error on the true difference.")
-box(s, 0.6, 1.8, 12.15, 1.5, fill=NAVY, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
-text(s, 0.6, 1.8, 12.15, 1.5, [[("f(a, b)  =  g([z", {}), ("a", {"size": 14}), (", z", {}), ("b", {"size": 14}), ("])  −  g([z", {}), ("b", {"size": 14}), (", z", {}), ("a", {"size": 14}), ("])", {})]],
-     size=34, bold=True, font=HEAD, color=WHITE, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
-card(s, 0.6, 3.55, 3.9, 2.8, "Exact by design", "Swapping a and b flips the sign, and f(a, a) = 0. Nothing has to be learned for this.", TEAL)
-card(s, 4.72, 3.55, 3.9, 2.8, "Training", "Squared error on the true y_b minus y_a. ESM-2 35M, lowest 4 layers frozen, 2-layer MLP head.", CORAL)
-card(s, 8.84, 3.55, 3.9, 2.8, "Compared against", "LSTM, GRU, ridge, Gaussian process, LoRA, Reptile, MAML, and a loop-consistency penalty.", GOLD)
+s = slide("Training and evaluation metrics", "Method", notes="The prediction is g of (za, zb) minus g of (zb, za), so f(a,b) = -f(b,a) and f(a,a) = 0 hold exactly. Main metric: pair Spearman, the rank correlation between predicted and true differences over all test pairs, pooled across held-out complexes. Also per-complex Spearman, RMSE against the predict-the-mean baseline, repeated 5-fold out-of-fold rho, and paired Wilcoxon tests with mean and SD over seeds.")
+box(s, 0.6, 1.6, 12.15, 1.15, fill=NAVY, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
+text(s, 0.6, 1.6, 12.15, 1.15, [[("f(a, b)  =  g([z", {}), ("a", {"size": 14}), (", z", {}), ("b", {"size": 14}), ("])  \u2212  g([z", {}), ("b", {"size": 14}), (", z", {}), ("a", {"size": 14}), ("])", {})]],
+     size=32, bold=True, font=HEAD, color=WHITE, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+card(s, 0.6, 3.0, 3.9, 3.75, "Training", "Squared error on the true y_b minus y_a. ESM-2 35M with the lowest 4 layers frozen, a 2-layer MLP head, AdamW. Best epoch chosen on validation complexes.", TEAL, body_size=15)
+card(s, 4.72, 3.0, 3.9, 3.75, "Compared against", "LSTM and GRU from scratch, ridge, Gaussian process, LoRA, Reptile, MAML, and a loop-consistency penalty. Same splits, seeds and head.", GOLD, body_size=15)
+card(s, 8.84, 3.0, 3.9, 3.75, "Evaluation metrics", [[("Pair Spearman \u03c1 ", {"bold": True}), "(main): rank correlation of predicted vs true differences over test pairs"], [("Per-complex \u03c1, RMSE ", {"bold": True}), "(kcal/mol), 5-fold out-of-fold \u03c1"], [("Mean \u00b1 SD over seeds, ", {"bold": True}), "paired Wilcoxon tests"]], CORAL, body_size=14)
 
 # ---------------------------------------------------------------- 8 result 1
 s = slide("Pretraining helps with very few labels", "Results on SKEMPI", notes="Pair Spearman on held-out complexes, three seeds. With 3 labels per complex the pretrained encoder beats the LSTM and GRU by about 0.10. With all labels the margin shrinks to 0.02, and the seed spread is large, so only the k=3 margin is one we would defend.")

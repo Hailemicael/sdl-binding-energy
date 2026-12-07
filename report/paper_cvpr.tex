@@ -179,15 +179,21 @@ over 10 seeds, plus repeated 5-fold cross-validation over all 281.
 \label{fig:pipeline}
 \end{figure*}
 
-\subsection{Task and metrics}
+\subsection{Task and evaluation metrics}
 
-For two sequences $a,b$ in the same group we predict $y_b-y_a$. The main metric is
-\emph{pair Spearman $\rho$}: the rank correlation between predicted and true
-differences over all test pairs (pooled over test complexes). We also report the mean
-per-complex Spearman where noted, and RMSE. We give mean $\pm$ SD over seeds and use
-paired Wilcoxon signed-rank tests, with each (budget, seed) cell as one unit.
-With only a few complexes per seed, the SD is large (up to $0.37$), so only big gaps
-are meaningful.
+For two sequences $a,b$ in the same group we predict $y_b-y_a$. We use four metrics.
+\begin{itemize}
+\item \textbf{Pair Spearman $\rho$ (main metric).} The rank correlation between
+predicted and true differences, $\rho=\mathrm{Spearman}\big(\hat f(a,b),\,y_b-y_a\big)$,
+over all test pairs pooled over the test complexes.
+\item \textbf{Per-complex Spearman.} The same correlation inside each test complex,
+averaged (meta-learning).
+\item \textbf{RMSE.} $\sqrt{\frac{1}{n}\sum_i(\hat y_i-y_i)^2}$ in kcal/mol, on hBD-2,
+against the ``predict the training mean'' baseline.
+\item \textbf{Out-of-fold $\rho$.} Repeated five-fold Spearman on hBD-2, with a bootstrap 95\% interval.
+\end{itemize}
+We give mean $\pm$ SD over seeds and use paired Wilcoxon signed-rank tests, with each
+(budget, seed) cell as one unit.
 
 \subsection{Antisymmetric pairwise model}
 
@@ -487,8 +493,8 @@ time series of each trajectory. (iv) Add structure-aware encoders and larger SKE
 seed counts. \textbf{Applications.} The workflow applies to any model trained on
 single-run simulation labels, such as docking scores.
 
-\noindent\textbf{Reproducibility and acknowledgements.} Tables and figures are generated
-from stored run outputs; code and extra results are in the supplementary material. This is
+\noindent\textbf{Reproducibility and acknowledgements.} Tables and figures come from stored run outputs; code is at
+\url{https://github.com/Hailemicael/sdl-binding-energy}. This is
 a single-author project. Code and analysis were developed with the help of an AI coding
 assistant, and all results were checked against the stored outputs.
 
