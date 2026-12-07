@@ -179,21 +179,10 @@ over 10 seeds, plus repeated 5-fold cross-validation over all 281.
 \label{fig:pipeline}
 \end{figure*}
 
-\subsection{Task and evaluation metrics}
+\subsection{Task}
 
-For two sequences $a,b$ in the same group we predict $y_b-y_a$. We use four metrics.
-\begin{itemize}
-\item \textbf{Pair Spearman $\rho$ (main metric).} The rank correlation between
-predicted and true differences, $\rho=\mathrm{Spearman}\big(\hat f(a,b),\,y_b-y_a\big)$,
-over all test pairs pooled over the test complexes (averaged per complex in the
-meta-learning tables).
-\item \textbf{MAE and RMSE.} $\frac1n\sum_i|\hat y_i-y_i|$ and $\sqrt{\frac1n\sum_i(\hat y_i-y_i)^2}$
-in kcal/mol, on pair differences (SKEMPI) and on energies (hBD-2, against the
-``predict the training mean'' baseline); MAE is in Tables~\ref{tab:mae} and~\ref{tab:hmae}.
-\item \textbf{Out-of-fold $\rho$.} Repeated five-fold Spearman on hBD-2, with a bootstrap 95\% interval.
-\end{itemize}
-We give mean $\pm$ SD over seeds and use paired Wilcoxon signed-rank tests, with each
-(budget, seed) cell as one unit.
+For two sequences $a,b$ in the same group we predict $y_b-y_a$. The metrics and the full
+experimental protocol are in Section~\ref{sec:setup}.
 
 \subsection{Antisymmetric pairwise model}
 
@@ -236,6 +225,49 @@ encode--decode--encode consistency term (Appendix~\ref{app:skempi}).
 \textbf{Application methods.} For hBD-2 we add noise-aware losses (a GP with
 per-label noise, weighted ridge, Huber), a multi-fidelity delta model with cheap
 physics scores, and active learning; they are described in Section~\ref{sec:app}.
+
+%==============================================================================
+\section{Experimental Setup and Evaluation}
+\label{sec:setup}
+
+\textbf{Protocol.} Every comparison uses the same splits, seeds, pair sampling and head;
+only the encoder, the head or the loss changes. SKEMPI is split by complex (100/23/31
+complexes, three seeds, budgets $k=3$, $k=8$ and all labels). hBD-2 is split at random
+(183/42/56 peptides, 10 seeds) and also scored by repeated five-fold cross-validation.
+Hyperparameters are chosen on validation data only; the test set is scored once, at the
+best validation epoch (details in Appendix~\ref{app:settings}).
+
+\textbf{Evaluation metrics.}
+\begin{itemize}
+\item \textbf{Pair Spearman $\rho$ (main metric).} The rank correlation between
+predicted and true differences, $\rho=\mathrm{Spearman}\big(\hat f(a,b),\,y_b-y_a\big)$,
+over all test pairs pooled over the test complexes (averaged per complex in the
+meta-learning tables).
+\item \textbf{MAE and RMSE.} $\frac1n\sum_i|\hat y_i-y_i|$ and $\sqrt{\frac1n\sum_i(\hat y_i-y_i)^2}$
+in kcal/mol, on pair differences (SKEMPI) and on energies (hBD-2, against the
+``predict the training mean'' baseline); MAE is in Tables~\ref{tab:mae} and~\ref{tab:hmae}.
+\item \textbf{Out-of-fold $\rho$.} Repeated five-fold Spearman on hBD-2, with a bootstrap 95\% interval.
+\end{itemize}
+We give mean $\pm$ SD over seeds and use paired Wilcoxon signed-rank tests, with each
+(budget, seed) cell as one unit.
+
+\begin{table}[t]
+\caption{Experimental setup at a glance.}\label{tab:setup}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.2\columnwidth}p{0.74\columnwidth}@{}}
+\toprule
+Data & SKEMPI 2.0: 4{,}538 mutants, 154 complexes. hBD-2: 281 peptides\\
+Split & By complex (SKEMPI); random 183/42/56 (hBD-2)\\
+Budgets & $k=3$, $k=8$, all labels; 183 labels on both datasets\\
+Seeds & 3 (fine-tuning, meta) or 10 (GP, ridge, hBD-2)\\
+Encoders & ESM-2 35M fine-tuned, LSTM, GRU; ESM-2 35M/650M frozen\\
+Heads & Antisymmetric MLP; ridge; GP (Mat\'ern-5/2); LoRA rank 8\\
+Training & AdamW, squared error on $y_b-y_a$, early stopping on validation\\
+Metrics & Pair $\rho$, MAE, RMSE, out-of-fold $\rho$; Wilcoxon tests\\
+Compute & Four 16\,GB GPUs; PyTorch, scikit-learn\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 %==============================================================================
 \section{Results on SKEMPI}
@@ -681,7 +713,7 @@ type. Predicting 33 held-out multi-residue variants from single mutants also fai
 single-mutant energies gives $\rho=+0.06$ on the 22 variants below full scrambling, because errors
 add while the target does not.
 
-\section{Settings}
+\section{Settings}\label{app:settings}
 
 \textbf{Encoder:} ESM-2 35M (\texttt{esm2\_t12\_35M\_UR50D}) fine-tuned, lowest 4 layers frozen,
 AdamW, weight decay $10^{-2}$; 650M (\texttt{esm2\_t33\_650M\_UR50D}) frozen. \textbf{Head:} 2
