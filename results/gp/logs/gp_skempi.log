@@ -1,0 +1,6 @@
+  SKEMPI n_train=  183 ridge     pair_rho +0.168 +- 0.173   per seed [-0.1, 0.14, 0.42, 0.379, 0.309, 0.044, 0.021, -0.029, 0.185, 0.315]
+  SKEMPI n_train=  183 gp_white  pair_rho +0.273 +- 0.161   per seed [0.056, 0.392, 0.262, 0.469, 0.379, 0.054, 0.462, 0.136, 0.11, 0.407]
+  SKEMPI n_train= 3118 ridge     pair_rho +0.380 +- 0.240   per seed [0.219, 0.514, 0.579, 0.56, 0.571, 0.069, 0.703, 0.017, 0.096, 0.472]
+  SKEMPI n_train= 3118 gp_white  pair_rho +0.465 +- 0.269   per seed [0.11, 0.608, 0.691, 0.637, 0.655, 0.153, 0.805, 0.101, 0.203, 0.682]
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/gp/skempi.json (917s)

@@ -1,0 +1,147 @@
+% Architecture figure for "Label Reliability, Not Model Capacity, ..."
+% Standalone: pdflatex architecture.tex  -> architecture.pdf
+% In the paper: \includegraphics[width=\textwidth]{figs/architecture}
+\documentclass[border=3pt,tikz]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc,shapes.geometric}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  >={Stealth[length=4.5pt,width=3.5pt]},
+  node distance=4mm,
+  seq/.style   ={draw,rounded corners=1pt,fill=black!4,minimum height=5.2mm,
+                 minimum width=16mm,align=center,inner sep=2pt},
+  enc/.style   ={draw,rounded corners=2pt,fill=blue!8,minimum height=7.5mm,
+                 minimum width=19mm,align=center,inner sep=2pt},
+  head/.style  ={draw,rounded corners=2pt,fill=orange!14,minimum height=7mm,
+                 minimum width=17mm,align=center,inner sep=2pt},
+  op/.style    ={draw,circle,inner sep=0.6pt,minimum size=4.2mm,fill=white},
+  loss/.style  ={draw,rounded corners=2pt,fill=green!10,minimum height=6.5mm,
+                 minimum width=22mm,align=center,inner sep=2pt},
+  data/.style  ={draw,rounded corners=2pt,fill=black!6,minimum height=7mm,
+                 minimum width=23mm,align=center,inner sep=2pt},
+  arm/.style   ={draw,rounded corners=2pt,fill=white,minimum height=6.5mm,
+                 minimum width=27mm,align=center,inner sep=2pt},
+  note/.style  ={align=left,inner sep=1pt,font=\sffamily\tiny},
+  ar/.style    ={->,thick,black!70},
+  dar/.style  ={->,thick,black!55,dashed},
+  panel/.style ={draw=black!25,rounded corners=3pt,inner sep=3.2mm},
+  ttl/.style   ={font=\sffamily\bfseries\scriptsize,anchor=west}
+]
+
+%% ======================= PANEL A : pairwise model ========================
+\begin{scope}[local bounding box=A]
+
+\node[seq] (sa) at (0,0)        {peptide $a$\\[-1pt]\tiny\ttfamily VFCPRRYKQIGTC};
+\node[seq] (sb) at (0,-1.35)    {peptide $b$\\[-1pt]\tiny\ttfamily VFCPR\textbf{A}YKQIGTC};
+
+\node[enc] (ea) at (2.85,0)     {ESM-2 encoder\\[-1pt]\tiny mean-pooled, $d{=}480$};
+\node[enc] (eb) at (2.85,-1.35) {ESM-2 encoder\\[-1pt]\tiny \emph{shared weights}};
+
+\draw[ar] (sa) -- (ea);
+\draw[ar] (sb) -- (eb);
+\draw[<->,thin,black!45] ($(ea.south)+(0,-0.5pt)$) -- node[note,fill=white,inner sep=1pt,pos=.5]{tied} ($(eb.north)+(0,0.5pt)$);
+
+\node[note,right=1.5pt of ea] (za) {$z_a$};
+\node[note,right=1.5pt of eb] (zb) {$z_b$};
+
+\node[head] (gf) at (6.5,-0.1)   {$g\!\left([z_a,z_b]\right)$};
+\node[head] (gr) at (6.5,-1.25)  {$g\!\left([z_b,z_a]\right)$};
+\node[note,right=1.5mm of gr,align=left,anchor=west] {2-layer MLP\\ shared $g$};
+
+\draw[ar] (ea.east) -- ++(0.35,0) |- (gf.west);
+\draw[ar] (eb.east) -- ++(0.35,0) |- (gf.west);
+\draw[ar] (ea.east) -- ++(0.35,0) |- (gr.west);
+\draw[ar] (eb.east) -- ++(0.35,0) |- (gr.west);
+
+\node[op] (minus) at (8.75,-0.675) {$-$};
+\draw[ar] (gf.east) -| (minus.north);
+\draw[ar] (gr.east) -| (minus.south);
+
+\node[arm,minimum width=24mm,fill=orange!8] (pred) at (11.3,-0.675)
+  {$f(a,b)=\widehat{y_b-y_a}$};
+\draw[ar] (minus) -- (pred);
+
+\node[loss] (mse) at (11.3,-1.95) {$\big(f(a,b)-(y_b{-}y_a)\big)^2$};
+\draw[ar] (pred) -- (mse);
+
+\node[note,anchor=north west] at (9.95,0.42)
+  {\textbf{exact, not learned:}\\ $f(a,b)=-f(b,a)$,\ \ $f(a,a)=0$};
+
+% ablation heads
+\node[arm,fill=black!3,minimum width=33mm] (abl) at (6.5,-2.45)
+  {ablation heads: \ $u(z_b)-u(z_a)$ (Siamese; loop-consistent)\\[-1pt]
+   \ $g([z_a,z_b])$ (free-form; no symmetry)};
+\draw[dar] (abl.east) -- (8.75,-2.45) -- (minus.south);
+
+% loop penalty
+\node[loss,minimum width=30mm,fill=green!6] (loop) at (11.3,-3.05)
+  {$+\,\lambda\big(f(a,b)+f(b,c)+f(c,a)\big)^2$\\[-1pt]\tiny loop penalty (App.~A: self-satisfied, hurts)};
+\draw[ar] (mse) -- (loop);
+
+\node[ttl] at (-1.45,0.62) {A\ \ Antisymmetric pairwise model};
+\end{scope}
+\node[panel,fit=(A)(abl)] (PA) {};
+
+%% ===================== PANEL B : experimental arms =======================
+\begin{scope}[yshift=-5.9cm,local bounding box=B]
+
+\node[data] (sk) at (0,0)      {\textbf{SKEMPI 2.0}\\[-1pt]\tiny 340 complexes\\[-1pt]\tiny experimental $\Delta\Delta G$};
+\node[data] (hb) at (0,-2.9)   {\textbf{hBD-2}\\[-1pt]\tiny 281 13-mers\\[-1pt]\tiny MM-GBSA, single run};
+
+\node[arm,fill=blue!6,minimum width=25mm] (s1) at (3.7,0)
+  {\textbf{Stage 1} fine-tune\\[-1pt]\tiny encoder + head, SKEMPI};
+\node[arm,fill=blue!6,minimum width=25mm] (s2) at (7.6,0)
+  {\textbf{Stage 2} on hBD-2\\[-1pt]\tiny from stage-1 weights};
+\node[arm,minimum width=25mm] (dir) at (7.6,-1.25)
+  {\textbf{Direct} arm, no stage 1\\[-1pt]\tiny needed to attribute transfer};
+
+\node[arm,minimum width=25mm] (vae) at (3.7,-1.25)
+  {\textbf{Latent} model\\[-1pt]\tiny $z\!\to\!w\!\to\!\hat z\!\to\!w_2$; $\gamma$-consistency};
+\node[arm,minimum width=25mm] (met) at (3.7,-2.4)
+  {\textbf{Reptile} meta-init\\[-1pt]\tiny inner loop = head only, $k$ shots};
+\node[arm,minimum width=25mm] (bas) at (3.7,-3.65)
+  {\textbf{No-pretraining} baselines\\[-1pt]\tiny BiLSTM 1.55M / BiGRU 1.23M};
+\node[arm,minimum width=25mm] (gen) at (3.7,-4.8)
+  {\textbf{Generation}\\[-1pt]\tiny residue VAE; additive control};
+
+\draw[ar] (sk) -- (s1);
+\draw[ar] (s1) -- node[note,above,pos=.5]{checkpoint} (s2);
+\draw[dar] (sk.south) -- ++(0,-0.35) -| (vae.west);
+\draw[dar] (sk.south) -- ++(0,-0.35) -| (met.west);
+\draw[dar] (hb.south) -- ++(0,-0.35) -| (bas.west);
+\draw[dar] (hb.south) -- ++(0,-0.35) -| (gen.west);
+\draw[ar] (hb.east) -- (6.45,-3.02) |- (dir.west);
+\draw[ar] (6.45,-3.02) |- (s2.west);
+
+\node[loss,minimum width=31mm,minimum height=9.5mm,fill=green!8] (ev) at (11.4,-1.1)
+  {\textbf{Evaluation}\\[-1pt]\tiny pooled pair Spearman $\rho$, held-out groups\\[-1pt]
+   \tiny budgets $k\in\{3,8,\text{all}\}$, 3 paired seeds};
+\draw[ar] (s2.east) -| (ev.north);
+\draw[ar] (dir.east) -- (ev.west);
+
+% shared-protocol bus for the four side arms
+\draw[black!55,thick] (vae.east) -- (5.6,-1.25);
+\draw[black!55,thick] (met.east) -- (5.6,-2.4);
+\draw[black!55,thick] (bas.east) -- (5.6,-3.65);
+\draw[black!55,thick] (gen.east) -- (5.6,-4.8);
+\draw[black!55,thick] (5.6,-1.25) -- (5.6,-4.8);
+\draw[dar] (5.6,-2.0) -- (10.6,-2.0) -- (10.6,-1.63);
+
+\node[arm,minimum width=34mm,minimum height=10.5mm,fill=red!7] (cap) at (11.4,-4.1)
+  {\textbf{Reliability ceiling} (\S III)\\[1pt]
+   \tiny $\mathrm{rel}=1-\sigma^2_{\text{within}}/\sigma^2_{\text{between}}$,\ \
+   $\rho_{\max}=\sqrt{\mathrm{rel}}$\\[1pt]
+   \tiny hBD-2: $12.0$ vs $8.5$--$10.8$ kcal/mol $\Rightarrow \rho_{\max}=0.44$--$0.71$};
+\draw[dar,red!60!black] (hb.south) -- ++(0,-2.1) -| (cap.south);
+\draw[->,thick,red!60!black] (cap.north) -- node[note,right=1.5pt,pos=.5]{bounds every arm} (ev.south);
+
+\node[ttl] at (-1.45,0.72) {B\ \ Experimental arms and what bounds them};
+\end{scope}
+\node[panel,fit=(B)] {};
+
+\end{tikzpicture}
+\end{document}

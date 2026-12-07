@@ -1,0 +1,27 @@
+stage=hbd2 esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=0.0 seed=3
+  rows 281  groups 1  train 183 (labelled 183) val 42 test 56
+  pairs train 16653 val 861 test 1540  triples 40000
+  LoRA r=8: 497,409 trainable parameters (head included)
+  ep0 sup=246.091 con=0.000 val_group_rho=-0.027 val_pair_rho=-0.027 (14s)
+  ep1 sup=79.520 con=0.000 val_group_rho=+0.102 val_pair_rho=+0.102 (28s)
+  ep2 sup=22.724 con=0.000 val_group_rho=+0.179 val_pair_rho=+0.179 (44s)
+  ep3 sup=11.576 con=0.000 val_group_rho=+0.252 val_pair_rho=+0.252 (60s)
+  ep4 sup=6.687 con=0.000 val_group_rho=+0.184 val_pair_rho=+0.184 (76s)
+  ep5 sup=3.841 con=0.000 val_group_rho=+0.185 val_pair_rho=+0.185 (91s)
+  ep6 sup=2.201 con=0.000 val_group_rho=+0.191 val_pair_rho=+0.191 (105s)
+  early stop at ep6 (best ep3)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:418: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+
+TEST {
+  "test_pair_spearman": 0.004514394794214673,
+  "test_pair_rmse": 20.945588604507254,
+  "test_pair_mae": 16.9517256975112,
+  "test_group_spearman_mean": 0.004514394794214673,
+  "test_group_spearman_median": 0.004514394794214673,
+  "test_n_groups_scored": 1,
+  "test_loop_violation": 0.8802260160446167,
+  "test_pred_sd": 13.458367347717285,
+  "test_norm_loop_violation": 0.06540362536574056
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/lora_hbd2/result_lora8_antisym_lam0.0_all_seed3.json  (1.8 min)

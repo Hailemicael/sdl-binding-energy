@@ -1,0 +1,14 @@
+cells=12 gpus=4
+  gpu1 skempi k=3 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k3_seed1.log
+  gpu2 skempi k=3 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k3_seed2.log
+  gpu3 skempi k=8 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k8_seed0.log
+  gpu0 skempi k=3 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k3_seed0.log
+  gpu2 hbd2 k=3 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k3_seed0.log
+  gpu0 skempi k=8 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k8_seed1.log
+  gpu1 skempi k=8 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/logs/k8_seed2.log
+  gpu2 hbd2 k=8 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k8_seed1.log
+  gpu3 hbd2 k=3 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k3_seed1.log
+  gpu3 hbd2 k=8 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k8_seed2.log
+  gpu1 hbd2 k=8 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k8_seed0.log
+  gpu0 hbd2 k=3 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/logs/k3_seed2.log
+meta sweep done (12 cells)

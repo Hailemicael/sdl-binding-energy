@@ -1,0 +1,20 @@
+target=skempi seed=1 k=8
+meta-train tasks: 64 complexes  (of 100 train / 23 val / 31 test)
+reptile: 400 iters x 50 inner steps (inner lr 0.001, meta lr 0.1)
+paired fine-tuned init: best_antisym_lam0.0_k8_seed1.pt
+  meta iter 0/400  (7s)
+  meta iter 100/400  (465s)
+  meta iter 200/400  (925s)
+  meta iter 300/400  (1381s)
+meta-training done (1832s)
+eval tasks: 22
+  meta       n= 20  pooled rho = +0.333 +- 0.219   support loss 6.24 -> 0.92
+  meta_noad  n= 20  pooled rho = +0.274 +- 0.285
+  ft         n= 20  pooled rho = +0.283 +- 0.292   support loss 6.39 -> 2.40
+  ft_noad    n= 20  pooled rho = +0.273 +- 0.246
+
+meta - ft (paired over 20 tasks): +0.050  improved 10/20
+adaptation gain for meta (20 tasks): +0.059  improved 12/20
+adaptation gain for ft (20 tasks): +0.009  improved 14/20
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/meta_skempi/result_k8_seed1.json  (2134.7s)

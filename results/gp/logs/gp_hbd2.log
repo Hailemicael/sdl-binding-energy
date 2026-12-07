@@ -1,0 +1,30 @@
+
+=== hBD-2   esm2_t12_35M_UR50D   X=(281, 480)
+/home/hailemicaelyimer/Pictures/sdl/src/gp.py:106: RuntimeWarning: Mean of empty slice
+  out[k] = {"mean": float(np.nanmean(v)), "sd": float(np.nanstd(v)),
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  mean         pair_rho +nan +- nan   seq_rho +nan   rmse 12.40
+  ridge        pair_rho +0.102 +- 0.082   seq_rho +0.092   rmse 12.64
+  gp_white     pair_rho +0.094 +- 0.104   seq_rho +0.136   rmse 12.40
+  gp_known     pair_rho +0.092 +- 0.105   seq_rho +0.133   rmse 12.40
+  gp_known_hi  pair_rho +0.096 +- 0.103   seq_rho +0.141   rmse 12.40
+  5-fold OOF ridge     rho +0.078  95% CI [-0.040, +0.197]
+  5-fold OOF gp_white  rho -0.048  95% CI [-0.163, +0.060]
+  5-fold OOF gp_known  rho -0.094  95% CI [-0.319, -0.089]
+
+=== hBD-2   esm2_t33_650M_UR50D   X=(281, 1280)
+/home/hailemicaelyimer/Pictures/sdl/src/gp.py:106: RuntimeWarning: Mean of empty slice
+  out[k] = {"mean": float(np.nanmean(v)), "sd": float(np.nanstd(v)),
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/lib/nanfunctions.py:1879: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  mean         pair_rho +nan +- nan   seq_rho +nan   rmse 12.40
+  ridge        pair_rho +0.130 +- 0.088   seq_rho +0.135   rmse 12.54
+  gp_white     pair_rho -0.029 +- 0.120   seq_rho -0.027   rmse 12.39
+  gp_known     pair_rho -0.024 +- 0.100   seq_rho -0.014   rmse 12.39
+  gp_known_hi  pair_rho -0.064 +- 0.099   seq_rho -0.065   rmse 12.40
+  5-fold OOF ridge     rho +0.097  95% CI [-0.016, +0.230]
+  5-fold OOF gp_white  rho -0.064  95% CI [-0.178, +0.056]
+  5-fold OOF gp_known  rho -0.086  95% CI [-0.223, +0.014]
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/gp/hbd2.json (467s)

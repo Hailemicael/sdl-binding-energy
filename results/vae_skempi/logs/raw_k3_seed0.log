@@ -1,0 +1,9 @@
+stage=skempi latent=16 beta=1.0 gamma=1.0 delta=1.0 no_vae=1 seed=0
+  train 3218 (labelled 300) val 719 test 755  pairs 300
+
+TEST {
+  "test_pair_spearman": -0.06817416984697412,
+  "test_pair_rmse": 1.9311707809129537,
+  "test_pred_sd": 0.892280101776123
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/vae_skempi/result_raw_k3_seed0.json

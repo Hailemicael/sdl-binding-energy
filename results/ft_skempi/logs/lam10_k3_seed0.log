@@ -1,0 +1,24 @@
+stage=skempi esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=10.0 seed=0
+  rows 4692  groups 154  train 3218 (labelled 300) val 719 test 755
+  pairs train 300 val 3000 test 8000  triples 40000
+  ep0 sup=3.068 con=0.048 val_group_rho=-0.019 val_pair_rho=-0.049 (107s)
+  ep1 sup=1.271 con=0.040 val_group_rho=+0.104 val_pair_rho=-0.029 (214s)
+  ep2 sup=0.369 con=0.018 val_group_rho=-0.010 val_pair_rho=-0.029 (321s)
+  ep3 sup=0.137 con=0.014 val_group_rho=+0.009 val_pair_rho=-0.024 (429s)
+  ep4 sup=0.035 con=0.007 val_group_rho=+0.022 val_pair_rho=-0.027 (535s)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:400: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+  early stop at ep4 (best ep1)
+
+TEST {
+  "test_pair_spearman": 0.06886801460866417,
+  "test_pair_rmse": 2.3088372139186326,
+  "test_pair_mae": 1.7357169655711344,
+  "test_group_spearman_mean": 0.15643796499051651,
+  "test_group_spearman_median": 0.19396502837804835,
+  "test_n_groups_scored": 28,
+  "test_loop_violation": 0.06960032135248184,
+  "test_pred_sd": 1.6753897666931152,
+  "test_norm_loop_violation": 0.041542763801081926
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_antisym_lam10.0_k3_seed0.json  (11.0 min)

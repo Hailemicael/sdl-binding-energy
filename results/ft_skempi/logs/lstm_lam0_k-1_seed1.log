@@ -1,0 +1,29 @@
+stage=skempi encoder=lstm arch=antisym lam=0.0 seed=1
+  train 3096 (labelled 3096) val 417 test 1179  pairs 60000
+  LSTM parameters: 1.55M (ESM-2 35M for reference)
+  ep0 sup=6.369 con=0.000 val_group_rho=+0.043 (58s)
+  ep1 sup=3.800 con=0.000 val_group_rho=+0.011 (115s)
+  ep2 sup=2.372 con=0.000 val_group_rho=+0.059 (172s)
+  ep3 sup=1.559 con=0.000 val_group_rho=+0.108 (230s)
+  ep4 sup=1.244 con=0.000 val_group_rho=+0.176 (287s)
+  ep5 sup=1.043 con=0.000 val_group_rho=+0.084 (344s)
+  ep6 sup=0.830 con=0.000 val_group_rho=+0.084 (401s)
+  ep7 sup=0.661 con=0.000 val_group_rho=+0.150 (459s)
+  ep8 sup=0.583 con=0.000 val_group_rho=+0.149 (516s)
+  ep9 sup=0.491 con=0.000 val_group_rho=+0.166 (573s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines_seq.py:248: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=dev)["model"])
+  early stop at ep9 (best ep4)
+
+TEST {
+  "test_pair_spearman": 0.5238854073442575,
+  "test_pair_rmse": 1.8997104198087593,
+  "test_pair_mae": 1.311439443599093,
+  "test_group_spearman_mean": 0.28729212475514126,
+  "test_group_spearman_median": 0.30564784053156147,
+  "test_n_groups_scored": 21,
+  "test_loop_violation": 0.23892739415168762,
+  "test_pred_sd": 2.4696877002716064,
+  "test_norm_loop_violation": 0.0967439705536094
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_lstm_antisym_lam0.0_all_seed1.json  (10.1 min)

@@ -1,0 +1,20 @@
+cells=18 gpus=[2 3]
+  gpu2 lstm lam=0 k=3 seed=0
+  gpu3 gru lam=0 k=3 seed=0
+  gpu3 gru lam=0 k=8 seed=0
+  gpu2 lstm lam=0 k=8 seed=0
+  gpu3 gru lam=0 k=-1 seed=0
+  gpu3 gru lam=0 k=3 seed=1
+  gpu2 lstm lam=0 k=-1 seed=0
+  gpu3 gru lam=0 k=8 seed=1
+  gpu2 lstm lam=0 k=3 seed=1
+  gpu2 lstm lam=0 k=8 seed=1
+  gpu3 gru lam=0 k=-1 seed=1
+  gpu2 lstm lam=0 k=-1 seed=1
+  gpu3 gru lam=0 k=3 seed=2
+  gpu3 gru lam=0 k=8 seed=2
+  gpu2 lstm lam=0 k=3 seed=2
+  gpu3 gru lam=0 k=-1 seed=2
+  gpu2 lstm lam=0 k=8 seed=2
+  gpu2 lstm lam=0 k=-1 seed=2
+all 18 baseline cells done

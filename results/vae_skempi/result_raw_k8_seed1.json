@@ -1,0 +1,21 @@
+{
+  "result": {
+    "stage": "skempi",
+    "method": "raw",
+    "latent": null,
+    "beta": 1.0,
+    "gamma": 1.0,
+    "delta": 1.0,
+    "seed": 1,
+    "labels_per_group": 8,
+    "n_labels": 783,
+    "rep_dim": 480,
+    "head_best_epoch": 3,
+    "val_pair_spearman": 0.2792849111927133,
+    "test_pair_spearman": 0.3010847780334737,
+    "test_pair_rmse": 2.2918561042487533,
+    "test_pred_sd": 1.281524419784546,
+    "minutes": 0.05
+  },
+  "vae_log": []
+}

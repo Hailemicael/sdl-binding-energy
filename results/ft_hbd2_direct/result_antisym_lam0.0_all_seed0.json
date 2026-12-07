@@ -1,0 +1,70 @@
+{
+  "result": {
+    "stage": "hbd2",
+    "esm": "facebook/esm2_t12_35M_UR50D",
+    "arch": "antisym",
+    "lam": 0.0,
+    "seed": 0,
+    "n_labels": 183,
+    "best_epoch": 0,
+    "val_score": 0.04734240389367356,
+    "n_test_pairs": 1540,
+    "n_test_groups": 1,
+    "test_pair_spearman": 0.13123197468899403,
+    "test_pair_rmse": 16.986208260966258,
+    "test_pair_mae": 13.678915028233034,
+    "test_group_spearman_mean": 0.13123197468899403,
+    "test_group_spearman_median": 0.13123197468899403,
+    "test_n_groups_scored": 1,
+    "test_loop_violation": 2.4700019359588623,
+    "test_pred_sd": 5.7716898918151855,
+    "test_norm_loop_violation": 0.4279512555692855,
+    "minutes": 0.3
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "sup": 258.7704730224609,
+      "con": 0.0,
+      "pair_spearman": 0.04734240389367356,
+      "pair_rmse": 19.533981466086466,
+      "pair_mae": 15.739310591825904,
+      "group_spearman_mean": 0.04734240389367356,
+      "group_spearman_median": 0.04734240389367356,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 1,
+      "sup": 167.9372119140625,
+      "con": 0.0,
+      "pair_spearman": -0.08613668574464543,
+      "pair_rmse": 21.759932534585477,
+      "pair_mae": 17.547001782792787,
+      "group_spearman_mean": -0.08613668574464543,
+      "group_spearman_median": -0.08613668574464543,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 2,
+      "sup": 82.60820259094238,
+      "con": 0.0,
+      "pair_spearman": -0.16112267762696705,
+      "pair_rmse": 23.26080037002296,
+      "pair_mae": 18.948149973601275,
+      "group_spearman_mean": -0.16112267762696705,
+      "group_spearman_median": -0.16112267762696705,
+      "n_groups_scored": 1
+    },
+    {
+      "epoch": 3,
+      "sup": 45.688130950927736,
+      "con": 0.0,
+      "pair_spearman": -0.12019449557094695,
+      "pair_rmse": 21.523148677338217,
+      "pair_mae": 17.465091551826113,
+      "group_spearman_mean": -0.12019449557094695,
+      "group_spearman_median": -0.12019449557094695,
+      "n_groups_scored": 1
+    }
+  ]
+}

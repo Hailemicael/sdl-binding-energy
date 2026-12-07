@@ -1,0 +1,20 @@
+stage=skempi  cells=18  gpus=4  epochs=6 steps=200
+  gpu0  lam=0 k=3 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k3_seed0.log
+  gpu1  lam=10 k=3 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k3_seed0.log
+  gpu2  lam=0 k=8 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k8_seed0.log
+  gpu3  lam=10 k=8 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k8_seed0.log
+  gpu0  lam=0 k=-1 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k-1_seed0.log
+  gpu1  lam=10 k=-1 seed=0 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k-1_seed0.log
+  gpu2  lam=0 k=3 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k3_seed1.log
+  gpu3  lam=10 k=3 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k3_seed1.log
+  gpu0  lam=0 k=8 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k8_seed1.log
+  gpu1  lam=10 k=8 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k8_seed1.log
+  gpu2  lam=0 k=-1 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k-1_seed1.log
+  gpu3  lam=10 k=-1 seed=1 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k-1_seed1.log
+  gpu0  lam=0 k=3 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k3_seed2.log
+  gpu1  lam=10 k=3 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k3_seed2.log
+  gpu2  lam=0 k=8 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k8_seed2.log
+  gpu3  lam=10 k=8 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k8_seed2.log
+  gpu0  lam=0 k=-1 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam0_k-1_seed2.log
+  gpu1  lam=10 k=-1 seed=2 -> /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/logs/lam10_k-1_seed2.log
+all 18 cells done

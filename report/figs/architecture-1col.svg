@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 660" width="712" height="660" role="img" aria-label="Figure 1, single-column version. a, Antisymmetric pairwise model: a shared ESM-2 encoder embeds both peptides and one MLP is applied to the concatenation in both orders, the difference being the prediction. b, Attained Spearman correlation on SKEMPI and hBD-2 against the range attainable given hBD-2 label noise.">
+  <defs>
+    <marker id="s1" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1.4 L10,5 L0,8.6 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Helvetica, Arial, "Nimbus Sans", sans-serif; fill: #1a1a1a; }
+    .pl { font-size: 22px; font-weight: 700; }
+    .lb { font-size: 17px; }
+    .lbb{ font-size: 17px; font-weight: 700; }
+    .sm { font-size: 15px; fill: #44484d; }
+    .tk { font-size: 14px; fill: #1a1a1a; }
+    .sb { font-size: 11px; }
+    .mn { font-family: "Courier New", monospace; font-size: 15px; fill: #44484d; }
+    .it { font-style: italic; }
+    .bx { fill: #ffffff; stroke: #1a1a1a; stroke-width: 2; }
+    .ln { stroke: #1a1a1a; stroke-width: 2; fill: none; }
+    .dg { stroke: #8c9196; stroke-width: 2; fill: none; stroke-dasharray: 6 4; }
+  </style>
+  <rect width="712" height="660" fill="#ffffff"/>
+
+  <!-- ===================== a ===================== -->
+  <text class="pl" x="8" y="26">a</text>
+
+  <rect class="bx" x="70" y="38" width="240" height="56" fill="#f2f3f4"/>
+  <text class="lb" x="190" y="62" text-anchor="middle">Peptide <tspan class="it">a</tspan></text>
+  <text class="mn" x="190" y="83" text-anchor="middle">VFCPRRYKQIGTC</text>
+
+  <rect class="bx" x="402" y="38" width="240" height="56" fill="#f2f3f4"/>
+  <text class="lb" x="522" y="62" text-anchor="middle">Peptide <tspan class="it">b</tspan></text>
+  <text class="mn" x="522" y="83" text-anchor="middle">VFCPR<tspan fill="#D55E00">A</tspan>YKQIGTC</text>
+
+  <path class="ln" d="M190,94 L190,114" marker-end="url(#s1)"/>
+  <path class="ln" d="M522,94 L522,114" marker-end="url(#s1)"/>
+
+  <rect class="bx" x="70" y="118" width="240" height="56" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="190" y="142" text-anchor="middle">ESM-2 encoder</text>
+  <text class="sm" x="190" y="162" text-anchor="middle">mean-pooled, <tspan class="it">d</tspan> = 480</text>
+
+  <rect class="bx" x="402" y="118" width="240" height="56" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="522" y="142" text-anchor="middle">ESM-2 encoder</text>
+  <text class="sm" x="522" y="162" text-anchor="middle">weights shared</text>
+
+  <path class="dg" d="M310,152 L402,152"/>
+  <rect x="330" y="140" width="52" height="16" fill="#ffffff"/>
+  <text class="sb" x="356" y="152" text-anchor="middle" font-size="13">tied</text>
+
+  <!-- both embeddings into both heads -->
+  <path class="ln" d="M170,174 L170,206" marker-end="url(#s1)"/>
+  <path class="ln" d="M542,174 L542,206" marker-end="url(#s1)"/>
+  <path class="ln" d="M210,174 L502,206" marker-end="url(#s1)"/>
+  <path class="ln" d="M502,174 L210,206" marker-end="url(#s1)"/>
+  <text class="lb it" x="152" y="196" text-anchor="end">z<tspan class="sb" dy="4">a</tspan></text>
+  <text class="lb it" x="560" y="196">z<tspan class="sb" dy="4">b</tspan></text>
+
+  <rect class="bx" x="70" y="206" width="240" height="48" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="190" y="236" text-anchor="middle"><tspan class="it">g</tspan>([z<tspan class="sb" dy="4">a</tspan><tspan dy="-4">, z</tspan><tspan class="sb" dy="4">b</tspan><tspan dy="-4">])</tspan></text>
+
+  <rect class="bx" x="402" y="206" width="240" height="48" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="522" y="236" text-anchor="middle"><tspan class="it">g</tspan>([z<tspan class="sb" dy="4">b</tspan><tspan dy="-4">, z</tspan><tspan class="sb" dy="4">a</tspan><tspan dy="-4">])</tspan></text>
+
+  <text class="sm" x="356" y="276" text-anchor="middle">one MLP, applied in both orders</text>
+
+  <path class="ln" d="M190,254 L190,302 L334,302" marker-end="url(#s1)"/>
+  <path class="ln" d="M522,254 L522,302 L378,302" marker-end="url(#s1)"/>
+  <text class="lb" x="202" y="296">+</text>
+  <text class="lb" x="510" y="296" text-anchor="end">–</text>
+  <circle class="bx" cx="356" cy="302" r="18"/>
+  <text class="lb" x="356" y="308" text-anchor="middle">–</text>
+
+  <rect class="bx" x="176" y="334" width="360" height="48" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="356" y="364" text-anchor="middle"><tspan class="it">f</tspan>(a,b) = predicted y<tspan class="sb" dy="4">b</tspan><tspan dy="-4"> – y</tspan><tspan class="sb" dy="4">a</tspan></text>
+  <path class="ln" d="M356,320 L356,330" marker-end="url(#s1)"/>
+
+  <text class="lbb" x="356" y="406" text-anchor="middle"><tspan class="it">f</tspan>(a,b) = –<tspan class="it">f</tspan>(b,a)  and  <tspan class="it">f</tspan>(a,a) = 0, exactly</text>
+  <text class="sm" x="356" y="426" text-anchor="middle">for every setting of the weights</text>
+
+  <!-- ===================== b ===================== -->
+  <text class="pl" x="8" y="476">b</text>
+
+  <text class="sm" x="534" y="470" text-anchor="middle" fill="#9c4500">attainable given</text>
+  <text class="sm" x="534" y="486" text-anchor="middle" fill="#9c4500">hBD-2 label noise</text>
+
+  <rect x="484.7" y="492" width="99" height="108" fill="#fdefe8"/>
+  <path class="dg" d="M323.3,492 L323.3,600"/>
+
+  <!-- rows -->
+  <text class="sm" x="240" y="511" text-anchor="end">SKEMPI 2.0, ESM-2</text>
+  <path class="ln" d="M360.8,506 L525.8,506"/>
+  <path class="ln" d="M360.8,499 L360.8,513 M525.8,499 L525.8,513"/>
+  <circle cx="443.3" cy="506" r="6" fill="#0072B2" stroke="none"/>
+  <rect x="383" y="516" width="121" height="15" fill="#ffffff"/><text class="sb" x="443.3" y="527" text-anchor="middle" font-size="13">+0.327 ± 0.225</text>
+
+  <text class="sm" x="240" y="545" text-anchor="end">hBD-2, two-stage</text>
+  <circle cx="342.8" cy="540" r="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="315" y="550" width="56" height="15" fill="#ffffff"/><text class="sb" x="342.8" y="561" text-anchor="middle" font-size="13">+0.053</text>
+
+  <text class="sm" x="240" y="577" text-anchor="end">hBD-2, direct</text>
+  <circle cx="358.2" cy="572" r="6" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="330" y="582" width="56" height="15" fill="#ffffff"/><text class="sb" x="358.2" y="593" text-anchor="middle" font-size="13">+0.095</text>
+
+  <!-- axis -->
+  <path class="ln" d="M250,600 L690,600"/>
+  <path class="ln" d="M250,600 L250,606 M323.3,600 L323.3,606 M396.7,600 L396.7,606 M470,600 L470,606 M543.3,600 L543.3,606 M616.7,600 L616.7,606 M690,600 L690,606"/>
+  <text class="tk" x="250" y="622" text-anchor="middle">–0.2</text>
+  <text class="tk" x="323.3" y="622" text-anchor="middle">0</text>
+  <text class="tk" x="396.7" y="622" text-anchor="middle">0.2</text>
+  <text class="tk" x="470" y="622" text-anchor="middle">0.4</text>
+  <text class="tk" x="543.3" y="622" text-anchor="middle">0.6</text>
+  <text class="tk" x="616.7" y="622" text-anchor="middle">0.8</text>
+  <text class="tk" x="690" y="622" text-anchor="middle">1.0</text>
+  <text class="lb" x="470" y="646" text-anchor="middle">Pooled pair Spearman ρ</text>
+</svg>

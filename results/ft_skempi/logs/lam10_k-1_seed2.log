@@ -1,0 +1,23 @@
+stage=skempi esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=10.0 seed=2
+  rows 4692  groups 154  train 3226 (labelled 3226) val 694 test 772
+  pairs train 60000 val 3000 test 8000  triples 40000
+  ep0 sup=6.040 con=0.072 val_group_rho=+0.135 val_pair_rho=+0.176 (107s)
+  ep1 sup=3.342 con=0.041 val_group_rho=+0.107 val_pair_rho=+0.045 (215s)
+  ep2 sup=2.685 con=0.031 val_group_rho=+0.106 val_pair_rho=+0.043 (323s)
+  ep3 sup=1.982 con=0.025 val_group_rho=+0.105 val_pair_rho=+0.057 (430s)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:400: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+  early stop at ep3 (best ep0)
+
+TEST {
+  "test_pair_spearman": 0.5823956644293123,
+  "test_pair_rmse": 2.9908185960628644,
+  "test_pair_mae": 2.376592720772105,
+  "test_group_spearman_mean": 0.06349001606192944,
+  "test_group_spearman_median": 0.0,
+  "test_n_groups_scored": 21,
+  "test_loop_violation": 0.30826887488365173,
+  "test_pred_sd": 2.7817296981811523,
+  "test_norm_loop_violation": 0.11081913353594883
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_antisym_lam10.0_all_seed2.json  (9.2 min)

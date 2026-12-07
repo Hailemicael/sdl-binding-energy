@@ -1,0 +1,64 @@
+stage=skempi esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=10.0 seed=0
+  rows 4692  groups 154  train 3218 (labelled 3218) val 719 test 755
+  pairs train 60000 val 3000 test 8000  triples 40000
+Traceback (most recent call last):
+  File "/home/hailemicaelyimer/Pictures/sdl/src/finetune.py", line 419, in <module>
+    main()
+  File "/home/hailemicaelyimer/Pictures/sdl/src/finetune.py", line 365, in main
+    con = (triple_residual(model, enc, tb) ** 2).mean()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/Pictures/sdl/src/finetune.py", line 187, in triple_residual
+    z = enc(model, idx_triples.reshape(-1))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/Pictures/sdl/src/finetune.py", line 176, in __call__
+    z = model.encode(self.ids[u], self.mask[u])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/Pictures/sdl/src/finetune.py", line 144, in encode
+    h = self.esm(input_ids=ids, attention_mask=mask).last_hidden_state
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/transformers/models/esm/modeling_esm.py", line 907, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/transformers/models/esm/modeling_esm.py", line 612, in forward
+    layer_outputs = layer_module(
+                    ^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/transformers/models/esm/modeling_esm.py", line 502, in forward
+    self_attention_outputs = self.attention(
+                             ^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/transformers/models/esm/modeling_esm.py", line 436, in forward
+    self_outputs = self.self(
+                   ^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/transformers/models/esm/modeling_esm.py", line 340, in forward
+    attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 84.00 MiB. GPU 0 has a total capacity of 15.73 GiB of which 51.56 MiB is free. Process 1560793 has 10.46 GiB memory in use. Including non-PyTorch memory, this process has 5.21 GiB memory in use. Of the allocated memory 5.02 GiB is allocated by PyTorch, and 49.20 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

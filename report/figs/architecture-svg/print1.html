@@ -1,0 +1,236 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page{size:180mm 120.5mm;margin:0}html,body{margin:0;padding:0}svg{display:block}</style></head><body><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 482" width="720" height="482" role="img" aria-label="Figure 1. a, Antisymmetric pairwise model over a shared ESM-2 encoder. b, Training and evaluation arms. c, Attained Spearman correlation against the attainable range on hBD-2. d, Attainable correlation as a function of the number of replicate trajectories averaged per peptide.">
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto-start-reverse">
+      <path d="M0,1.4 L10,5 L0,8.6 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto-start-reverse">
+      <path d="M0,1.4 L10,5 L0,8.6 z" fill="#8c9196"/>
+    </marker>
+    <marker id="a3" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="5.4" markerHeight="5.4" orient="auto-start-reverse">
+      <path d="M0,1.4 L10,5 L0,8.6 z" fill="#D55E00"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Helvetica, Arial, "Nimbus Sans", sans-serif; fill: #1a1a1a; }
+    .pl  { font-size: 12px; font-weight: 700; }
+    .lb  { font-size: 8.4px; }
+    .lbb { font-size: 8.4px; font-weight: 700; }
+    .sm  { font-size: 7.2px; fill: #44484d; }
+    .sb  { font-size: 6px; }
+    .mn  { font-family: "Courier New", monospace; font-size: 7.4px; fill: #44484d; }
+    .it  { font-style: italic; }
+    .bx  { fill: #ffffff; stroke: #1a1a1a; stroke-width: 0.9; }
+    .ln  { stroke: #1a1a1a; stroke-width: 0.9; fill: none; }
+    .lg  { stroke: #8c9196; stroke-width: 0.9; fill: none; }
+    .dg  { stroke: #8c9196; stroke-width: 0.9; fill: none; stroke-dasharray: 3 2; }
+    .ax  { stroke: #1a1a1a; stroke-width: 0.9; fill: none; }
+  </style>
+  <rect width="720" height="482" fill="#ffffff"/>
+
+  <!-- ============================ a ============================ -->
+  <text class="pl" x="8" y="16">a</text>
+
+  <rect class="bx" x="16" y="26" width="92" height="26" fill="#f2f3f4"/>
+  <text class="lb" x="62" y="38" text-anchor="middle">Peptide <tspan class="it">a</tspan></text>
+  <text class="mn" x="62" y="48" text-anchor="middle">VFCPRRYKQIGTC</text>
+
+  <rect class="bx" x="16" y="76" width="92" height="26" fill="#f2f3f4"/>
+  <text class="lb" x="62" y="88" text-anchor="middle">Peptide <tspan class="it">b</tspan></text>
+  <text class="mn" x="62" y="98" text-anchor="middle">VFCPR<tspan fill="#D55E00">A</tspan>YKQIGTC</text>
+
+  <rect class="bx" x="124" y="25" width="98" height="28" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="173" y="37" text-anchor="middle">ESM-2 encoder</text>
+  <text class="sm" x="173" y="47" text-anchor="middle">mean-pooled, <tspan class="it">d</tspan> = 480</text>
+
+  <rect class="bx" x="124" y="75" width="98" height="28" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="173" y="87" text-anchor="middle">ESM-2 encoder</text>
+  <text class="sm" x="173" y="97" text-anchor="middle">weights shared</text>
+
+  <path class="dg" d="M173,53 L173,75"/>
+  <text class="sb" x="178" y="67">tied</text>
+
+  <path class="ln" d="M108,39 L120,39" marker-end="url(#a1)"/>
+  <path class="ln" d="M108,89 L120,89" marker-end="url(#a1)"/>
+
+  <text class="lb it" x="228" y="36">z<tspan class="sb" dy="2">a</tspan></text>
+  <text class="lb it" x="228" y="86">z<tspan class="sb" dy="2">b</tspan></text>
+  <path class="ln" d="M222,39 L252,39"/>
+  <path class="ln" d="M222,89 L252,89"/>
+  <path class="ln" d="M252,39 L252,89"/>
+  <circle cx="252" cy="39" r="2" fill="#1a1a1a"/>
+  <circle cx="252" cy="89" r="2" fill="#1a1a1a"/>
+  <path class="ln" d="M252,42 L268,42" marker-end="url(#a1)"/>
+  <path class="ln" d="M252,86 L268,86" marker-end="url(#a1)"/>
+
+  <rect class="bx" x="272" y="30" width="80" height="22" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="312" y="45" text-anchor="middle"><tspan class="it">g</tspan>([z<tspan class="sb" dy="2">a</tspan><tspan dy="-2">, z</tspan><tspan class="sb" dy="2">b</tspan><tspan dy="-2">])</tspan></text>
+  <rect class="bx" x="272" y="76" width="80" height="22" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="312" y="91" text-anchor="middle"><tspan class="it">g</tspan>([z<tspan class="sb" dy="2">b</tspan><tspan dy="-2">, z</tspan><tspan class="sb" dy="2">a</tspan><tspan dy="-2">])</tspan></text>
+  <text class="sm" x="312" y="63" text-anchor="middle">one MLP, both orders</text>
+
+  <path class="ln" d="M352,41 L378,41 L378,54" marker-end="url(#a1)"/>
+  <path class="ln" d="M352,87 L378,87 L378,74" marker-end="url(#a1)"/>
+  <text class="sb" x="374" y="51" text-anchor="end">+</text>
+  <text class="sb" x="374" y="80" text-anchor="end">–</text>
+  <circle class="bx" cx="378" cy="64" r="9"/>
+  <text class="lb" x="378" y="68" text-anchor="middle">–</text>
+
+  <rect class="bx" x="400" y="52" width="122" height="24" fill="#fdf2e3" stroke="#E69F00"/>
+  <text class="lb" x="461" y="67" text-anchor="middle"><tspan class="it">f</tspan>(a,b) = predicted y<tspan class="sb" dy="2">b</tspan><tspan dy="-2"> – y</tspan><tspan class="sb" dy="2">a</tspan></text>
+  <path class="ln" d="M387,64 L396,64" marker-end="url(#a1)"/>
+
+  <text class="lbb" x="532" y="58">Exact for every weight</text>
+  <text class="sm" x="532" y="70"><tspan class="it">f</tspan>(a,b) = –<tspan class="it">f</tspan>(b,a)   and   <tspan class="it">f</tspan>(a,a) = 0</text>
+
+  <rect class="bx" x="400" y="92" width="122" height="22" fill="#eaf4ee" stroke="#009E73"/>
+  <text class="sm" x="461" y="106" text-anchor="middle">squared error on y<tspan class="sb" dy="2">b</tspan><tspan dy="-2"> – y</tspan><tspan class="sb" dy="2">a</tspan></text>
+  <path class="ln" d="M461,76 L461,88" marker-end="url(#a1)"/>
+
+  <rect class="bx" x="400" y="126" width="196" height="22" fill="#f4f9f6" stroke="#009E73"/>
+  <text class="sm" x="498" y="140" text-anchor="middle">+ λ (<tspan class="it">f</tspan>(a,b) + <tspan class="it">f</tspan>(b,c) + <tspan class="it">f</tspan>(c,a))²  loop penalty</text>
+  <path class="ln" d="M461,114 L461,122" marker-end="url(#a1)"/>
+
+  <text class="sm" x="16" y="128">Ablation heads</text>
+  <text class="sm" x="16" y="140">u(z<tspan class="sb" dy="2">b</tspan><tspan dy="-2">) – u(z</tspan><tspan class="sb" dy="2">a</tspan><tspan dy="-2">), Siamese · </tspan><tspan class="it">g</tspan>([z<tspan class="sb" dy="2">a</tspan><tspan dy="-2">, z</tspan><tspan class="sb" dy="2">b</tspan><tspan dy="-2">]), free-form</tspan></text>
+
+  <!-- ============================ b ============================ -->
+  <text class="pl" x="8" y="178">b</text>
+
+  <rect class="bx" x="16" y="188" width="116" height="28" fill="#f2f3f4"/>
+  <text class="lb" x="74" y="200" text-anchor="middle">SKEMPI 2.0</text>
+  <text class="sm" x="74" y="210" text-anchor="middle">340 complexes, experimental</text>
+
+  <rect class="bx" x="16" y="240" width="116" height="28" fill="#f2f3f4"/>
+  <text class="lb" x="74" y="252" text-anchor="middle">hBD-2</text>
+  <text class="sm" x="74" y="262" text-anchor="middle">281 peptides, MM-GBSA</text>
+
+  <rect class="bx" x="162" y="188" width="108" height="28" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="216" y="200" text-anchor="middle">Stage 1 fine-tune</text>
+  <text class="sm" x="216" y="210" text-anchor="middle">encoder + head</text>
+
+  <rect class="bx" x="300" y="188" width="108" height="28" fill="#e7eff8" stroke="#0072B2"/>
+  <text class="lb" x="354" y="200" text-anchor="middle">Stage 2 on hBD-2</text>
+  <text class="sm" x="354" y="210" text-anchor="middle">from stage-1 weights</text>
+
+  <rect class="bx" x="300" y="240" width="108" height="28"/>
+  <text class="lb" x="354" y="252" text-anchor="middle">Direct, no stage 1</text>
+  <text class="sm" x="354" y="262" text-anchor="middle">attributes the transfer</text>
+
+
+  <path class="ln" d="M132,202 L158,202" marker-end="url(#a1)"/>
+  <path class="ln" d="M270,202 L296,202" marker-end="url(#a1)"/>
+  <rect x="266" y="186" width="34" height="9" fill="#ffffff"/><text class="sb" x="283" y="193" text-anchor="middle">checkpoint</text>
+  <path class="ln" d="M132,254 L286,254 L286,202 L296,202" marker-end="url(#a1)"/>
+  <path class="ln" d="M286,254 L296,254" marker-end="url(#a1)"/>
+
+  <rect class="bx" x="442" y="186" width="136" height="38" fill="#eaf4ee" stroke="#009E73"/>
+  <text class="lb" x="510" y="200" text-anchor="middle">One evaluation protocol</text>
+  <text class="sm" x="510" y="211" text-anchor="middle">pooled pair Spearman ρ</text>
+  <text class="sm" x="510" y="220" text-anchor="middle">held-out groups, 3 paired seeds</text>
+  <path class="ln" d="M408,202 L438,202" marker-end="url(#a1)"/>
+  <path class="ln" d="M408,254 L424,254 L424,215 L438,215" marker-end="url(#a1)"/>
+  <text class="sm" x="16" y="292">Four further arms — latent-variable model and Reptile meta-initialisation on SKEMPI, LSTM/GRU baselines and generation on hBD-2 — share this protocol (Methods)</text>
+
+  <rect class="bx" x="442" y="240" width="136" height="38" fill="#fdefe8" stroke="#D55E00"/>
+  <text class="lb" x="510" y="253" text-anchor="middle" fill="#9c4500">Label-reliability ceiling</text>
+  <text class="sm" x="510" y="264" text-anchor="middle">rel = 1 – σ²<tspan font-size="5.2" dy="1.4">within</tspan><tspan dy="-1.4">/σ²</tspan><tspan font-size="5.2" dy="1.4">between</tspan><tspan dy="-1.4">, ρ</tspan><tspan font-size="5.2" dy="1.4">max</tspan><tspan dy="-1.4"> = √rel</tspan></text>
+  <text class="sm" x="510" y="274" text-anchor="middle">measured before any model is trained</text>
+  <path class="ln" stroke="#D55E00" d="M510,240 L510,228" marker-end="url(#a3)"/>
+
+  <text class="sm" x="610" y="232">Bounds every</text>
+  <text class="sm" x="610" y="242">hBD-2 arm</text>
+  <path class="dg" stroke="#D55E00" d="M578,255 L604,255 L604,215 L582,215" marker-end="url(#a3)"/>
+
+  <!-- ============================ c ============================ -->
+  <text class="pl" x="8" y="310">c</text>
+
+  <!-- attainable band -->
+  <rect x="227.5" y="330" width="50.4" height="98" fill="#fdefe8"/>
+  <text class="sb" x="252.7" y="326" text-anchor="middle" fill="#9c4500">attainable on hBD-2</text>
+  <text class="sb" x="252.7" y="334" text-anchor="middle" fill="#9c4500">ρ = 0.44 – 0.71</text>
+
+  <path class="dg" d="M145.3,330 L145.3,428"/>
+
+  <!-- axis -->
+  <path class="ax" d="M108,428 L332,428"/>
+  <g>
+    <path class="ax" d="M108,428 L108,431 M145.3,428 L145.3,431 M182.7,428 L182.7,431 M220,428 L220,431 M257.3,428 L257.3,431 M294.7,428 L294.7,431 M332,428 L332,431"/>
+    <text class="sb" x="108" y="440" text-anchor="middle">–0.2</text>
+    <text class="sb" x="145.3" y="440" text-anchor="middle">0</text>
+    <text class="sb" x="182.7" y="440" text-anchor="middle">0.2</text>
+    <text class="sb" x="220" y="440" text-anchor="middle">0.4</text>
+    <text class="sb" x="257.3" y="440" text-anchor="middle">0.6</text>
+    <text class="sb" x="294.7" y="440" text-anchor="middle">0.8</text>
+    <text class="sb" x="332" y="440" text-anchor="middle">1.0</text>
+  </g>
+  <text class="sm" x="220" y="454" text-anchor="middle">Pooled pair Spearman ρ</text>
+
+  <!-- rows -->
+  <text class="sm" x="104" y="356" text-anchor="end">SKEMPI 2.0, ESM-2</text>
+  <path class="ln" d="M164.4,353 L248.4,353"/>
+  <path class="ln" d="M164.4,349 L164.4,357 M248.4,349 L248.4,357"/>
+  <circle cx="206.4" cy="353" r="3.4" fill="#0072B2" stroke="none"/>
+
+  <text class="sm" x="104" y="384" text-anchor="end">hBD-2, two-stage</text>
+  <circle cx="155.2" cy="381" r="3.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9"/>
+
+  <text class="sm" x="104" y="408" text-anchor="end">hBD-2, direct</text>
+  <circle cx="163.1" cy="405" r="3.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9"/>
+
+  <text class="sb" x="338" y="356">+0.327 ± 0.225</text>
+  <text class="sb" x="338" y="384">+0.053</text>
+  <text class="sb" x="338" y="408">+0.095</text>
+
+  <!-- ============================ d ============================ -->
+  <text class="pl" x="392" y="310">d</text>
+
+  <!-- axes -->
+  <path class="ax" d="M466,338 L466,434 L690,434"/>
+  <g>
+    <path class="ax" d="M463,434 L466,434 M463,410 L466,410 M463,386 L466,386 M463,362 L466,362 M463,338 L466,338"/>
+    <text class="sb" x="459" y="437" text-anchor="end">0</text>
+    <text class="sb" x="459" y="413" text-anchor="end">0.25</text>
+    <text class="sb" x="459" y="389" text-anchor="end">0.50</text>
+    <text class="sb" x="459" y="365" text-anchor="end">0.75</text>
+    <text class="sb" x="459" y="341" text-anchor="end">1.00</text>
+  </g>
+  <text class="sm" x="438" y="386" text-anchor="middle" transform="rotate(-90 438 386)">Attainable ρ</text>
+  <g>
+    <path class="ax" d="M466,434 L466,437 M490.9,434 L490.9,437 M515.8,434 L515.8,437 M565.6,434 L565.6,437 M690,434 L690,437"/>
+    <text class="sb" x="466" y="446" text-anchor="middle">1</text>
+    <text class="sb" x="490.9" y="446" text-anchor="middle">2</text>
+    <text class="sb" x="515.8" y="446" text-anchor="middle">3</text>
+    <text class="sb" x="565.6" y="446" text-anchor="middle">5</text>
+    <text class="sb" x="690" y="446" text-anchor="middle">10</text>
+  </g>
+  <text class="sm" x="578" y="459" text-anchor="middle">Replicate trajectories averaged per peptide, <tspan class="it">R</tspan></text>
+
+  <!-- attained today -->
+  <path class="dg" d="M466,424.9 L690,424.9"/>
+  <text class="sb" x="688" y="421" text-anchor="end" fill="#44484d">attained today (ρ = 0.095)</text>
+
+  <!-- curves -->
+  <polyline class="ln" stroke="#009E73" fill="none" points="466,352.4 490.9,344.7 515.8,342.8 565.6,340.9 690,339.0"/>
+  <polyline class="ln" stroke="#0072B2" fill="none" points="466,365.8 490.9,350.5 515.8,346.6 565.6,342.8 690,340.9"/>
+  <polyline class="ln" stroke="#D55E00" fill="none" points="466,391.8 490.9,360.1 515.8,352.4 565.6,345.7 690,341.8"/>
+  <g stroke="none">
+    <circle cx="466" cy="352.4" r="2.6" fill="#009E73"/><circle cx="490.9" cy="344.7" r="2.6" fill="#009E73"/><circle cx="515.8" cy="342.8" r="2.6" fill="#009E73"/><circle cx="565.6" cy="340.9" r="2.6" fill="#009E73"/><circle cx="690" cy="339.0" r="2.6" fill="#009E73"/>
+    <circle cx="466" cy="365.8" r="2.6" fill="#0072B2"/><circle cx="490.9" cy="350.5" r="2.6" fill="#0072B2"/><circle cx="515.8" cy="346.6" r="2.6" fill="#0072B2"/><circle cx="565.6" cy="342.8" r="2.6" fill="#0072B2"/><circle cx="690" cy="340.9" r="2.6" fill="#0072B2"/>
+    <circle cx="466" cy="391.8" r="2.6" fill="#D55E00"/><circle cx="490.9" cy="360.1" r="2.6" fill="#D55E00"/><circle cx="515.8" cy="352.4" r="2.6" fill="#D55E00"/><circle cx="565.6" cy="345.7" r="2.6" fill="#D55E00"/><circle cx="690" cy="341.8" r="2.6" fill="#D55E00"/>
+  </g>
+
+  <!-- legend -->
+  <g>
+    <text class="sb" x="536" y="380" fill="#44484d">σ<tspan font-size="4.6" dy="1.4">within</tspan><tspan dy="-1.4"> (kcal mol</tspan><tspan font-size="4.6" dy="-2">–1</tspan><tspan dy="2">)</tspan></text>
+    <line x1="536" y1="388" x2="550" y2="388" stroke="#009E73" stroke-width="1.2"/>
+    <circle cx="543" cy="388" r="2.2" fill="#009E73"/>
+    <text class="sb" x="555" y="390">6.3</text>
+    <line x1="536" y1="399" x2="550" y2="399" stroke="#0072B2" stroke-width="1.2"/>
+    <circle cx="543" cy="399" r="2.2" fill="#0072B2"/>
+    <text class="sb" x="555" y="401">8.5</text>
+    <line x1="536" y1="410" x2="550" y2="410" stroke="#D55E00" stroke-width="1.2"/>
+    <circle cx="543" cy="410" r="2.2" fill="#D55E00"/>
+    <text class="sb" x="555" y="412">10.8</text>
+  </g>
+</svg>
+</body></html>

@@ -1,0 +1,30 @@
+
+physics feature vs energy (Spearman, all 281):
+  net_charge       -0.002
+  n_pos            +0.022
+  n_neg            +0.059
+  hydrophobicity   -0.041
+  volume           -0.068
+  n_aromatic       -0.092
+  n_cys            -0.038
+  n_gly_pro        -0.015
+  blosum_to_wt     +0.042
+
+=== MULTI-FIDELITY   ESM-2 35M
+  phys_ridge     pair +0.012 ± 0.095   seq -0.001   5-fold OOF -0.042 ± 0.008
+  ridge          pair +0.102 ± 0.082   seq +0.092   5-fold OOF +0.079 ± 0.018
+  concat_ridge   pair +0.091 ± 0.079   seq +0.084   5-fold OOF +0.068 ± 0.019
+  gp_white       pair +0.094 ± 0.104   seq +0.136   5-fold OOF -0.042 ± 0.027
+  concat_gp      pair +0.075 ± 0.131   seq +0.109   5-fold OOF -0.104 ± 0.023
+  mf_delta       pair +0.009 ± 0.091   seq -0.002   5-fold OOF -0.046 ± 0.011
+  mf_delta_mag   pair +0.105 ± 0.112   seq +0.096   5-fold OOF +0.041 ± 0.027
+
+=== MULTI-FIDELITY   ESM-2 650M
+  phys_ridge     pair +0.012 ± 0.095   seq -0.001   5-fold OOF -0.042 ± 0.008
+  ridge          pair +0.130 ± 0.088   seq +0.135   5-fold OOF +0.095 ± 0.032
+  concat_ridge   pair +0.116 ± 0.094   seq +0.119   5-fold OOF +0.082 ± 0.034
+  gp_white       pair -0.020 ± 0.123   seq -0.015   5-fold OOF -0.062 ± 0.035
+  concat_gp      pair +0.004 ± 0.117   seq +0.013   5-fold OOF -0.089 ± 0.042
+  mf_delta       pair +0.014 ± 0.093   seq +0.004   5-fold OOF -0.048 ± 0.019
+  mf_delta_mag   pair +0.093 ± 0.083   seq +0.084   5-fold OOF +0.046 ± 0.040
+wrote /home/hailemicaelyimer/Pictures/sdl/results/lastchance/mf.json

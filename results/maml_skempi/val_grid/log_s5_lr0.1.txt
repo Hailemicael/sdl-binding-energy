@@ -1,0 +1,34 @@
+seed=0 k=3 split=val  encoder=best_antisym_lam0.0_k3_seed0.pt  Z=(4692, 480)  (30s)
+  meta iter 0/500  query loss 4339.757  (30s)
+  meta iter 100/500  query loss nan  (44s)
+  meta iter 200/500  query loss nan  (59s)
+  meta iter 300/500  query loss nan  (74s)
+  meta iter 400/500  query loss nan  (88s)
+eval tasks: 23
+  ft_noad       n= 23  rho = +0.049 +- 0.417
+  ft            n= 23  rho = +0.085 +- 0.422  support 3.94 -> 0.37
+  ft_sgd        n= 23  rho = +0.058 +- 0.413  support 4.01 -> 3.13
+/home/hailemicaelyimer/Pictures/sdl/src/maml.py:332: RuntimeWarning: Mean of empty slice.
+  s = {"n_tasks": int(len(v)), "mean": float(v.mean()),
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/core/_methods.py:206: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/core/_methods.py:163: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/hailemicaelyimer/miniconda3/envs/protguard/lib/python3.11/site-packages/numpy/core/_methods.py:198: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+  maml_noad     n=  0  rho = +nan +- nan
+  maml          n=  0  rho = +nan +- nan  support nan -> nan
+  reptile_noad  n= 23  rho = +0.213 +- 0.308
+  reptile       n= 23  rho = +0.158 +- 0.404  support 4.17 -> 0.27
+
+/home/hailemicaelyimer/Pictures/sdl/src/maml.py:349: RuntimeWarning: Mean of empty slice.
+  return {"mean": float(d.mean()), "improved": int((d > 0).sum()),
+  maml_minus_ft_sgd          +nan  improved 0/0
+  maml_minus_ft              +nan  improved 0/0
+  maml_gain_from_adapting    +nan  improved 0/0
+  ft_sgd_gain_from_adapting  +0.009  improved 10/23
+  maml_minus_reptile         +nan  improved 0/0
+
+wrote results/maml_skempi/val_grid/result_s5_lr0.1_val_k3_seed0.json  (109s)

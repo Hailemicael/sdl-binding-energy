@@ -1,0 +1,17 @@
+stage=skempi latent=16 beta=1.0 gamma=1.0 delta=0.0 no_vae=0 seed=2
+  train 3226 (labelled 300) val 694 test 772  pairs 300
+  [vae] ep0 loss=1.3116 rec=0.9223 kl=0.0217 cyc=0.04282 dis=0.07965 (1s)
+  [vae] ep50 loss=0.0846 rec=0.0276 kl=0.0476 cyc=0.00587 dis=0.02569 (4s)
+  [vae] ep100 loss=0.0734 rec=0.0260 kl=0.0427 cyc=0.00493 dis=0.02056 (8s)
+  [vae] ep150 loss=0.0692 rec=0.0223 kl=0.0437 cyc=0.00506 dis=0.01374 (11s)
+  [vae] ep200 loss=0.0662 rec=0.0205 kl=0.0390 cyc=0.00527 dis=0.01081 (14s)
+  [vae] ep250 loss=0.0628 rec=0.0210 kl=0.0384 cyc=0.00493 dis=0.00976 (18s)
+  [vae] ep299 loss=0.0620 rec=0.0201 kl=0.0375 cyc=0.00411 dis=0.01038 (22s)
+  latent: 16/16 dimensions active (posterior collapse check)
+
+TEST {
+  "test_pair_spearman": 0.2025781062012133,
+  "test_pair_rmse": 3.793278804763096,
+  "test_pred_sd": 1.2716388702392578
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/vae_skempi/result_vae_L16_b1.0_g1.0_d0.0_k3_seed2.json

@@ -1,0 +1,57 @@
+% Architecture figure (TikZ), included in a figure* environment.
+\begin{tikzpicture}[
+  font=\footnotesize, >=Stealth, line cap=round,
+  res/.style={draw=#1!70!black, fill=#1!18, rounded corners=0.6pt, minimum width=3.9mm, minimum height=4.6mm, inner sep=0pt, font=\scriptsize\ttfamily},
+  layer/.style={draw=black!55, rounded corners=1.5pt, minimum width=25mm, minimum height=5mm, inner sep=1pt, font=\scriptsize},
+  frozen/.style={layer, fill=black!8},
+  tuned/.style={layer, fill=orange!22, draw=orange!70!black},
+  vec/.style={draw=blue!60!black, fill=blue!12, rounded corners=1pt, minimum width=3.4mm, minimum height=8mm},
+  box/.style={draw=#1!65!black, fill=#1!10, rounded corners=3pt, inner sep=3pt, align=center},
+  arr/.style={->, thick, black!65},
+  lab/.style={font=\footnotesize\bfseries, text=black!75},
+  note/.style={font=\scriptsize, text=black!60, align=center},
+]
+% ---------- 1: inputs ----------
+\node[lab] at (1.45,4.35) {1\;\;Two sequences};
+\foreach \c [count=\i from 0] in {V,F,C,P,R,R,Y} { \node[res=blue] at (0.25+\i*0.4,3.2) {\c}; }
+\node[font=\scriptsize] at (3.25,3.2) {$\cdots$};
+\node[anchor=east] at (-0.2,3.2) {$a$};
+\foreach \c [count=\i from 0] in {V,F,C,P,W,R,Y} { \node[res=red] at (0.25+\i*0.4,1.1) {\c}; }
+\node[font=\scriptsize] at (3.25,1.1) {$\cdots$};
+\node[anchor=east] at (-0.2,1.1) {$b$};
+\node[note] at (1.5,0.2) {same complex;\\$b$ differs from $a$ by a mutation};
+% ---------- 2: encoder ----------
+\node[lab] at (5.9,4.35) {2\;\;Shared ESM-2 encoder};
+\node[tuned] (l4) at (5.9,3.55) {layers 9--12};
+\node[tuned] (l3) at (5.9,2.95) {layers 5--8};
+\node[frozen] (l2) at (5.9,2.35) {layers 1--4 (frozen)};
+\node[frozen] (l1) at (5.9,1.75) {token embedding};
+\node[draw=black!40, dashed, rounded corners=3pt, fit=(l1)(l4), inner sep=3.5pt] (enc) {};
+\node[note] at (5.9,1.05) {35M parameters,\\one set of weights for $a$ and $b$};
+\draw[arr] (3.7,3.2) -- (enc.west |- 0,3.05) ;
+\draw[arr] (3.7,1.1) -- (4.35,1.95);
+% ---------- pooling and embeddings ----------
+\node[note] at (7.75,3.95) {mean-pool};
+\draw[arr] (enc.east |- 0,3.2) -- (8.0,3.2);
+\draw[arr] (enc.east |- 0,2.1) -- (8.0,2.1);
+\node[vec] (za) at (8.3,3.2) {}; \node[anchor=west, inner sep=2pt] at (za.east) {$z_a$};
+\node[vec] (zb) at (8.3,2.1) {}; \node[anchor=west, inner sep=2pt] at (zb.east) {$z_b$};
+% ---------- 3: pair head ----------
+\node[lab] at (11.6,4.35) {3\;\;Antisymmetric pair head};
+\node[box=green, minimum width=24mm, minimum height=7mm] (g1) at (11.6,3.35) {$g\big([z_a,\,z_b]\big)$};
+\node[box=green, minimum width=24mm, minimum height=7mm] (g2) at (11.6,1.75) {$g\big([z_b,\,z_a]\big)$};
+\draw[arr] (9.1,3.2) -- (g1.west); \draw[arr] (9.1,2.1) -- (g2.west);
+\draw[arr, black!40] (9.1,3.2) -- (g2.west); \draw[arr, black!40] (9.1,2.1) -- (g1.west);
+\node[note] at (11.6,0.95) {the \emph{same} 2-layer MLP $g$\\(256 units) in both orders};
+\node[circle, draw=black!70, fill=white, inner sep=1pt] (sub) at (13.65,2.55) {$-$};
+\draw[arr] (g1.east) -- (sub); \draw[arr] (g2.east) -- (sub);
+% ---------- output ----------
+\node[box=violet, minimum width=30mm] (out) at (16.1,2.55) {$f(a,b)=g_{ab}-g_{ba}$\\[1pt]\scriptsize predicted $y_b-y_a$};
+\draw[arr] (sub) -- (out);
+\node[note, text=violet!60!black] at (16.1,1.45) {$f(a,b)=-f(b,a)$,\;$f(a,a)=0$\\\textbf{by construction}};
+\node[box=gray, minimum width=30mm, font=\scriptsize] (loss) at (16.1,3.85) {squared error against\\true $\Delta\Delta G_b-\Delta\Delta G_a$};
+\draw[arr, dashed] (out) -- (loss);
+% legend
+\node[tuned, minimum width=4mm, minimum height=3mm] at (4.1,-0.55) {}; \node[font=\scriptsize, anchor=west] at (4.35,-0.55) {fine-tuned};
+\node[frozen, minimum width=4mm, minimum height=3mm] at (6.1,-0.55) {}; \node[font=\scriptsize, anchor=west] at (6.35,-0.55) {frozen};
+\end{tikzpicture}

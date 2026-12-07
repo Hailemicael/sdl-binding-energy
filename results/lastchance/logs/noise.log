@@ -1,0 +1,25 @@
+
+=== NOISE-AWARE   ESM-2 35M
+  ridge          pair +0.102 ± 0.082   seq +0.092   5-fold OOF +0.079 ± 0.018
+  huber          pair +0.066 ± 0.094   seq +0.059   5-fold OOF +0.054 ± 0.017
+  wridge_frame   pair +0.091 ± 0.083   seq +0.088   5-fold OOF +0.118 ± 0.008
+  wridge_mag     pair +0.128 ± 0.115   seq +0.131   5-fold OOF +0.117 ± 0.015
+  gp_white       pair +0.094 ± 0.104   seq +0.136   5-fold OOF -0.042 ± 0.027
+  gp_const       pair +0.093 ± 0.104   seq +0.133   5-fold OOF -0.105 ± 0.013
+  gp_frame       pair +0.099 ± 0.103   seq +0.148   5-fold OOF -0.081 ± 0.012
+  gp_mag         pair +0.128 ± 0.099   seq +0.132   5-fold OOF +0.069 ± 0.024
+  gp_mag_runs    pair +0.128 ± 0.099   seq +0.132   5-fold OOF +0.067 ± 0.025
+  gp_frame_runs  pair +0.082 ± 0.104   seq +0.119   5-fold OOF -0.078 ± 0.010
+
+=== NOISE-AWARE   ESM-2 650M
+  ridge          pair +0.130 ± 0.088   seq +0.135   5-fold OOF +0.095 ± 0.032
+  huber          pair +0.054 ± 0.138   seq +0.041   5-fold OOF +0.031 ± 0.040
+  wridge_frame   pair +0.122 ± 0.124   seq +0.129   5-fold OOF +0.101 ± 0.034
+  wridge_mag     pair +0.128 ± 0.112   seq +0.133   5-fold OOF +0.105 ± 0.015
+  gp_white       pair -0.020 ± 0.123   seq -0.015   5-fold OOF -0.062 ± 0.035
+  gp_const       pair -0.024 ± 0.103   seq -0.019   5-fold OOF -0.064 ± 0.032
+  gp_frame       pair +0.010 ± 0.098   seq +0.021   5-fold OOF -0.042 ± 0.041
+  gp_mag         pair +0.116 ± 0.064   seq +0.117   5-fold OOF +0.062 ± 0.029
+  gp_mag_runs    pair +0.112 ± 0.063   seq +0.113   5-fold OOF +0.057 ± 0.030
+  gp_frame_runs  pair -0.010 ± 0.093   seq +0.011   5-fold OOF -0.060 ± 0.039
+wrote /home/hailemicaelyimer/Pictures/sdl/results/lastchance/noise.json

@@ -1,0 +1,19 @@
+% Single-column version (89 mm): panels a and b only.
+% Use \begin{figure} (not figure*) so it sits in one column.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/architecture-1col}
+\caption{\textbf{Label reliability, not model capacity, is the binding
+constraint.} \textbf{(a)} The antisymmetric pairwise model. A shared ESM-2
+encoder embeds both peptides, one MLP $g$ is applied to the concatenation in
+both orders, and the difference is the prediction, so $f(a,b) = -f(b,a)$ and
+$f(a,a) = 0$ hold for every parameter setting rather than being learned.
+\textbf{(b)} Attained pooled pair Spearman $\rho$. The filled point is
+SKEMPI~2.0, whose labels are experimental (mean $\pm$ s.d. over three seeds);
+open points are hBD-2 under the identical architecture, loss and protocol. The
+shaded band, $\rho = 0.44$--$0.71$, is the range attainable on hBD-2 given a
+within-sequence noise of $8.5$--$10.8$~kcal\,mol$^{-1}$ against a
+between-sequence spread of $12.0$~kcal\,mol$^{-1}$; it is measured from
+replicate trajectories before any model is trained.}
+\label{fig:arch}
+\end{figure}

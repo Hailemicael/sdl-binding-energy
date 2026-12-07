@@ -1,0 +1,20 @@
+target=hbd2 seed=0 k=3
+meta-train tasks: 100 complexes  (of 100 train / 23 val / 31 test)
+reptile: 400 iters x 50 inner steps (inner lr 0.001, meta lr 0.1)
+paired fine-tuned init: best_antisym_lam0.0_k3_seed0.pt
+  meta iter 0/400  (5s)
+  meta iter 100/400  (249s)
+  meta iter 200/400  (493s)
+  meta iter 300/400  (738s)
+meta-training done (982s)
+eval tasks: 1
+  meta       n=  1  pooled rho = -0.103 +- 0.000   support loss 74.36 -> 1.01
+  meta_noad  n=  1  pooled rho = -0.112 +- 0.000
+  ft         n=  1  pooled rho = -0.176 +- 0.000   support loss 76.44 -> 0.07
+  ft_noad    n=  1  pooled rho = -0.264 +- 0.000
+
+meta - ft (paired over 1 tasks): +0.074  improved 1/1
+adaptation gain for meta (1 tasks): +0.009  improved 1/1
+adaptation gain for ft (1 tasks): +0.087  improved 1/1
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/result_k3_seed0.json  (985.6s)

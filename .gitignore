@@ -1,0 +1,39 @@
+# environments and caches
+__pycache__/
+*.pyc
+cache/
+.ipynb_checkpoints/
+
+# model checkpoints and other large artefacts
+*.pt
+*.pth
+*.ckpt
+results/SYNTHETIC_DO_NOT_USE/
+
+# data (see data/README.md for how to obtain it)
+data/*.csv
+datag/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.blg
+report/*.synctex.gz
+report/cvpr_kit/
+report/paper_cvpr_new.tex
+report/paper_cvpr_homemade.tex
+report/paper_cvpr_hbd2core.tex
+report/paper.aux
+report/paper.log
+report/paper.out
+report/paper.fls
+report/paper.fdb_latexmk
+report/paper.pdf
+report/paper.tex
+report/report.*
+report/fig_*.png
+report/index.html
+annotated-proposal.pdf

@@ -1,0 +1,26 @@
+stage=skempi encoder=gru arch=antisym lam=0.0 seed=1
+  train 3096 (labelled 300) val 417 test 1179  pairs 300
+  GRU parameters: 1.23M (ESM-2 35M for reference)
+  ep0 sup=3.133 con=0.000 val_group_rho=+0.075 (39s)
+  ep1 sup=1.124 con=0.000 val_group_rho=+0.228 (78s)
+  ep2 sup=0.262 con=0.000 val_group_rho=+0.150 (117s)
+  ep3 sup=0.103 con=0.000 val_group_rho=+0.167 (155s)
+  ep4 sup=0.061 con=0.000 val_group_rho=+0.147 (193s)
+  ep5 sup=0.034 con=0.000 val_group_rho=+0.138 (231s)
+  ep6 sup=0.028 con=0.000 val_group_rho=+0.123 (269s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines_seq.py:248: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=dev)["model"])
+  early stop at ep6 (best ep1)
+
+TEST {
+  "test_pair_spearman": 0.14289836187663632,
+  "test_pair_rmse": 3.1637142262799856,
+  "test_pair_mae": 2.188820457480012,
+  "test_group_spearman_mean": 0.05820929900357219,
+  "test_group_spearman_median": 0.04642417303134796,
+  "test_n_groups_scored": 20,
+  "test_loop_violation": 0.8766868710517883,
+  "test_pred_sd": 2.487034559249878,
+  "test_norm_loop_violation": 0.35250289055742295
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_gru_antisym_lam0.0_k3_seed1.json  (4.9 min)

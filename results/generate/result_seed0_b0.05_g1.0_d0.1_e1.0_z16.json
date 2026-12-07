@@ -1,0 +1,72 @@
+{
+  "args": {
+    "esm": "facebook/esm2_t12_35M_UR50D",
+    "seed": 0,
+    "latent": 16,
+    "hidden": 256,
+    "epochs": 120,
+    "batch": 32,
+    "lr": 0.001,
+    "beta": 0.05,
+    "gamma": 1.0,
+    "delta": 0.1,
+    "eta": 1.0,
+    "cross_every": 4,
+    "n_candidates": 256,
+    "init_from": "posterior",
+    "jitter": 2.0,
+    "opt_steps": 300,
+    "opt_lr": 0.05,
+    "rho": 0.05,
+    "anchor": 0.3,
+    "rep": 0.1,
+    "rep_cap": 6.0,
+    "no_generate": true,
+    "score_with": "",
+    "out": "",
+    "device": "cuda"
+  },
+  "result": {
+    "seed": 0,
+    "esm": "facebook/esm2_t12_35M_UR50D",
+    "latent": 16,
+    "beta": 0.05,
+    "gamma": 1.0,
+    "delta": 0.1,
+    "eta": 1.0,
+    "n": 281,
+    "length": 13,
+    "recon_acc": {
+      "train": 0.874316930770874,
+      "val": 0.8626373410224915,
+      "test": 0.8296703696250916
+    },
+    "energy_spearman": {
+      "train": 0.7528312213284328,
+      "val": 0.12381994256749751,
+      "test": 0.2036603496597707
+    },
+    "test_ce": 0.9404913783073425,
+    "active_dims": 16,
+    "kl_per_dim": [
+      0.3449,
+      0.1941,
+      0.1836,
+      0.9846,
+      0.8332,
+      0.2098,
+      0.2094,
+      0.4369,
+      0.0572,
+      2.4849,
+      0.2263,
+      0.6116,
+      0.1863,
+      0.9053,
+      0.3401,
+      0.2861
+    ],
+    "test_cross_check_mse": 0.20730212330818176,
+    "seconds": 8.7
+  }
+}

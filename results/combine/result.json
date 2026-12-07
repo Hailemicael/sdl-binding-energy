@@ -1,0 +1,125 @@
+{
+  "wt": "VFCPRRYKQIGTC",
+  "e_wt": -30.295,
+  "n_train": 248,
+  "n_test": 33,
+  "results": [
+    {
+      "model": "additive (sum of singles)",
+      "n": 33,
+      "rho_all": 0.171,
+      "rho_ham_lt13": 0.062
+    },
+    {
+      "model": "frozen ESM-2 + ridge (a=10)",
+      "n": 33,
+      "rho_all": 0.288,
+      "rho_ham_lt13": 0.089
+    },
+    {
+      "model": "frozen ESM-2 + MLP (seed 0)",
+      "n": 33,
+      "rho_all": 0.21,
+      "rho_ham_lt13": 0.041
+    },
+    {
+      "model": "frozen ESM-2 + MLP (seed 1)",
+      "n": 33,
+      "rho_all": 0.222,
+      "rho_ham_lt13": 0.068
+    },
+    {
+      "model": "frozen ESM-2 + MLP (seed 2)",
+      "n": 33,
+      "rho_all": 0.198,
+      "rho_ham_lt13": 0.023
+    },
+    {
+      "model": "frozen ESM-2 + MLP (mean of 3)",
+      "n": 33,
+      "rho_all": 0.195,
+      "rho_ham_lt13": 0.02
+    }
+  ],
+  "enumeration": {
+    "n_doubles": 28158,
+    "additive_vs_learned_rho": 0.645538597331001,
+    "top": [
+      {
+        "sequence": "VFCPRLYFQIGTC",
+        "additive": -57.26,
+        "learned": -21.7084903717041
+      },
+      {
+        "sequence": "VFKPRRYFQIGTC",
+        "additive": -53.004999999999995,
+        "learned": -17.062936782836914
+      },
+      {
+        "sequence": "VFCPRRYFQIYTC",
+        "additive": -51.74,
+        "learned": -21.70216178894043
+      },
+      {
+        "sequence": "VFKPRLYKQIGTC",
+        "additive": -50.98499999999999,
+        "learned": -21.453065872192383
+      },
+      {
+        "sequence": "VFCPRLYKQIYTC",
+        "additive": -49.72,
+        "learned": -20.413572311401367
+      },
+      {
+        "sequence": "VFCPWRYFQIGTC",
+        "additive": -49.635,
+        "learned": -27.76226806640625
+      },
+      {
+        "sequence": "VFIPRRYFQIGTC",
+        "additive": -48.19,
+        "learned": -21.28534698486328
+      },
+      {
+        "sequence": "VFCPWLYKQIGTC",
+        "additive": -47.614999999999995,
+        "learned": -24.293792724609375
+      },
+      {
+        "sequence": "VFIPRLYKQIGTC",
+        "additive": -46.169999999999995,
+        "learned": -24.27128028869629
+      },
+      {
+        "sequence": "VFKPRRYKQIYTC",
+        "additive": -45.464999999999996,
+        "learned": -21.641128540039062
+      },
+      {
+        "sequence": "VFCPRRYFQIGRC",
+        "additive": -45.085,
+        "learned": -24.063867568969727
+      },
+      {
+        "sequence": "VFCPRRYFQIGTK",
+        "additive": -44.385,
+        "learned": -11.681171417236328
+      },
+      {
+        "sequence": "VFCPRHYFQIGTC",
+        "additive": -44.115,
+        "learned": -22.071447372436523
+      },
+      {
+        "sequence": "VFKPWRYKQIGTC",
+        "additive": -43.35999999999999,
+        "learned": -16.335107803344727
+      },
+      {
+        "sequence": "VFCPRLYKQIGRC",
+        "additive": -43.065,
+        "learned": -4.111786365509033
+      }
+    ]
+  }
+}

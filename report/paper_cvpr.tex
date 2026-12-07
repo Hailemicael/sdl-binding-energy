@@ -1,0 +1,654 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage{cvpr}
+\usepackage{times}
+\usepackage{epsfig}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,arrows.meta,calc}
+\usepackage[breaklinks=true,bookmarks=false]{hyperref}
+\setlist{nosep,leftmargin=1.4em}
+\cvprfinalcopy
+\def\cvprPaperID{****}
+\def\ie{\emph{i.e.}}
+\def\eg{\emph{e.g.}}
+\begin{document}
+
+\title{Learning Binding-Energy Changes from Few Labels:\\
+A SKEMPI Study and a SARS-CoV-2 Peptide Application}
+\author{Hailemicael Lulseged Yimer\\
+Department of Applied Engineering Technology\\
+North Carolina A\&T State University}
+\maketitle
+
+\begin{abstract}
+Predicting how a mutation changes the binding strength of two proteins from sequence
+alone would speed up drug and vaccine design, but measured labels are scarce, and
+simulated labels are noisy. We ask how far a pretrained protein language model can go in
+this regime. We build an antisymmetric pairwise model on ESM-2 that scores the energy
+difference between two sequences, so that swapping them flips the sign by construction,
+and compare it with from-scratch encoders, Gaussian processes, LoRA, meta-learning and
+a loop-consistency penalty on SKEMPI~2.0 (4{,}538 mutations in 154 complexes, evaluated on
+held-out complexes). Pretraining pays off mainly when labels are very scarce: with three
+labelled mutants per complex it beats an LSTM or GRU by $0.10$ in Spearman $\rho$, but by
+only $0.02$ with all labels, and a Gaussian process on frozen embeddings reaches
+$\rho=0.46$. None of the other methods helps reliably. We then apply the same tools to 281
+peptide variants that bind the SARS-CoV-2 spike, with MM-GBSA simulation energies as
+labels. There every method stalls at $\rho\approx0.1$, while SKEMPI cut to the same 183
+labels still gives $0.27$, so the cause is not dataset size. Repeated simulations of one
+peptide differ by 8--11 kcal/mol, which caps $\rho$ at $0.44$--$0.71$. Modelling noise that
+grows with binding strength is the only change that helps, and only slightly. More
+replicate simulations of the strongest binders would matter more than a bigger model.
+\end{abstract}
+
+%==============================================================================
+\section{Introduction}
+
+A mutation can strengthen or weaken the way two proteins stick together. Predicting
+the size of that change from sequence alone is attractive: no structure is needed and
+many variants can be scored quickly. The trouble is that experimental labels are
+expensive, so models must learn from few of them. Protein language models such as
+ESM-2 \cite{lin2023esm2} are trained on large unlabelled sequence collections,
+which should help.
+
+This report asks how far that help goes. Our core study is on SKEMPI~2.0
+\cite{jankauskaite2019skempi}, a curated benchmark with a few thousand measured
+changes. We then use what we learned on an application with a very different kind of
+label: binding energies of peptides to the SARS-CoV-2 spike, computed by
+MM-GBSA from molecular-dynamics simulations.
+
+\textbf{Questions.}
+\begin{enumerate}[label=\textbf{Q\arabic*.}]
+\item How well does a fine-tuned protein language model with an antisymmetric
+pairwise head predict binding changes, and when does pretraining beat training from
+scratch?
+\item Do methods made for small data (Gaussian processes, LoRA, meta-learning,
+a consistency penalty) improve on it?
+\item Does the same approach work on simulated SARS-CoV-2 peptide labels? If not,
+is the cause too little data, or poor labels?
+\end{enumerate}
+
+\textbf{Challenges.} Labels are few. Results on SKEMPI vary strongly across
+random splits. The simulated labels are noisy, and most peptides were simulated once.
+
+\textbf{Contributions.}
+\begin{itemize}
+\item A controlled study on SKEMPI of an antisymmetric pairwise model against
+from-scratch encoders at three label budgets (Section~\ref{sec:skempi}).
+\item A comparison of Gaussian processes, LoRA, Reptile, MAML and a consistency
+penalty on the same splits, with paired tests (Section~\ref{sec:skempi}).
+\item An application to SARS-CoV-2 peptides that uses SKEMPI as a
+size-matched control to show that label noise, not dataset size, is the limit,
+and that measures this noise from replicate simulations (Section~\ref{sec:app}).
+\end{itemize}
+
+\textbf{Main findings.} Pretraining helps mainly when labels are very scarce.
+Standard small-data methods give no reliable gain on SKEMPI. On the peptide
+application every method ends at $\rho\approx0.1$ while the SKEMPI control reaches
+$0.27$ with the same number of labels, which points to the labels.
+
+%==============================================================================
+\section{Related Work and Background}
+
+\textbf{Protein language models.} ESM-2~\cite{lin2023esm2} and its predecessors
+\cite{rives2021esm1b} are transformers trained to fill in masked amino acids in
+hundreds of millions of sequences. Their internal vectors help predict mutation
+effects~\cite{meier2021zeroshot}. A small supervised head on top is the usual way to
+predict binding changes. Our work asks how this behaves as labels become scarce.
+
+\textbf{Predicting differences; antisymmetry.} Binding \emph{changes} are the quantity
+of interest, and a good model should satisfy $f(a,b)=-f(b,a)$.
+Benevenuta et al.~\cite{benevenuta2021antisymmetry} show that models without this
+property develop a bias. We build it into the architecture. Our benchmark is SKEMPI~2.0
+\cite{jankauskaite2019skempi}.
+
+\textbf{Learning from few labels.} Meta-learning prepares a model to adapt from a
+handful of examples: MAML~\cite{finn2017maml} uses second-order gradients and Reptile
+\cite{nichol2018reptile} a cheaper first-order update. Gaussian processes
+\cite{rasmussen2006gp} are a classic small-data method with built-in uncertainty.
+LoRA~\cite{hu2022lora} trains only small low-rank adapters on a large model.
+Active learning~\cite{settles2009al} chooses which examples to label next.
+
+\textbf{Noisy labels and simulation.} Surveys on label noise~\cite{frenay2014noise}
+describe robust losses such as Huber's~\cite{huber1964robust} and re-weighting, usually
+for noise that is the same everywhere. Multi-fidelity methods~\cite{kennedy2001mf} combine
+cheap rough estimates with expensive accurate ones. MM-GBSA estimates binding energy
+from simulation snapshots; it is fast but sensitive to sampling
+\cite{genheden2015mmgbsa}. Classical test theory~\cite{spearman1904} says a noisy target
+limits how well any predictor can correlate with it.
+
+\textbf{What is new here.} We do not propose a new architecture. We provide a
+controlled comparison on SKEMPI, and use it as a diagnostic tool on a noisy
+simulation-derived data set.
+
+%==============================================================================
+\section{Data and Preprocessing}
+\label{sec:data}
+
+\subsection{SKEMPI 2.0 (core data)}
+
+We build a sequence-level view of SKEMPI~2.0~\cite{jankauskaite2019skempi}: each
+recorded mutation is applied to its PDB chain, and affinities are converted to
+$\Delta\Delta G=RT\ln(K_d^{\rm mut}/K_d^{\rm wt})$ in kcal/mol. We use the
+\texttt{Mutation(s)\_cleaned} field, because the other mutation field does not match the
+bundled structures and silently drops about two thirds of the rows. We keep chains up
+to 300 residues and complexes with at least six variants. This leaves
+\textbf{4{,}538 mutants in 154 complexes}. Across all records
+$\Delta\Delta G$ has mean $+1.07$, SD $1.98$, and range $[-12.2,+12.2]$ kcal/mol.
+
+Each complex is a \emph{group}: one wild-type row ($y=0$) and one row per mutant
+($y=\Delta\Delta G$). Because values are relative to each complex's own wild type, they
+are comparable across complexes. \textbf{Splits} hold out whole complexes, so no
+complex is on both sides: for seed 0, 100 training, 23 validation and 31 test
+complexes (3{,}118 / 696 / 724 mutants). We use three seeds. A seed fixes the split, the
+initialisation and the pair sampling together, so comparisons at one seed are paired.
+\textbf{Label budget:} $k=3$, $k=8$ or all labelled sequences kept per training complex,
+which simulates scarcity.
+
+\textbf{Features.} Each sequence is passed through ESM-2 and mean-pooled over residues
+(480-d for the 35M model, 1280-d for the 650M model). For ridge and Gaussian-process
+models we standardise each feature on training rows only, and use
+$z({\rm mutant})-z({\rm wild\ type})$ of the same complex. There is no missing data
+after filtering.
+
+\subsection{hBD-2 peptides against SARS-CoV-2 (application data)}
+
+The application data are 281 variants of a 13-residue segment of human
+$\beta$-defensin-2 (hBD-2), with MM-GBSA binding energies $\Delta G$ (kcal/mol, more
+negative = stronger) against the SARS-CoV-2 spike receptor-binding domain (RBD). The
+set is the wild type (VFCPRRYKQIGTC), \textbf{247 single mutants} (all $13\times19$
+substitutions once) and 33 multi-residue variants. Energies are medians over about 100
+frames per run (frames 401--500~ns); we dropped placeholder zeros, one stray 12-mer, and
+duplicate trajectories. Energy mean is $-20.9$, SD $12.0$. Only 16 peptides were simulated
+more than once. Details and a file-by-file audit are in Appendix~\ref{app:sars}.
+\textbf{Splits:} peptides are split at random into 183 train, 42 validation and 56 test
+over 10 seeds, plus repeated 5-fold cross-validation over all 281.
+
+%==============================================================================
+\section{Methodology}
+\label{sec:methods}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.97\textwidth]{figs/fig1_overview.png}
+\caption{\textbf{Overview.} \emph{Left, protein language model:} ESM-2 (35M parameters, 12 transformer layers, lowest four frozen) turns each peptide into one vector per residue, which is mean-pooled to a 480-d embedding. \emph{Middle, antisymmetric pairwise head:} the same encoder embeds peptide $a$ and its one-substitution variant $b$; one network $g$ reads $[z_a,z_b]$ and $[z_b,z_a]$ and the \emph{difference} is the prediction $f(a,b)$. Swapping $a$ and $b$ flips the sign and $f(a,a)=0$ exactly, with no learning needed. Training minimises squared error on the true $y_b-y_a$. \emph{Right, reliability-bounded evaluation:} pooled pair Spearman $\rho$ on SKEMPI~2.0 (dot, mean over seeds, bars show the spread) against hBD-2 under the same model (open circles). The shaded band, $\rho=0.44$--$0.71$, is the best score the hBD-2 labels can allow given their run-to-run noise; it is measured from replicate simulations before any model is trained.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Task and metrics}
+
+For two sequences $a,b$ in the same group we predict $y_b-y_a$. The main metric is
+\emph{pair Spearman $\rho$}: the rank correlation between predicted and true
+differences over all test pairs (pooled over test complexes). We also report the mean
+per-complex Spearman where noted, and RMSE. We give mean $\pm$ SD over seeds and use
+paired Wilcoxon signed-rank tests, with each (budget, seed) cell as one unit.
+With only a few complexes per seed, the SD is large (up to $0.37$), so only big gaps
+are meaningful.
+
+\subsection{Antisymmetric pairwise model}
+
+With embeddings $z_a,z_b$,
+\begin{equation}
+f(a,b)=g([z_a,z_b])-g([z_b,z_a]),
+\end{equation}
+where $g$ is a two-hidden-layer MLP (256 units). This makes $f(a,b)=-f(b,a)$ and
+$f(a,a)=0$ exact~\cite{benevenuta2021antisymmetry}. We minimise squared error on
+$y_b-y_a$ over pairs from one group. The encoder is ESM-2 35M
+(\texttt{esm2\_t12\_35M\_UR50D}, lowest four layers frozen), fine-tuned with AdamW
+(weight decay $10^{-2}$). The best epoch is chosen on validation complexes.
+
+\subsection{Baselines and few-label methods}
+
+\textbf{From scratch.} To separate pretraining from architecture we replace ESM-2 by a
+bidirectional LSTM (1.55M parameters) or GRU (1.23M), trained from random start with the
+same head, loss, splits and seeds.
+
+\textbf{Frozen embeddings.} Ridge regression and a Gaussian process (GP) with a
+Mat\'ern-5/2 kernel~\cite{rasmussen2006gp} on frozen ESM-2 features.
+
+\textbf{LoRA.} ESM-2 is frozen and only rank-8 adapters on the attention query and value
+matrices~\cite{hu2022lora}, plus the head, are trained (under 1\% of parameters).
+
+\textbf{Meta-learning.} Each complex is a task. Reptile~\cite{nichol2018reptile} and
+head-only second-order MAML~\cite{finn2017maml} learn an initialisation that adapts from
+$k$ labelled mutants of a new complex. The encoder is fixed in the inner loop, since six
+labelled pairs ($k=3$) can adjust a small head but not an encoder. Compared arms share
+the same support labels and query pairs.
+
+\textbf{Consistency penalty.} For three sequences, $f(a,b)+f(b,c)+f(c,a)=0$. We add
+$\lambda\,\mathbb{E}[(f(a,b)+f(b,c)+f(c,a))^2]$ over triples. This needs no labels, so we
+hoped it would help when labels are scarce.
+
+\textbf{Latent-variable model.} A VAE compresses the frozen embedding to 16
+dimensions before the head. We ablate its KL, disentanglement and an
+encode--decode--encode consistency term (Appendix~\ref{app:skempi}).
+
+\textbf{Application methods.} For hBD-2 we add noise-aware losses (a GP with
+per-label noise, weighted ridge, Huber), a multi-fidelity delta model with cheap
+physics scores, and active learning; they are described in Section~\ref{sec:app}.
+
+%==============================================================================
+\section{Results on SKEMPI}
+\label{sec:skempi}
+
+\subsection{Pretraining helps mainly with very few labels}
+
+\begin{table}[t]
+\caption{SKEMPI, pair $\rho$ on held-out complexes, mean $\pm$ SD over three seeds.
+Same splits, seeds, head and evaluation for all columns.}
+\label{tab:methods}
+\centering\footnotesize
+\resizebox{\columnwidth}{!}{\input{tables/methods}}
+\end{table}
+
+Table~\ref{tab:methods} answers Q1. The fine-tuned encoder is best at every budget.
+The margin over the better from-scratch model is $+0.10$ at $k=3$, $+0.02$ at $k=8$ and
+$+0.02$ with all labels. With enough labels, a 1.2M-parameter GRU matches a 35M-parameter
+pretrained transformer. Pretraining therefore buys label efficiency, not a higher
+ceiling. Seed-to-seed spread is large (single runs range from $-0.16$ to $+0.67$) and one
+seed is negative for all three encoders in the full-label row, so only the $k=3$ margin
+is one we would defend.
+
+\subsection{Classical small-data methods and the learning curve}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/f5_curve}
+\caption{SKEMPI pair $\rho$ against the number of training labels for ridge and a
+Gaussian process on frozen ESM-2 35M features (mean over 10 splits, shaded $\pm$ s.e.).
+The red marker is the same GP on the noisy hBD-2 labels at 183 labels.}
+\label{fig:curve}
+\end{figure}
+
+\begin{table}[t]
+\caption{Pair $\rho$ (mean $\pm$ SD) on SKEMPI for frozen-embedding and LoRA models.
+GP and ridge: 10 splits; LoRA: 3 seeds. Fine-tuned ESM-2 (all labels) is $+0.37\pm.34$.}
+\label{tab:main}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & 183 labels & all labels\\
+\midrule
+Ridge & $+0.17\pm.17$ & $+0.38\pm.24$\\
+GP & $+0.27\pm.16$ & $\mathbf{+0.46}\pm.27$\\
+LoRA (rank 8) & $+0.27\pm.26$ & $+0.30\pm.37$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:main} and Fig.~\ref{fig:curve} show that a GP on frozen features is as
+good as or better than fine-tuning, with a clear learning curve: $\rho$ grows from
+about $0.1$ at 25 labels to $0.46$ at 3{,}118. LoRA is similar to the other methods but
+unstable (seeds from $-0.22$ to $+0.59$). The ordering among ridge, GP and LoRA is not
+established given the spread; the trend with more labels is.
+
+\subsection{Meta-learning}
+
+\begin{table}[t]
+\caption{SKEMPI held-out complexes, mean per-complex $\rho$ over three seeds. ``Adapt''
+uses $k$ labels of the test complex to adjust the head.}
+\label{tab:meta}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Arm & $k=3$ & $k=8$\\
+\midrule
+Fine-tuned, no adapt & $+.08$ & $+.21$\\
+Fine-tuned + adapt (Adam) & $+.19$ & $+.24$\\
+Reptile, no adapt & $+.19$ & $+.23$\\
+Reptile + adapt & $+.18$ & $+.23$\\
+MAML, no adapt & $+.19$ & $+.19$\\
+MAML + adapt & $\mathbf{+.22}$ & $+.22$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Since $k$ is a shot count, meta-learning is the natural test. It does not
+reliably beat plain fine-tuning with the same adaptation (Table~\ref{tab:meta}). Over six
+cells, MAML minus fine-tuned is $+0.01$ (4 of 6 better, $p=0.69$) and MAML minus
+Reptile is $+0.02$ ($p=0.56$). The one significant contrast is that adapting helps MAML
+itself ($+0.03$, 6 of 6, $p=0.031$), which is not a win over the baseline. An early inner
+loop that updated the whole encoder barely moved the support loss; restricting it to the
+head fixed that, and we log the support loss to check. Full tables are in
+Appendix~\ref{app:skempi}.
+
+\subsection{Ablations}
+
+\textbf{Consistency penalty.} With $\lambda=10$ the model does satisfy the constraint
+(normalised violation falls from $0.147$ to $0.105$) but accuracy drops by $0.107$
+($p=0.039$ over nine paired runs, better in 1 of 9). The triples recombine
+information already in the labelled pairs, so the penalty adds a constraint, not new
+information.
+
+\textbf{Latent-variable model.} It does not beat raw features ($-0.04$, $p=0.91$), but
+removing its encode--decode--encode consistency term costs $0.12$ ($p=0.027$); the KL and
+disentanglement terms make no measurable difference.
+
+%==============================================================================
+\section{Application: SARS-CoV-2 Peptide Binding}
+\label{sec:app}
+
+We now apply the same tools to the hBD-2 data (Section~\ref{sec:data}).
+
+\subsection{Results, and a size-matched control}
+
+\begin{table}[t]
+\caption{Pair $\rho$ (mean $\pm$ SD). hBD-2 uses 183 training labels. The last two
+columns repeat the SKEMPI results with the \emph{same} 183 labels and with all. Frozen
+rows: ESM-2 35M, 10 seeds. ``--'' = not run.}
+\label{tab:app}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& hBD-2 & SKEMPI & SKEMPI\\
+Method & (183) & (183) & (all)\\
+\midrule
+Ridge & $+0.10\pm.08$ & $+0.17\pm.17$ & $+0.38\pm.24$\\
+GP & $+0.09\pm.10$ & $+0.27\pm.16$ & $\mathbf{+0.46}\pm.27$\\
+LoRA (rank 8) & $+0.08\pm.11$ & $+0.27\pm.26$ & $+0.30\pm.37$\\
+Fine-tune ESM-2 & $+0.10\pm.05$ & -- & $+0.37\pm.34$\\
+Two-stage transfer & $+0.05\pm.09$ & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/f3_results}
+\caption{Same methods in three settings. At equal size (183 labels) the clean SKEMPI labels
+give about three times the correlation of hBD-2. Bars are means, whiskers one SD.}
+\label{fig:results}
+\end{figure}
+
+Every method reaches $\rho\approx0.1$ on hBD-2 (Table~\ref{tab:app},
+Fig.~\ref{fig:results}). The natural guess is that 281 peptides is too few. The control
+says otherwise: SKEMPI cut to 183 labels gives $0.27$ for the GP and LoRA, three
+times as much. Data size matters on clean data (Fig.~\ref{fig:curve}), but it is not the
+main limit here. In RMSE terms, predicting the training mean gives $12.4$ kcal/mol on
+hBD-2 and ridge gives $12.6$, so no model beats a constant. Five-fold out-of-fold
+$\rho$ over all 281 peptides lies between $-0.09$ and $+0.10$. Transfer from SKEMPI is no
+better than starting from ESM-2 ($0.05$ against $0.10$).
+
+\subsection{How reliable are the labels?}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/f2_noise}
+\caption{(a) For the 19 peptides simulated more than once, the spread between runs
+rises with binding strength. (b) Ceiling on any model's correlation as replicate runs are
+averaged, for three estimates of single-run noise $\sigma_w$. The dashed line is what our
+models reach.}
+\label{fig:noise}
+\end{figure}
+
+Write the energy of peptide $i$ in run $r$ as $y_{ir}=\mu_i+\varepsilon_{ir}$, with true
+variance $\tau^2=\sigma^2_{\rm between}-\sigma_w^2$ and run noise variance $\sigma_w^2$.
+A perfect predictor of $\mu_i$ then correlates with the average of $R$ noisy runs by at most
+\begin{equation}
+\rho_{\max}=\sqrt{\tau^2/(\tau^2+\sigma_w^2/R)}.
+\label{eq:ceiling}
+\end{equation}
+Here $\sigma_{\rm between}=12.01$ kcal/mol, and the replicated peptides give $\sigma_w$
+between $6.3$ and $10.8$. So $\rho_{\max}=0.85$, $0.71$ or $0.44$ at $R=1$
+(Fig.~\ref{fig:noise}b). Noise is not constant: weak binders agree across runs to within
+$0.1$ kcal/mol, strong binders disagree by 10--30 (Fig.~\ref{fig:noise}a,
+$\rho=0.84$ with $|{\rm energy}|$). The in-trajectory frame SD, in contrast, is only weakly
+related ($\rho=0.42$).
+
+\subsection{Noise-aware learning, multi-fidelity and active learning}
+
+\begin{table}[t]
+\caption{hBD-2, pair $\rho$ over 10 splits (frozen ESM-2 35M and 650M). The rule $|y|$
+sets noise $\propto(|y|+5)^2$.}
+\label{tab:noise}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & 35M & 650M\\
+\midrule
+Ridge & $+.10$ & $+.13$\\
+Huber loss & $+.07$ & $+.05$\\
+Weighted ridge, in-run SD & $+.09$ & $+.12$\\
+Weighted ridge, $|y|$ & $+.13$ & $+.13$\\
+GP, learned constant noise & $+.09$ & $-.02$\\
+GP, noise $\propto$ in-run SD & $+.10$ & $+.01$\\
+\textbf{GP, noise by $|y|$} & $\mathbf{+.13}$ & $\mathbf{+.12}$\\
+Physics scores only & $+.01$ & $+.01$\\
+Physics + ESM-2 (delta GP, $|y|$) & $+.11$ & $+.09$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Noise that grows with binding strength is the only variant that consistently lifts the GP,
+from $-0.02$ to $+0.12$ at 650M ($p=0.027$). Against plain ridge the gain is small and not
+significant. The in-trajectory SD and the run count do nothing, because 265 of 281 peptides
+have one run. Huber loss is slightly worse than squared error.
+
+\textbf{Multi-fidelity.} The nine cheap physics scores (charge, hydrophobicity, volume,
+aromatic count, BLOSUM62 distance to wild type and others) have $|\rho|\le0.09$ with the
+energy, so a delta model~\cite{kennedy2001mf} built on them adds nothing. We did not have
+MM-GBSA component terms, which might be a better cheap signal.
+
+\textbf{Active learning.} Diversity and largest-$|y|$ selection are ahead of random at
+100--120 labels ($\approx0.15$ against $0.10$) but all rules meet near $0.11$--$0.15$ by 180,
+within one SD (Appendix~\ref{app:sars}). We also ranked peptides for re-simulation by
+prediction error times expected noise; the top ones are strong binders measured once
+and predicted far weaker, for example VFCPRRYFQIGTC ($-59.9$ against $-21.3$ predicted).
+This ranking did not predict replicate disagreement on the 19 replicated peptides
+($\rho=-0.27$, $p=0.27$), so it is a suggestion, not a validated tool.
+
+%==============================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Key insights.} On clean SKEMPI labels a pretrained encoder helps most when labels
+are scarce, and simple methods on frozen features (ridge, GP) are competitive with
+fine-tuning. Meta-learning, LoRA and a consistency penalty add nothing reliable. On the
+SARS-CoV-2 peptides every method reaches the same low $\rho$, which points at the data.
+The noise ceiling of $0.44$--$0.71$ is far above the observed $0.1$, so noise is
+not the only limit; the single-parent scan (247 of 281 are single mutants of one
+peptide), the 56-peptide test set and the weak link between sequence and MM-GBSA
+energy probably also matter.
+
+\textbf{What would help, and a correction.} Replicate simulations of strong binders,
+where noise is largest. By Eq.~\eqref{eq:ceiling}, three replicates lift the ceiling to
+$0.65$--$0.94$ across the noise estimates, and five to $0.74$--$0.96$. An earlier estimate we
+made, $0.85$--$0.91$ for three, held the between-peptide variance fixed and was too
+optimistic.
+
+\textbf{Limitations and bias.} SKEMPI has three seeds for fine-tuning and meta-learning
+and large spread, so small differences are not resolved. The noise model rests on 19
+replicated peptides. All models are sequence-only. The SKEMPI control differs in character
+from a single-parent scan, so it is informative but imperfect. The main metric changed
+from per-complex mean to pooled pair $\rho$ during the project, and we report both.
+
+\textbf{Practical meaning.} A replicate-based reliability estimate is a cheap check that
+should come before model search whenever labels come from single simulations.
+
+%==============================================================================
+\section{Conclusion and Future Work}
+
+On SKEMPI, an antisymmetric pairwise head on ESM-2 reaches $\rho=0.33$, and its edge
+over from-scratch encoders is confined to very few labels. A GP on frozen features is
+as good or better with more labels, and several popular small-data methods give no
+reliable gain. Applied to SARS-CoV-2 peptide energies from MM-GBSA, the same tools reach
+only $\rho\approx0.1$; a size-matched control and a reliability analysis show that
+label noise is the main limit.
+
+\textbf{Lessons.} Run a size-matched control early, estimate reliability from replicates
+before comparing models, and use the right unit of replication for tests.
+\textbf{Future work.} (i) Replicate the strongest hBD-2 binders and re-estimate the
+ceiling. (ii) Use MM-GBSA energy components as a real cheap fidelity. (iii) Model the
+time series of each trajectory. (iv) Add structure-aware encoders and larger SKEMPI
+seed counts. \textbf{Applications.} The workflow applies to any model trained on
+single-run simulation labels, such as docking scores.
+
+\noindent\textbf{Reproducibility and acknowledgements.} Tables and figures are generated
+from stored run outputs; code and extra results are in the supplementary material. This is
+a single-author project. Code and analysis were developed with the help of an AI coding
+assistant, and all results were checked against the stored outputs.
+
+{\small
+\bibliographystyle{ieee}
+\bibliography{paper}
+}
+
+%==============================================================================
+\clearpage
+\onecolumn
+\appendix
+\section*{Appendix}
+\renewcommand{\thesection}{\Alph{section}}
+\renewcommand{\thetable}{A\arabic{table}}
+\renewcommand{\thefigure}{A\arabic{figure}}
+\setcounter{section}{0}\setcounter{table}{0}\setcounter{figure}{0}
+
+\section{The SARS-CoV-2 Peptide Application in Detail}
+\label{app:sars}
+
+\subsection{Background and dataset}
+
+The SARS-CoV-2 spike protein binds human cells through its receptor-binding domain (RBD).
+A peptide that binds the RBD strongly could in principle interfere with this. The peptides
+here are variants of a 13-residue segment (VFCPRRYKQIGTC) of human $\beta$-defensin-2, a small
+antimicrobial protein. Each variant was simulated in complex with the RBD, and a binding
+free energy was computed with MM-GBSA from simulation frames 401--500~ns. MM-GBSA is
+an end-point method: it averages an energy estimate over snapshots, which is fast but
+sensitive to which trajectory is run. More negative values mean stronger predicted binding.
+
+The set contains the wild type, every single substitution at each of the 13 positions
+($13\times19=247$, \texttt{spot}), and 33 \texttt{block} variants (2--13 changed residues,
+11 of which are complete scrambles). Table~\ref{tab:audit} summarises the sources.
+
+\begin{table}[H]
+\caption{The data files supplied and their role. No file adds independent runs.}\label{tab:audit}
+\centering\footnotesize\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}p{4.2cm}p{10cm}@{}}\toprule
+File(s) & Content and verdict\\\midrule
+\texttt{combined.xlsx} & Long table, 72{,}400 frames; source of the 281-peptide set\\
+\texttt{combinedset.xlsx} & Same, de-duplicated (30{,}292 rows)\\
+\texttt{data.xlsx}, \texttt{consolidated.xlsx} & Wide-format subsets (14 and 35 peptides)\\
+\texttt{consolidated\_*} (2) & All 282 sequences, 100 frames; same data\\
+\texttt{unique\_seq*} (5) & 170--182 peptides; the ``time'' column is not time, and per-peptide means differ from the source ($r=0.29$)\\
+\bottomrule\end{tabular}
+\end{table}
+
+The apparent two or three runs per peptide in \texttt{combined.xlsx} are byte-identical
+copies saved under different file names. After removing them, 263 peptides have one run,
+14 have two and 5 have three. The 37 pairs of different runs imply a single-run SD of
+$10.9$ kcal/mol.
+
+\subsection{Label reliability}
+
+\begin{table}[H]
+\caption{Ceiling on $\rho$ (Eq.~\ref{eq:ceiling}) against replicate runs $R$, with
+$\sigma_{\rm between}=12.01$. $R=1$ is the present data.}\label{tab:ceiling}
+\centering\small\input{tables/app_ceiling}
+\end{table}
+
+\subsection{Gaussian process and ridge on hBD-2}
+
+\begin{table}[H]
+\caption{Frozen-embedding models on hBD-2. Pair $\rho$ and RMSE (kcal/mol) over 10 splits
+(mean $\pm$ SD); RMSE is sequence-level on the 56 test peptides. Predicting the training
+mean gives RMSE 12.4, which no model beats.}
+\label{tab:gp}
+\centering\footnotesize\setlength{\tabcolsep}{5pt}\input{tables/app_gp}
+\end{table}
+
+\subsection{Noise-aware and multi-fidelity methods in full}
+
+\begin{table}[H]
+\caption{All noise-aware and multi-fidelity variants on hBD-2 (10 splits; OOF = repeated
+5-fold over all 281 peptides, mean $\pm$ SD over repeats).}\label{tab:noisefull}
+\centering\footnotesize\setlength{\tabcolsep}{5pt}\input{tables/app_noise}
+\end{table}
+
+\begin{table}[H]
+\caption{Cheap physics scores against hBD-2 energy (281 peptides). None is informative.}\label{tab:phys}
+\centering\small\input{tables/app_phys}
+\end{table}
+
+\subsection{LoRA, two-stage transfer and meta-learning on hBD-2}
+
+\begin{table}[H]
+\caption{LoRA (rank 8) pair $\rho$ across seeds.}\label{tab:lora}
+\centering\small\input{tables/app_lora}
+\end{table}
+\begin{table}[H]
+\caption{hBD-2: two-stage (SKEMPI $\to$ hBD-2) and direct fine-tuning, per seed.}\label{tab:stage2}
+\centering\small\setlength{\tabcolsep}{6pt}\input{tables/stage2}
+\end{table}
+LoRA's seed spread is wide on every dataset (hBD-2: $-0.10$ to $+0.23$), and the best epoch
+is often one of the first, a sign of fitting noise early. Reptile on hBD-2 is a single group,
+so each cell is one task and six numbers decide everything (Reptile + adapt $+0.15$ and $+0.11$
+at $k=3$ and $8$ against $+0.15$ and $+0.10$ for fine-tuned + adapt); we draw no conclusion.
+
+\subsection{Active learning and re-simulation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\columnwidth]{figs/f4_active}
+\caption{Test pair $\rho$ against labels for four selection rules (mean $\pm$ s.e. over 10
+splits, GP on ESM-2 35M).}
+\label{fig:al}
+\end{figure}
+
+\begin{table}[H]
+\caption{Top 15 re-simulation candidates: (standardised cross-validated residual) $\times$
+expected noise. All have one run. Full list: \texttt{results/resimulate\_priority.csv}.}\label{tab:resim}
+\centering\footnotesize\setlength{\tabcolsep}{6pt}\input{tables/app_resim}
+\end{table}
+
+\section{Additional SKEMPI Results}
+\label{app:skempi}
+
+\begin{table}[H]
+\caption{Reptile and MAML on SKEMPI test complexes. Cell values are mean per-complex
+$\rho$; contrasts use the six (budget, seed) cells as units.}\label{tab:metafull}
+\centering\footnotesize\input{tables/app_meta}
+\end{table}
+\begin{table}[H]
+\caption{MAML inner-loop grid on validation complexes ($k=3$, seed 0). We chose
+lr $0.01$, 5 steps, second order; lr $0.1$ diverges to NaN.}\label{tab:mamlgrid}
+\centering\footnotesize\setlength{\tabcolsep}{6pt}\input{tables/app_mamlgrid}
+\end{table}
+\begin{table}[H]
+\caption{Loop-consistency penalty on SKEMPI, paired by budget and seed (Wilcoxon $p=0.039$).}\label{tab:loop}
+\centering\small\setlength{\tabcolsep}{6pt}\input{tables/loop}
+\end{table}
+\begin{table}[H]
+\caption{Latent-variable (VAE) ablation on SKEMPI, pooled pair $\rho$; $p$ from paired
+Wilcoxon against the raw-feature control over nine cells. $^*$: $p<0.05$.}\label{tab:vae}
+\centering\footnotesize\input{tables/vae}
+\end{table}
+\begin{table}[H]
+\caption{SKEMPI learning curve: pair $\rho$ (mean $\pm$ SD over 10 splits) against the number
+of training labels.}\label{tab:curve}
+\centering\footnotesize\setlength{\tabcolsep}{6pt}\input{tables/app_curve}
+\end{table}
+
+\textbf{Other generative ideas on hBD-2.} A sequence VAE reached 0.83 residue accuracy, but emitting
+the wild type always scores 0.86, and 256 samples from the prior all decode to the wild
+type. Predicting 33 held-out multi-residue variants from single mutants also failed: adding measured
+single-mutant energies gives $\rho=+0.06$ on the 22 variants below full scrambling, because errors
+add while the target does not.
+
+\section{Settings}
+
+\textbf{Encoder:} ESM-2 35M (\texttt{esm2\_t12\_35M\_UR50D}) fine-tuned, lowest 4 layers frozen,
+AdamW, weight decay $10^{-2}$; 650M (\texttt{esm2\_t33\_650M\_UR50D}) frozen. \textbf{Head:} 2
+hidden layers, 256 units. \textbf{LoRA:} rank 8, $\alpha=16$, dropout 0.1, encoder lr
+$5\cdot10^{-4}$. \textbf{GP:} Mat\'ern-5/2 with constant kernel, 1--2 optimiser restarts,
+standardised inputs and targets. \textbf{Ridge:} $\alpha$ = feature dimension.
+\textbf{Huber:} $\epsilon=1.35$. \textbf{MAML:} inner lr $10^{-2}$, 5 steps, 500
+meta-iterations, meta-batch 4, outer Adam $10^{-3}$, gradient clip 1. \textbf{Active
+learning:} start with 20 labels, batches of 20, GP refit each round. \textbf{Hardware:}
+four 16\,GB GPUs. Software: PyTorch~\cite{paszke2019pytorch}, Transformers
+\cite{wolf2020transformers}, scikit-learn~\cite{pedregosa2011sklearn}, PEFT.
+
+\end{document}

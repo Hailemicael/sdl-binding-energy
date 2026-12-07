@@ -1,0 +1,847 @@
+[1/175] n=  16 antisym  lam=0.0    seed=0 | pair_rho=+0.189 seq_rho=+0.182 loop=3.680 (1s)
+[2/175] n=  16 antisym  lam=0.0    seed=1 | pair_rho=+0.062 seq_rho=-0.003 loop=11.125 (2s)
+[3/175] n=  16 antisym  lam=0.0    seed=2 | pair_rho=+0.088 seq_rho=+0.053 loop=10.779 (3s)
+[4/175] n=  16 antisym  lam=0.0    seed=3 | pair_rho=+0.005 seq_rho=-0.009 loop=5.168 (3s)
+[5/175] n=  16 antisym  lam=0.0    seed=4 | pair_rho=+0.187 seq_rho=+0.165 loop=0.964 (3s)
+[6/175] n=  16 antisym  lam=0.01   seed=0 | pair_rho=+0.187 seq_rho=+0.183 loop=3.753 (3s)
+[7/175] n=  16 antisym  lam=0.01   seed=1 | pair_rho=+0.036 seq_rho=-0.011 loop=9.802 (4s)
+[8/175] n=  16 antisym  lam=0.01   seed=2 | pair_rho=+0.095 seq_rho=+0.057 loop=9.186 (5s)
+[9/175] n=  16 antisym  lam=0.01   seed=3 | pair_rho=-0.002 seq_rho=-0.016 loop=4.712 (5s)
+[10/175] n=  16 antisym  lam=0.01   seed=4 | pair_rho=+0.187 seq_rho=+0.165 loop=0.964 (6s)
+[11/175] n=  16 antisym  lam=0.1    seed=0 | pair_rho=+0.188 seq_rho=+0.184 loop=3.720 (6s)
+[12/175] n=  16 antisym  lam=0.1    seed=1 | pair_rho=+0.005 seq_rho=-0.044 loop=7.777 (7s)
+[13/175] n=  16 antisym  lam=0.1    seed=2 | pair_rho=+0.114 seq_rho=+0.059 loop=7.559 (7s)
+[14/175] n=  16 antisym  lam=0.1    seed=3 | pair_rho=-0.019 seq_rho=-0.037 loop=3.131 (8s)
+[15/175] n=  16 antisym  lam=0.1    seed=4 | pair_rho=+0.187 seq_rho=+0.164 loop=0.963 (8s)
+[16/175] n=  16 antisym  lam=1.0    seed=0 | pair_rho=+0.231 seq_rho=+0.232 loop=7.508 (9s)
+[17/175] n=  16 antisym  lam=1.0    seed=1 | pair_rho=-0.049 seq_rho=-0.089 loop=5.491 (10s)
+[18/175] n=  16 antisym  lam=1.0    seed=2 | pair_rho=+0.081 seq_rho=+0.013 loop=3.282 (10s)
+[19/175] n=  16 antisym  lam=1.0    seed=3 | pair_rho=-0.010 seq_rho=-0.033 loop=1.919 (11s)
+[20/175] n=  16 antisym  lam=1.0    seed=4 | pair_rho=+0.187 seq_rho=+0.164 loop=0.958 (11s)
+[21/175] n=  16 antisym  lam=10.0   seed=0 | pair_rho=+0.232 seq_rho=+0.221 loop=2.517 (11s)
+[22/175] n=  16 antisym  lam=10.0   seed=1 | pair_rho=-0.059 seq_rho=-0.108 loop=4.073 (12s)
+[23/175] n=  16 antisym  lam=10.0   seed=2 | pair_rho=+0.062 seq_rho=+0.031 loop=1.938 (13s)
+[24/175] n=  16 antisym  lam=10.0   seed=3 | pair_rho=-0.032 seq_rho=-0.056 loop=1.133 (13s)
+[25/175] n=  16 antisym  lam=10.0   seed=4 | pair_rho=+0.184 seq_rho=+0.164 loop=0.907 (14s)
+[26/175] n=  32 antisym  lam=0.0    seed=0 | pair_rho=-0.127 seq_rho=-0.182 loop=1.024 (14s)
+[27/175] n=  32 antisym  lam=0.0    seed=1 | pair_rho=-0.021 seq_rho=-0.096 loop=1.362 (14s)
+[28/175] n=  32 antisym  lam=0.0    seed=2 | pair_rho=+0.172 seq_rho=+0.192 loop=10.678 (15s)
+[29/175] n=  32 antisym  lam=0.0    seed=3 | pair_rho=+0.019 seq_rho=+0.003 loop=12.954 (15s)
+[30/175] n=  32 antisym  lam=0.0    seed=4 | pair_rho=+0.136 seq_rho=+0.144 loop=3.503 (16s)
+[31/175] n=  32 antisym  lam=0.01   seed=0 | pair_rho=-0.127 seq_rho=-0.185 loop=1.008 (16s)
+[32/175] n=  32 antisym  lam=0.01   seed=1 | pair_rho=-0.023 seq_rho=-0.103 loop=1.372 (17s)
+[33/175] n=  32 antisym  lam=0.01   seed=2 | pair_rho=+0.178 seq_rho=+0.203 loop=10.750 (18s)
+[34/175] n=  32 antisym  lam=0.01   seed=3 | pair_rho=+0.016 seq_rho=-0.007 loop=12.693 (19s)
+[35/175] n=  32 antisym  lam=0.01   seed=4 | pair_rho=+0.147 seq_rho=+0.150 loop=2.887 (20s)
+[36/175] n=  32 antisym  lam=0.1    seed=0 | pair_rho=-0.128 seq_rho=-0.184 loop=1.006 (20s)
+[37/175] n=  32 antisym  lam=0.1    seed=1 | pair_rho=-0.022 seq_rho=-0.101 loop=1.368 (21s)
+[38/175] n=  32 antisym  lam=0.1    seed=2 | pair_rho=+0.193 seq_rho=+0.213 loop=9.374 (21s)
+[39/175] n=  32 antisym  lam=0.1    seed=3 | pair_rho=+0.016 seq_rho=-0.014 loop=9.275 (22s)
+[40/175] n=  32 antisym  lam=0.1    seed=4 | pair_rho=+0.146 seq_rho=+0.150 loop=2.870 (23s)
+[41/175] n=  32 antisym  lam=1.0    seed=0 | pair_rho=-0.023 seq_rho=-0.008 loop=5.431 (24s)
+[42/175] n=  32 antisym  lam=1.0    seed=1 | pair_rho=+0.106 seq_rho=+0.035 loop=3.921 (24s)
+[43/175] n=  32 antisym  lam=1.0    seed=2 | pair_rho=+0.199 seq_rho=+0.239 loop=6.446 (25s)
+[44/175] n=  32 antisym  lam=1.0    seed=3 | pair_rho=+0.020 seq_rho=-0.030 loop=6.688 (26s)
+[45/175] n=  32 antisym  lam=1.0    seed=4 | pair_rho=+0.141 seq_rho=+0.149 loop=2.697 (27s)
+[46/175] n=  32 antisym  lam=10.0   seed=0 | pair_rho=-0.150 seq_rho=-0.206 loop=0.812 (27s)
+[47/175] n=  32 antisym  lam=10.0   seed=1 | pair_rho=+0.065 seq_rho=-0.000 loop=4.026 (28s)
+[48/175] n=  32 antisym  lam=10.0   seed=2 | pair_rho=+0.205 seq_rho=+0.231 loop=3.348 (30s)
+[49/175] n=  32 antisym  lam=10.0   seed=3 | pair_rho=+0.028 seq_rho=-0.015 loop=4.217 (31s)
+[50/175] n=  32 antisym  lam=10.0   seed=4 | pair_rho=+0.125 seq_rho=+0.126 loop=3.166 (32s)
+[51/175] n=  64 antisym  lam=0.0    seed=0 | pair_rho=-0.094 seq_rho=-0.097 loop=4.473 (33s)
+[52/175] n=  64 antisym  lam=0.0    seed=1 | pair_rho=-0.062 seq_rho=-0.113 loop=3.432 (33s)
+[53/175] n=  64 antisym  lam=0.0    seed=2 | pair_rho=-0.099 seq_rho=-0.085 loop=11.437 (34s)
+[54/175] n=  64 antisym  lam=0.0    seed=3 | pair_rho=-0.010 seq_rho=-0.051 loop=3.036 (35s)
+[55/175] n=  64 antisym  lam=0.0    seed=4 | pair_rho=+0.211 seq_rho=+0.209 loop=8.651 (37s)
+[56/175] n=  64 antisym  lam=0.01   seed=0 | pair_rho=-0.089 seq_rho=-0.078 loop=6.105 (40s)
+[57/175] n=  64 antisym  lam=0.01   seed=1 | pair_rho=-0.068 seq_rho=-0.126 loop=3.460 (42s)
+[58/175] n=  64 antisym  lam=0.01   seed=2 | pair_rho=-0.064 seq_rho=-0.040 loop=7.581 (44s)
+[59/175] n=  64 antisym  lam=0.01   seed=3 | pair_rho=-0.048 seq_rho=-0.070 loop=11.132 (48s)
+[60/175] n=  64 antisym  lam=0.01   seed=4 | pair_rho=+0.215 seq_rho=+0.198 loop=8.573 (50s)
+[61/175] n=  64 antisym  lam=0.1    seed=0 | pair_rho=-0.071 seq_rho=-0.081 loop=7.007 (53s)
+[62/175] n=  64 antisym  lam=0.1    seed=1 | pair_rho=-0.069 seq_rho=-0.126 loop=3.414 (54s)
+[63/175] n=  64 antisym  lam=0.1    seed=2 | pair_rho=-0.002 seq_rho=+0.018 loop=5.731 (57s)
+[64/175] n=  64 antisym  lam=0.1    seed=3 | pair_rho=-0.048 seq_rho=-0.076 loop=9.869 (59s)
+[65/175] n=  64 antisym  lam=0.1    seed=4 | pair_rho=+0.194 seq_rho=+0.195 loop=8.521 (64s)
+[66/175] n=  64 antisym  lam=1.0    seed=0 | pair_rho=-0.090 seq_rho=-0.100 loop=4.078 (65s)
+[67/175] n=  64 antisym  lam=1.0    seed=1 | pair_rho=-0.083 seq_rho=-0.120 loop=3.017 (68s)
+[68/175] n=  64 antisym  lam=1.0    seed=2 | pair_rho=+0.005 seq_rho=+0.026 loop=4.640 (69s)
+[69/175] n=  64 antisym  lam=1.0    seed=3 | pair_rho=+0.021 seq_rho=+0.024 loop=5.372 (71s)
+[70/175] n=  64 antisym  lam=1.0    seed=4 | pair_rho=+0.196 seq_rho=+0.195 loop=6.889 (78s)
+[71/175] n=  64 antisym  lam=10.0   seed=0 | pair_rho=-0.094 seq_rho=-0.093 loop=4.367 (79s)
+[72/175] n=  64 antisym  lam=10.0   seed=1 | pair_rho=-0.141 seq_rho=-0.172 loop=1.552 (81s)
+[73/175] n=  64 antisym  lam=10.0   seed=2 | pair_rho=+0.078 seq_rho=+0.105 loop=2.940 (83s)
+[74/175] n=  64 antisym  lam=10.0   seed=3 | pair_rho=+0.013 seq_rho=-0.017 loop=2.451 (86s)
+[75/175] n=  64 antisym  lam=10.0   seed=4 | pair_rho=+0.226 seq_rho=+0.217 loop=5.137 (90s)
+[76/175] n= 128 antisym  lam=0.0    seed=0 | pair_rho=+0.122 seq_rho=+0.164 loop=5.813 (94s)
+[77/175] n= 128 antisym  lam=0.0    seed=1 | pair_rho=+0.067 seq_rho=+0.031 loop=8.079 (96s)
+[78/175] n= 128 antisym  lam=0.0    seed=2 | pair_rho=+0.136 seq_rho=+0.184 loop=6.318 (98s)
+[79/175] n= 128 antisym  lam=0.0    seed=3 | pair_rho=+0.093 seq_rho=+0.090 loop=6.702 (101s)
+[80/175] n= 128 antisym  lam=0.0    seed=4 | pair_rho=+0.061 seq_rho=+0.085 loop=2.967 (107s)
+[81/175] n= 128 antisym  lam=0.01   seed=0 | pair_rho=+0.069 seq_rho=+0.104 loop=4.066 (126s)
+[82/175] n= 128 antisym  lam=0.01   seed=1 | pair_rho=+0.053 seq_rho=+0.034 loop=6.569 (139s)
+[83/175] n= 128 antisym  lam=0.01   seed=2 | pair_rho=+0.151 seq_rho=+0.204 loop=6.606 (150s)
+[84/175] n= 128 antisym  lam=0.01   seed=3 | pair_rho=+0.103 seq_rho=+0.110 loop=6.690 (157s)
+[85/175] n= 128 antisym  lam=0.01   seed=4 | pair_rho=+0.072 seq_rho=+0.072 loop=2.614 (173s)
+[86/175] n= 128 antisym  lam=0.1    seed=0 | pair_rho=+0.119 seq_rho=+0.154 loop=4.735 (183s)
+[87/175] n= 128 antisym  lam=0.1    seed=1 | pair_rho=+0.072 seq_rho=+0.064 loop=7.035 (195s)
+[88/175] n= 128 antisym  lam=0.1    seed=2 | pair_rho=+0.123 seq_rho=+0.178 loop=8.118 (202s)
+[89/175] n= 128 antisym  lam=0.1    seed=3 | pair_rho=+0.121 seq_rho=+0.078 loop=9.222 (209s)
+[90/175] n= 128 antisym  lam=0.1    seed=4 | pair_rho=+0.064 seq_rho=+0.084 loop=3.121 (226s)
+[91/175] n= 128 antisym  lam=1.0    seed=0 | pair_rho=+0.093 seq_rho=+0.124 loop=5.276 (233s)
+[92/175] n= 128 antisym  lam=1.0    seed=1 | pair_rho=+0.072 seq_rho=+0.051 loop=6.621 (238s)
+[93/175] n= 128 antisym  lam=1.0    seed=2 | pair_rho=+0.205 seq_rho=+0.268 loop=4.542 (245s)
+[94/175] n= 128 antisym  lam=1.0    seed=3 | pair_rho=+0.102 seq_rho=+0.105 loop=5.288 (251s)
+[95/175] n= 128 antisym  lam=1.0    seed=4 | pair_rho=+0.083 seq_rho=+0.107 loop=2.807 (267s)
+[96/175] n= 128 antisym  lam=10.0   seed=0 | pair_rho=+0.058 seq_rho=+0.064 loop=2.993 (274s)
+[97/175] n= 128 antisym  lam=10.0   seed=1 | pair_rho=+0.058 seq_rho=+0.071 loop=6.122 (281s)
+[98/175] n= 128 antisym  lam=10.0   seed=2 | pair_rho=+0.191 seq_rho=+0.241 loop=2.530 (307s)
+[99/175] n= 128 antisym  lam=10.0   seed=3 | pair_rho=+0.101 seq_rho=+0.065 loop=5.204 (314s)
+[100/175] n= 128 antisym  lam=10.0   seed=4 | pair_rho=+0.152 seq_rho=+0.165 loop=3.368 (321s)
+[101/175] n=  -1 antisym  lam=0.0    seed=0 | pair_rho=+0.110 seq_rho=+0.112 loop=2.969 (329s)
+[102/175] n=  -1 antisym  lam=0.0    seed=1 | pair_rho=+0.034 seq_rho=-0.007 loop=10.166 (334s)
+[103/175] n=  -1 antisym  lam=0.0    seed=2 | pair_rho=+0.193 seq_rho=+0.230 loop=6.018 (337s)
+[104/175] n=  -1 antisym  lam=0.0    seed=3 | pair_rho=+0.043 seq_rho=+0.026 loop=7.415 (341s)
+[105/175] n=  -1 antisym  lam=0.0    seed=4 | pair_rho=+0.113 seq_rho=+0.148 loop=7.349 (345s)
+[106/175] n=  -1 antisym  lam=0.01   seed=0 | pair_rho=+0.087 seq_rho=+0.072 loop=5.563 (358s)
+[107/175] n=  -1 antisym  lam=0.01   seed=1 | pair_rho=+0.003 seq_rho=-0.015 loop=9.317 (370s)
+[108/175] n=  -1 antisym  lam=0.01   seed=2 | pair_rho=+0.192 seq_rho=+0.234 loop=5.920 (380s)
+[109/175] n=  -1 antisym  lam=0.01   seed=3 | pair_rho=+0.037 seq_rho=+0.016 loop=7.172 (391s)
+[110/175] n=  -1 antisym  lam=0.01   seed=4 | pair_rho=+0.108 seq_rho=+0.133 loop=7.202 (400s)
+[111/175] n=  -1 antisym  lam=0.1    seed=0 | pair_rho=+0.110 seq_rho=+0.108 loop=4.903 (412s)
+[112/175] n=  -1 antisym  lam=0.1    seed=1 | pair_rho=+0.021 seq_rho=-0.019 loop=8.378 (422s)
+[113/175] n=  -1 antisym  lam=0.1    seed=2 | pair_rho=+0.157 seq_rho=+0.207 loop=6.455 (433s)
+[114/175] n=  -1 antisym  lam=0.1    seed=3 | pair_rho=+0.035 seq_rho=+0.014 loop=6.954 (442s)
+[115/175] n=  -1 antisym  lam=0.1    seed=4 | pair_rho=+0.127 seq_rho=+0.155 loop=7.469 (454s)
+[116/175] n=  -1 antisym  lam=1.0    seed=0 | pair_rho=+0.088 seq_rho=+0.082 loop=4.412 (466s)
+[117/175] n=  -1 antisym  lam=1.0    seed=1 | pair_rho=+0.069 seq_rho=+0.029 loop=7.369 (475s)
+[118/175] n=  -1 antisym  lam=1.0    seed=2 | pair_rho=+0.188 seq_rho=+0.235 loop=4.458 (485s)
+[119/175] n=  -1 antisym  lam=1.0    seed=3 | pair_rho=+0.034 seq_rho=+0.016 loop=6.176 (495s)
+[120/175] n=  -1 antisym  lam=1.0    seed=4 | pair_rho=+0.165 seq_rho=+0.206 loop=5.591 (505s)
+[121/175] n=  -1 antisym  lam=10.0   seed=0 | pair_rho=+0.029 seq_rho=+0.003 loop=3.662 (515s)
+[122/175] n=  -1 antisym  lam=10.0   seed=1 | pair_rho=+0.070 seq_rho=+0.038 loop=5.754 (525s)
+[123/175] n=  -1 antisym  lam=10.0   seed=2 | pair_rho=+0.184 seq_rho=+0.220 loop=5.137 (535s)
+[124/175] n=  -1 antisym  lam=10.0   seed=3 | pair_rho=+0.055 seq_rho=+0.024 loop=3.797 (545s)
+[125/175] n=  -1 antisym  lam=10.0   seed=4 | pair_rho=+0.158 seq_rho=+0.195 loop=3.629 (554s)
+[126/175] n=  16 siamese  lam=0.0    seed=0 | pair_rho=+0.148 seq_rho=+0.108 loop=0.000 (555s)
+[127/175] n=  16 siamese  lam=0.0    seed=1 | pair_rho=-0.003 seq_rho=-0.020 loop=0.000 (555s)
+[128/175] n=  16 siamese  lam=0.0    seed=2 | pair_rho=+0.035 seq_rho=-0.042 loop=0.000 (555s)
+[129/175] n=  16 siamese  lam=0.0    seed=3 | pair_rho=+0.022 seq_rho=-0.002 loop=0.000 (555s)
+[130/175] n=  16 siamese  lam=0.0    seed=4 | pair_rho=+0.245 seq_rho=+0.227 loop=0.000 (555s)
+[131/175] n=  16 freeform lam=0.0    seed=0 | pair_rho=+0.149 seq_rho=+0.186 loop=5.839 (555s)
+[132/175] n=  16 freeform lam=0.0    seed=1 | pair_rho=-0.029 seq_rho=-0.022 loop=3.814 (555s)
+[133/175] n=  16 freeform lam=0.0    seed=2 | pair_rho=+0.032 seq_rho=+0.097 loop=6.577 (556s)
+[134/175] n=  16 freeform lam=0.0    seed=3 | pair_rho=-0.019 seq_rho=-0.040 loop=8.568 (556s)
+[135/175] n=  16 freeform lam=0.0    seed=4 | pair_rho=+0.180 seq_rho=+0.078 loop=2.608 (556s)
+[136/175] n=  32 siamese  lam=0.0    seed=0 | pair_rho=-0.134 seq_rho=-0.160 loop=0.000 (557s)
+[137/175] n=  32 siamese  lam=0.0    seed=1 | pair_rho=+0.124 seq_rho=+0.106 loop=0.000 (557s)
+[138/175] n=  32 siamese  lam=0.0    seed=2 | pair_rho=+0.135 seq_rho=+0.097 loop=0.000 (557s)
+[139/175] n=  32 siamese  lam=0.0    seed=3 | pair_rho=+0.017 seq_rho=-0.015 loop=0.000 (558s)
+[140/175] n=  32 siamese  lam=0.0    seed=4 | pair_rho=+0.085 seq_rho=+0.133 loop=0.000 (558s)
+[141/175] n=  32 freeform lam=0.0    seed=0 | pair_rho=-0.069 seq_rho=-0.092 loop=5.545 (558s)
+[142/175] n=  32 freeform lam=0.0    seed=1 | pair_rho=+0.085 seq_rho=-0.010 loop=9.421 (559s)
+[143/175] n=  32 freeform lam=0.0    seed=2 | pair_rho=+0.168 seq_rho=+0.186 loop=14.001 (559s)
+[144/175] n=  32 freeform lam=0.0    seed=3 | pair_rho=+0.020 seq_rho=+0.033 loop=8.940 (559s)
+[145/175] n=  32 freeform lam=0.0    seed=4 | pair_rho=+0.144 seq_rho=-0.048 loop=7.081 (559s)
+[146/175] n=  64 siamese  lam=0.0    seed=0 | pair_rho=-0.185 seq_rho=-0.214 loop=0.000 (562s)
+[147/175] n=  64 siamese  lam=0.0    seed=1 | pair_rho=-0.092 seq_rho=-0.151 loop=0.000 (563s)
+[148/175] n=  64 siamese  lam=0.0    seed=2 | pair_rho=-0.037 seq_rho=-0.038 loop=0.000 (564s)
+[149/175] n=  64 siamese  lam=0.0    seed=3 | pair_rho=-0.003 seq_rho=-0.007 loop=0.000 (565s)
+[150/175] n=  64 siamese  lam=0.0    seed=4 | pair_rho=+0.113 seq_rho=+0.134 loop=0.000 (565s)
+[151/175] n=  64 freeform lam=0.0    seed=0 | pair_rho=-0.123 seq_rho=-0.198 loop=6.199 (566s)
+[152/175] n=  64 freeform lam=0.0    seed=1 | pair_rho=+0.024 seq_rho=-0.168 loop=8.403 (566s)
+[153/175] n=  64 freeform lam=0.0    seed=2 | pair_rho=-0.048 seq_rho=+0.111 loop=18.466 (567s)
+[154/175] n=  64 freeform lam=0.0    seed=3 | pair_rho=+0.005 seq_rho=+0.000 loop=15.337 (567s)
+[155/175] n=  64 freeform lam=0.0    seed=4 | pair_rho=+0.194 seq_rho=+0.196 loop=13.304 (568s)
+[156/175] n= 128 siamese  lam=0.0    seed=0 | pair_rho=+0.022 seq_rho=+0.031 loop=0.000 (571s)
+[157/175] n= 128 siamese  lam=0.0    seed=1 | pair_rho=+0.121 seq_rho=+0.092 loop=0.000 (573s)
+[158/175] n= 128 siamese  lam=0.0    seed=2 | pair_rho=+0.140 seq_rho=+0.188 loop=0.000 (580s)
+[159/175] n= 128 siamese  lam=0.0    seed=3 | pair_rho=+0.122 seq_rho=+0.110 loop=0.000 (583s)
+[160/175] n= 128 siamese  lam=0.0    seed=4 | pair_rho=+0.036 seq_rho=+0.061 loop=0.000 (591s)
+[161/175] n= 128 freeform lam=0.0    seed=0 | pair_rho=+0.134 seq_rho=+0.191 loop=18.245 (594s)
+[162/175] n= 128 freeform lam=0.0    seed=1 | pair_rho=+0.078 seq_rho=+0.082 loop=14.485 (597s)
+[163/175] n= 128 freeform lam=0.0    seed=2 | pair_rho=+0.052 seq_rho=+0.232 loop=16.296 (599s)
+[164/175] n= 128 freeform lam=0.0    seed=3 | pair_rho=+0.084 seq_rho=+0.087 loop=11.998 (601s)
+[165/175] n= 128 freeform lam=0.0    seed=4 | pair_rho=+0.162 seq_rho=+0.129 loop=7.371 (602s)
+[166/175] n=  -1 siamese  lam=0.0    seed=0 | pair_rho=+0.088 seq_rho=+0.065 loop=0.000 (608s)
+[167/175] n=  -1 siamese  lam=0.0    seed=1 | pair_rho=-0.033 seq_rho=-0.073 loop=0.000 (615s)
+[168/175] n=  -1 siamese  lam=0.0    seed=2 | pair_rho=+0.212 seq_rho=+0.239 loop=0.000 (618s)
+[169/175] n=  -1 siamese  lam=0.0    seed=3 | pair_rho=-0.061 seq_rho=-0.058 loop=0.000 (622s)
+[170/175] n=  -1 siamese  lam=0.0    seed=4 | pair_rho=+0.032 seq_rho=+0.094 loop=0.000 (625s)
+[171/175] n=  -1 freeform lam=0.0    seed=0 | pair_rho=+0.157 seq_rho=+0.007 loop=33.010 (629s)
+[172/175] n=  -1 freeform lam=0.0    seed=1 | pair_rho=+0.063 seq_rho=-0.009 loop=8.829 (631s)
+[173/175] n=  -1 freeform lam=0.0    seed=2 | pair_rho=+0.225 seq_rho=+0.164 loop=25.489 (635s)
+[174/175] n=  -1 freeform lam=0.0    seed=3 | pair_rho=+0.044 seq_rho=+0.107 loop=10.192 (637s)
+[175/175] n=  -1 freeform lam=0.0    seed=4 | pair_rho=+0.209 seq_rho=+0.151 loop=12.778 (640s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=16
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=32
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=64
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=128
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=-1
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/sweep_real_position.csv  (250 runs, 645s total)
+[1/175] n=  16 antisym  lam=0.0    seed=0 | pair_rho=+0.200 seq_rho=+0.210 loop=7.059 (1s)
+[2/175] n=  16 antisym  lam=0.0    seed=1 | pair_rho=+0.084 seq_rho=+0.087 loop=7.035 (2s)
+[3/175] n=  16 antisym  lam=0.0    seed=2 | pair_rho=+0.027 seq_rho=+0.016 loop=8.779 (2s)
+[4/175] n=  16 antisym  lam=0.0    seed=3 | pair_rho=+0.078 seq_rho=+0.118 loop=1.738 (2s)
+[5/175] n=  16 antisym  lam=0.0    seed=4 | pair_rho=+0.050 seq_rho=+0.057 loop=1.119 (2s)
+[6/175] n=  16 antisym  lam=0.01   seed=0 | pair_rho=+0.134 seq_rho=+0.145 loop=4.959 (3s)
+[7/175] n=  16 antisym  lam=0.01   seed=1 | pair_rho=+0.090 seq_rho=+0.095 loop=6.393 (4s)
+[8/175] n=  16 antisym  lam=0.01   seed=2 | pair_rho=+0.016 seq_rho=-0.006 loop=7.759 (5s)
+[9/175] n=  16 antisym  lam=0.01   seed=3 | pair_rho=+0.078 seq_rho=+0.118 loop=1.738 (5s)
+[10/175] n=  16 antisym  lam=0.01   seed=4 | pair_rho=+0.050 seq_rho=+0.057 loop=1.119 (6s)
+[11/175] n=  16 antisym  lam=0.1    seed=0 | pair_rho=+0.205 seq_rho=+0.217 loop=5.246 (6s)
+[12/175] n=  16 antisym  lam=0.1    seed=1 | pair_rho=+0.077 seq_rho=+0.070 loop=4.120 (7s)
+[13/175] n=  16 antisym  lam=0.1    seed=2 | pair_rho=-0.006 seq_rho=-0.016 loop=4.306 (8s)
+[14/175] n=  16 antisym  lam=0.1    seed=3 | pair_rho=+0.078 seq_rho=+0.118 loop=1.737 (8s)
+[15/175] n=  16 antisym  lam=0.1    seed=4 | pair_rho=+0.050 seq_rho=+0.056 loop=1.119 (8s)
+[16/175] n=  16 antisym  lam=1.0    seed=0 | pair_rho=+0.136 seq_rho=+0.154 loop=1.662 (9s)
+[17/175] n=  16 antisym  lam=1.0    seed=1 | pair_rho=+0.058 seq_rho=+0.072 loop=2.003 (10s)
+[18/175] n=  16 antisym  lam=1.0    seed=2 | pair_rho=+0.037 seq_rho=+0.029 loop=2.744 (10s)
+[19/175] n=  16 antisym  lam=1.0    seed=3 | pair_rho=+0.078 seq_rho=+0.117 loop=1.728 (11s)
+[20/175] n=  16 antisym  lam=1.0    seed=4 | pair_rho=+0.050 seq_rho=+0.053 loop=1.112 (11s)
+[21/175] n=  16 antisym  lam=10.0   seed=0 | pair_rho=+0.129 seq_rho=+0.152 loop=1.270 (11s)
+[22/175] n=  16 antisym  lam=10.0   seed=1 | pair_rho=-0.086 seq_rho=-0.092 loop=0.944 (12s)
+[23/175] n=  16 antisym  lam=10.0   seed=2 | pair_rho=-0.012 seq_rho=-0.006 loop=1.661 (12s)
+[24/175] n=  16 antisym  lam=10.0   seed=3 | pair_rho=+0.076 seq_rho=+0.118 loop=1.620 (12s)
+[25/175] n=  16 antisym  lam=10.0   seed=4 | pair_rho=+0.046 seq_rho=+0.048 loop=1.040 (13s)
+[26/175] n=  32 antisym  lam=0.0    seed=0 | pair_rho=-0.092 seq_rho=-0.092 loop=2.271 (13s)
+[27/175] n=  32 antisym  lam=0.0    seed=1 | pair_rho=+0.233 seq_rho=+0.243 loop=3.960 (13s)
+[28/175] n=  32 antisym  lam=0.0    seed=2 | pair_rho=-0.072 seq_rho=-0.053 loop=7.524 (13s)
+[29/175] n=  32 antisym  lam=0.0    seed=3 | pair_rho=+0.120 seq_rho=+0.062 loop=9.707 (14s)
+[30/175] n=  32 antisym  lam=0.0    seed=4 | pair_rho=+0.082 seq_rho=+0.037 loop=9.589 (14s)
+[31/175] n=  32 antisym  lam=0.01   seed=0 | pair_rho=-0.082 seq_rho=-0.089 loop=2.265 (15s)
+[32/175] n=  32 antisym  lam=0.01   seed=1 | pair_rho=+0.226 seq_rho=+0.239 loop=3.918 (15s)
+[33/175] n=  32 antisym  lam=0.01   seed=2 | pair_rho=-0.087 seq_rho=-0.085 loop=6.063 (16s)
+[34/175] n=  32 antisym  lam=0.01   seed=3 | pair_rho=+0.129 seq_rho=+0.105 loop=8.376 (18s)
+[35/175] n=  32 antisym  lam=0.01   seed=4 | pair_rho=+0.052 seq_rho=+0.015 loop=8.956 (18s)
+[36/175] n=  32 antisym  lam=0.1    seed=0 | pair_rho=-0.082 seq_rho=-0.089 loop=2.249 (19s)
+[37/175] n=  32 antisym  lam=0.1    seed=1 | pair_rho=+0.226 seq_rho=+0.242 loop=3.804 (19s)
+[38/175] n=  32 antisym  lam=0.1    seed=2 | pair_rho=-0.048 seq_rho=-0.031 loop=5.046 (20s)
+[39/175] n=  32 antisym  lam=0.1    seed=3 | pair_rho=+0.136 seq_rho=+0.110 loop=5.084 (21s)
+[40/175] n=  32 antisym  lam=0.1    seed=4 | pair_rho=+0.045 seq_rho=+0.003 loop=5.288 (22s)
+[41/175] n=  32 antisym  lam=1.0    seed=0 | pair_rho=-0.094 seq_rho=-0.087 loop=2.493 (22s)
+[42/175] n=  32 antisym  lam=1.0    seed=1 | pair_rho=+0.215 seq_rho=+0.232 loop=2.836 (23s)
+[43/175] n=  32 antisym  lam=1.0    seed=2 | pair_rho=-0.087 seq_rho=-0.096 loop=3.432 (24s)
+[44/175] n=  32 antisym  lam=1.0    seed=3 | pair_rho=+0.148 seq_rho=+0.133 loop=2.940 (25s)
+[45/175] n=  32 antisym  lam=1.0    seed=4 | pair_rho=+0.060 seq_rho=+0.014 loop=3.576 (26s)
+[46/175] n=  32 antisym  lam=10.0   seed=0 | pair_rho=-0.072 seq_rho=-0.082 loop=0.909 (27s)
+[47/175] n=  32 antisym  lam=10.0   seed=1 | pair_rho=+0.168 seq_rho=+0.171 loop=1.319 (27s)
+[48/175] n=  32 antisym  lam=10.0   seed=2 | pair_rho=-0.068 seq_rho=-0.085 loop=1.623 (28s)
+[49/175] n=  32 antisym  lam=10.0   seed=3 | pair_rho=+0.148 seq_rho=+0.119 loop=1.806 (29s)
+[50/175] n=  32 antisym  lam=10.0   seed=4 | pair_rho=+0.068 seq_rho=+0.043 loop=1.693 (29s)
+[51/175] n=  64 antisym  lam=0.0    seed=0 | pair_rho=+0.003 seq_rho=+0.017 loop=5.194 (31s)
+[52/175] n=  64 antisym  lam=0.0    seed=1 | pair_rho=+0.196 seq_rho=+0.217 loop=7.666 (33s)
+[53/175] n=  64 antisym  lam=0.0    seed=2 | pair_rho=-0.033 seq_rho=-0.060 loop=2.771 (34s)
+[54/175] n=  64 antisym  lam=0.0    seed=3 | pair_rho=+0.148 seq_rho=+0.128 loop=6.330 (34s)
+[55/175] n=  64 antisym  lam=0.0    seed=4 | pair_rho=+0.015 seq_rho=-0.027 loop=6.195 (35s)
+[56/175] n=  64 antisym  lam=0.01   seed=0 | pair_rho=+0.020 seq_rho=+0.011 loop=6.836 (37s)
+[57/175] n=  64 antisym  lam=0.01   seed=1 | pair_rho=+0.214 seq_rho=+0.231 loop=3.510 (40s)
+[58/175] n=  64 antisym  lam=0.01   seed=2 | pair_rho=+0.028 seq_rho=+0.071 loop=5.425 (41s)
+[59/175] n=  64 antisym  lam=0.01   seed=3 | pair_rho=+0.132 seq_rho=+0.107 loop=6.094 (43s)
+[60/175] n=  64 antisym  lam=0.01   seed=4 | pair_rho=+0.063 seq_rho=+0.022 loop=6.136 (45s)
+[61/175] n=  64 antisym  lam=0.1    seed=0 | pair_rho=+0.027 seq_rho=+0.017 loop=4.519 (47s)
+[62/175] n=  64 antisym  lam=0.1    seed=1 | pair_rho=+0.234 seq_rho=+0.263 loop=2.687 (49s)
+[63/175] n=  64 antisym  lam=0.1    seed=2 | pair_rho=+0.033 seq_rho=+0.070 loop=5.280 (51s)
+[64/175] n=  64 antisym  lam=0.1    seed=3 | pair_rho=+0.102 seq_rho=+0.099 loop=2.818 (54s)
+[65/175] n=  64 antisym  lam=0.1    seed=4 | pair_rho=+0.048 seq_rho=+0.015 loop=2.127 (58s)
+[66/175] n=  64 antisym  lam=1.0    seed=0 | pair_rho=+0.007 seq_rho=+0.005 loop=2.842 (62s)
+[67/175] n=  64 antisym  lam=1.0    seed=1 | pair_rho=+0.240 seq_rho=+0.266 loop=1.931 (65s)
+[68/175] n=  64 antisym  lam=1.0    seed=2 | pair_rho=+0.072 seq_rho=+0.102 loop=3.909 (66s)
+[69/175] n=  64 antisym  lam=1.0    seed=3 | pair_rho=+0.132 seq_rho=+0.134 loop=2.751 (69s)
+[70/175] n=  64 antisym  lam=1.0    seed=4 | pair_rho=+0.055 seq_rho=+0.024 loop=2.967 (71s)
+[71/175] n=  64 antisym  lam=10.0   seed=0 | pair_rho=+0.042 seq_rho=+0.022 loop=2.080 (73s)
+[72/175] n=  64 antisym  lam=10.0   seed=1 | pair_rho=+0.206 seq_rho=+0.213 loop=1.775 (76s)
+[73/175] n=  64 antisym  lam=10.0   seed=2 | pair_rho=+0.101 seq_rho=+0.114 loop=1.565 (78s)
+[74/175] n=  64 antisym  lam=10.0   seed=3 | pair_rho=+0.107 seq_rho=+0.091 loop=1.510 (80s)
+[75/175] n=  64 antisym  lam=10.0   seed=4 | pair_rho=+0.037 seq_rho=-0.006 loop=1.583 (83s)
+[76/175] n= 128 antisym  lam=0.0    seed=0 | pair_rho=+0.072 seq_rho=+0.037 loop=5.154 (86s)
+[77/175] n= 128 antisym  lam=0.0    seed=1 | pair_rho=+0.085 seq_rho=+0.144 loop=2.532 (94s)
+[78/175] n= 128 antisym  lam=0.0    seed=2 | pair_rho=+0.207 seq_rho=+0.231 loop=4.556 (96s)
+[79/175] n= 128 antisym  lam=0.0    seed=3 | pair_rho=+0.205 seq_rho=+0.225 loop=3.868 (101s)
+[80/175] n= 128 antisym  lam=0.0    seed=4 | pair_rho=+0.106 seq_rho=+0.096 loop=8.056 (104s)
+[81/175] n= 128 antisym  lam=0.01   seed=0 | pair_rho=+0.070 seq_rho=+0.038 loop=5.211 (110s)
+[82/175] n= 128 antisym  lam=0.01   seed=1 | pair_rho=+0.070 seq_rho=+0.149 loop=2.277 (130s)
+[83/175] n= 128 antisym  lam=0.01   seed=2 | pair_rho=+0.185 seq_rho=+0.184 loop=6.743 (137s)
+[84/175] n= 128 antisym  lam=0.01   seed=3 | pair_rho=+0.149 seq_rho=+0.163 loop=5.027 (144s)
+[85/175] n= 128 antisym  lam=0.01   seed=4 | pair_rho=+0.088 seq_rho=+0.115 loop=7.060 (152s)
+[86/175] n= 128 antisym  lam=0.1    seed=0 | pair_rho=+0.075 seq_rho=+0.044 loop=4.970 (159s)
+[87/175] n= 128 antisym  lam=0.1    seed=1 | pair_rho=+0.084 seq_rho=+0.132 loop=2.457 (188s)
+[88/175] n= 128 antisym  lam=0.1    seed=2 | pair_rho=+0.201 seq_rho=+0.192 loop=2.078 (202s)
+[89/175] n= 128 antisym  lam=0.1    seed=3 | pair_rho=+0.193 seq_rho=+0.213 loop=1.951 (224s)
+[90/175] n= 128 antisym  lam=0.1    seed=4 | pair_rho=+0.095 seq_rho=+0.125 loop=6.326 (230s)
+[91/175] n= 128 antisym  lam=1.0    seed=0 | pair_rho=+0.084 seq_rho=+0.066 loop=3.436 (236s)
+[92/175] n= 128 antisym  lam=1.0    seed=1 | pair_rho=+0.099 seq_rho=+0.150 loop=2.196 (261s)
+[93/175] n= 128 antisym  lam=1.0    seed=2 | pair_rho=+0.188 seq_rho=+0.201 loop=1.495 (273s)
+[94/175] n= 128 antisym  lam=1.0    seed=3 | pair_rho=+0.185 seq_rho=+0.212 loop=1.549 (302s)
+[95/175] n= 128 antisym  lam=1.0    seed=4 | pair_rho=+0.141 seq_rho=+0.179 loop=4.040 (311s)
+[96/175] n= 128 antisym  lam=10.0   seed=0 | pair_rho=+0.109 seq_rho=+0.084 loop=1.822 (316s)
+[97/175] n= 128 antisym  lam=10.0   seed=1 | pair_rho=+0.059 seq_rho=+0.092 loop=1.584 (339s)
+[98/175] n= 128 antisym  lam=10.0   seed=2 | pair_rho=+0.213 seq_rho=+0.213 loop=1.703 (346s)
+[99/175] n= 128 antisym  lam=10.0   seed=3 | pair_rho=+0.185 seq_rho=+0.205 loop=1.394 (360s)
+[100/175] n= 128 antisym  lam=10.0   seed=4 | pair_rho=+0.130 seq_rho=+0.118 loop=2.070 (369s)
+[101/175] n=  -1 antisym  lam=0.0    seed=0 | pair_rho=+0.184 seq_rho=+0.187 loop=5.904 (373s)
+[102/175] n=  -1 antisym  lam=0.0    seed=1 | pair_rho=+0.155 seq_rho=+0.162 loop=2.891 (378s)
+[103/175] n=  -1 antisym  lam=0.0    seed=2 | pair_rho=+0.217 seq_rho=+0.200 loop=1.662 (390s)
+[104/175] n=  -1 antisym  lam=0.0    seed=3 | pair_rho=+0.261 seq_rho=+0.308 loop=1.850 (400s)
+[105/175] n=  -1 antisym  lam=0.0    seed=4 | pair_rho=+0.130 seq_rho=+0.129 loop=2.953 (406s)
+[106/175] n=  -1 antisym  lam=0.01   seed=0 | pair_rho=+0.203 seq_rho=+0.198 loop=5.890 (417s)
+[107/175] n=  -1 antisym  lam=0.01   seed=1 | pair_rho=+0.135 seq_rho=+0.132 loop=5.147 (428s)
+[108/175] n=  -1 antisym  lam=0.01   seed=2 | pair_rho=+0.209 seq_rho=+0.201 loop=6.541 (439s)
+[109/175] n=  -1 antisym  lam=0.01   seed=3 | pair_rho=+0.290 seq_rho=+0.331 loop=6.191 (451s)
+[110/175] n=  -1 antisym  lam=0.01   seed=4 | pair_rho=+0.129 seq_rho=+0.126 loop=4.711 (464s)
+[111/175] n=  -1 antisym  lam=0.1    seed=0 | pair_rho=+0.207 seq_rho=+0.194 loop=5.386 (476s)
+[112/175] n=  -1 antisym  lam=0.1    seed=1 | pair_rho=+0.145 seq_rho=+0.125 loop=4.704 (488s)
+[113/175] n=  -1 antisym  lam=0.1    seed=2 | pair_rho=+0.213 seq_rho=+0.206 loop=6.392 (500s)
+[114/175] n=  -1 antisym  lam=0.1    seed=3 | pair_rho=+0.259 seq_rho=+0.307 loop=1.889 (518s)
+[115/175] n=  -1 antisym  lam=0.1    seed=4 | pair_rho=+0.141 seq_rho=+0.145 loop=4.110 (530s)
+[116/175] n=  -1 antisym  lam=1.0    seed=0 | pair_rho=+0.149 seq_rho=+0.126 loop=3.915 (543s)
+[117/175] n=  -1 antisym  lam=1.0    seed=1 | pair_rho=+0.171 seq_rho=+0.182 loop=3.805 (553s)
+[118/175] n=  -1 antisym  lam=1.0    seed=2 | pair_rho=+0.149 seq_rho=+0.133 loop=1.490 (595s)
+[119/175] n=  -1 antisym  lam=1.0    seed=3 | pair_rho=+0.286 seq_rho=+0.329 loop=3.595 (607s)
+[120/175] n=  -1 antisym  lam=1.0    seed=4 | pair_rho=+0.179 seq_rho=+0.184 loop=3.392 (616s)
+[121/175] n=  -1 antisym  lam=10.0   seed=0 | pair_rho=+0.138 seq_rho=+0.118 loop=2.240 (627s)
+[122/175] n=  -1 antisym  lam=10.0   seed=1 | pair_rho=+0.188 seq_rho=+0.196 loop=2.297 (638s)
+[123/175] n=  -1 antisym  lam=10.0   seed=2 | pair_rho=+0.180 seq_rho=+0.167 loop=1.167 (663s)
+[124/175] n=  -1 antisym  lam=10.0   seed=3 | pair_rho=+0.281 seq_rho=+0.304 loop=1.899 (675s)
+[125/175] n=  -1 antisym  lam=10.0   seed=4 | pair_rho=+0.195 seq_rho=+0.149 loop=1.485 (688s)
+[126/175] n=  16 siamese  lam=0.0    seed=0 | pair_rho=+0.231 seq_rho=+0.238 loop=0.000 (688s)
+[127/175] n=  16 siamese  lam=0.0    seed=1 | pair_rho=-0.053 seq_rho=-0.069 loop=0.000 (688s)
+[128/175] n=  16 siamese  lam=0.0    seed=2 | pair_rho=+0.044 seq_rho=+0.055 loop=0.000 (688s)
+[129/175] n=  16 siamese  lam=0.0    seed=3 | pair_rho=+0.039 seq_rho=+0.053 loop=0.000 (689s)
+[130/175] n=  16 siamese  lam=0.0    seed=4 | pair_rho=+0.043 seq_rho=+0.054 loop=0.000 (689s)
+[131/175] n=  16 freeform lam=0.0    seed=0 | pair_rho=+0.154 seq_rho=+0.169 loop=12.680 (689s)
+[132/175] n=  16 freeform lam=0.0    seed=1 | pair_rho=+0.034 seq_rho=+0.076 loop=10.946 (689s)
+[133/175] n=  16 freeform lam=0.0    seed=2 | pair_rho=+0.041 seq_rho=+0.041 loop=9.603 (690s)
+[134/175] n=  16 freeform lam=0.0    seed=3 | pair_rho=+0.042 seq_rho=+0.149 loop=1.346 (690s)
+[135/175] n=  16 freeform lam=0.0    seed=4 | pair_rho=+0.022 seq_rho=+0.042 loop=1.622 (690s)
+[136/175] n=  32 siamese  lam=0.0    seed=0 | pair_rho=-0.072 seq_rho=-0.096 loop=0.000 (690s)
+[137/175] n=  32 siamese  lam=0.0    seed=1 | pair_rho=+0.194 seq_rho=+0.210 loop=0.000 (690s)
+[138/175] n=  32 siamese  lam=0.0    seed=2 | pair_rho=-0.066 seq_rho=-0.075 loop=0.000 (691s)
+[139/175] n=  32 siamese  lam=0.0    seed=3 | pair_rho=+0.192 seq_rho=+0.144 loop=0.000 (691s)
+[140/175] n=  32 siamese  lam=0.0    seed=4 | pair_rho=+0.017 seq_rho=+0.034 loop=0.000 (691s)
+[141/175] n=  32 freeform lam=0.0    seed=0 | pair_rho=-0.113 seq_rho=-0.143 loop=3.939 (692s)
+[142/175] n=  32 freeform lam=0.0    seed=1 | pair_rho=+0.190 seq_rho=+0.215 loop=4.337 (692s)
+[143/175] n=  32 freeform lam=0.0    seed=2 | pair_rho=-0.057 seq_rho=-0.054 loop=16.512 (692s)
+[144/175] n=  32 freeform lam=0.0    seed=3 | pair_rho=+0.094 seq_rho=+0.046 loop=5.447 (692s)
+[145/175] n=  32 freeform lam=0.0    seed=4 | pair_rho=+0.007 seq_rho=-0.026 loop=8.258 (693s)
+[146/175] n=  64 siamese  lam=0.0    seed=0 | pair_rho=-0.053 seq_rho=-0.057 loop=0.000 (695s)
+[147/175] n=  64 siamese  lam=0.0    seed=1 | pair_rho=+0.224 seq_rho=+0.203 loop=0.000 (696s)
+[148/175] n=  64 siamese  lam=0.0    seed=2 | pair_rho=+0.054 seq_rho=+0.061 loop=0.000 (697s)
+[149/175] n=  64 siamese  lam=0.0    seed=3 | pair_rho=+0.068 seq_rho=+0.064 loop=0.000 (697s)
+[150/175] n=  64 siamese  lam=0.0    seed=4 | pair_rho=+0.007 seq_rho=-0.051 loop=0.000 (698s)
+[151/175] n=  64 freeform lam=0.0    seed=0 | pair_rho=+0.035 seq_rho=+0.009 loop=9.355 (699s)
+[152/175] n=  64 freeform lam=0.0    seed=1 | pair_rho=+0.065 seq_rho=+0.130 loop=10.764 (700s)
+[153/175] n=  64 freeform lam=0.0    seed=2 | pair_rho=-0.025 seq_rho=-0.218 loop=5.377 (701s)
+[154/175] n=  64 freeform lam=0.0    seed=3 | pair_rho=+0.070 seq_rho=-0.028 loop=4.491 (702s)
+[155/175] n=  64 freeform lam=0.0    seed=4 | pair_rho=+0.086 seq_rho=+0.045 loop=14.395 (702s)
+[156/175] n= 128 siamese  lam=0.0    seed=0 | pair_rho=-0.001 seq_rho=-0.012 loop=0.000 (704s)
+[157/175] n= 128 siamese  lam=0.0    seed=1 | pair_rho=+0.113 seq_rho=+0.158 loop=0.000 (708s)
+[158/175] n= 128 siamese  lam=0.0    seed=2 | pair_rho=+0.202 seq_rho=+0.208 loop=0.000 (711s)
+[159/175] n= 128 siamese  lam=0.0    seed=3 | pair_rho=+0.176 seq_rho=+0.188 loop=0.000 (714s)
+[160/175] n= 128 siamese  lam=0.0    seed=4 | pair_rho=+0.106 seq_rho=+0.058 loop=0.000 (716s)
+[161/175] n= 128 freeform lam=0.0    seed=0 | pair_rho=+0.051 seq_rho=+0.040 loop=8.640 (718s)
+[162/175] n= 128 freeform lam=0.0    seed=1 | pair_rho=+0.095 seq_rho=+0.124 loop=7.420 (719s)
+[163/175] n= 128 freeform lam=0.0    seed=2 | pair_rho=+0.140 seq_rho=+0.141 loop=10.825 (721s)
+[164/175] n= 128 freeform lam=0.0    seed=3 | pair_rho=+0.102 seq_rho=+0.162 loop=6.609 (723s)
+[165/175] n= 128 freeform lam=0.0    seed=4 | pair_rho=+0.057 seq_rho=+0.102 loop=11.487 (725s)
+[166/175] n=  -1 siamese  lam=0.0    seed=0 | pair_rho=+0.154 seq_rho=+0.147 loop=0.000 (729s)
+[167/175] n=  -1 siamese  lam=0.0    seed=1 | pair_rho=+0.173 seq_rho=+0.175 loop=0.000 (735s)
+[168/175] n=  -1 siamese  lam=0.0    seed=2 | pair_rho=+0.181 seq_rho=+0.185 loop=0.000 (744s)
+[169/175] n=  -1 siamese  lam=0.0    seed=3 | pair_rho=+0.289 seq_rho=+0.325 loop=0.000 (748s)
+[170/175] n=  -1 siamese  lam=0.0    seed=4 | pair_rho=+0.166 seq_rho=+0.120 loop=0.000 (752s)
+[171/175] n=  -1 freeform lam=0.0    seed=0 | pair_rho=+0.156 seq_rho=+0.250 loop=13.298 (755s)
+[172/175] n=  -1 freeform lam=0.0    seed=1 | pair_rho=+0.104 seq_rho=+0.153 loop=5.949 (761s)
+[173/175] n=  -1 freeform lam=0.0    seed=2 | pair_rho=+0.164 seq_rho=+0.184 loop=12.687 (764s)
+[174/175] n=  -1 freeform lam=0.0    seed=3 | pair_rho=+0.263 seq_rho=+0.281 loop=14.801 (767s)
+[175/175] n=  -1 freeform lam=0.0    seed=4 | pair_rho=+0.151 seq_rho=+0.105 loop=11.031 (772s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=16
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=32
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=64
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=128
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=-1
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/sweep_real_random.csv  (250 runs, 776s total)
+[1/175] n=  16 antisym  lam=0.0    seed=0 | pair_rho=-0.241 seq_rho=-0.261 loop=1.958 (1s)
+[2/175] n=  16 antisym  lam=0.0    seed=1 | pair_rho=-0.045 seq_rho=-0.118 loop=6.925 (2s)
+[3/175] n=  16 antisym  lam=0.0    seed=2 | pair_rho=-0.107 seq_rho=-0.137 loop=0.345 (2s)
+[4/175] n=  16 antisym  lam=0.0    seed=3 | pair_rho=-0.049 seq_rho=-0.052 loop=2.838 (2s)
+[5/175] n=  16 antisym  lam=0.0    seed=4 | pair_rho=-0.097 seq_rho=-0.172 loop=0.821 (2s)
+[6/175] n=  16 antisym  lam=0.01   seed=0 | pair_rho=-0.238 seq_rho=-0.266 loop=1.983 (2s)
+[7/175] n=  16 antisym  lam=0.01   seed=1 | pair_rho=-0.064 seq_rho=-0.094 loop=7.105 (3s)
+[8/175] n=  16 antisym  lam=0.01   seed=2 | pair_rho=-0.107 seq_rho=-0.137 loop=0.345 (3s)
+[9/175] n=  16 antisym  lam=0.01   seed=3 | pair_rho=-0.047 seq_rho=-0.049 loop=2.772 (3s)
+[10/175] n=  16 antisym  lam=0.01   seed=4 | pair_rho=-0.097 seq_rho=-0.172 loop=0.821 (4s)
+[11/175] n=  16 antisym  lam=0.1    seed=0 | pair_rho=-0.236 seq_rho=-0.238 loop=1.888 (4s)
+[12/175] n=  16 antisym  lam=0.1    seed=1 | pair_rho=-0.075 seq_rho=-0.110 loop=5.666 (5s)
+[13/175] n=  16 antisym  lam=0.1    seed=2 | pair_rho=-0.108 seq_rho=-0.137 loop=0.345 (5s)
+[14/175] n=  16 antisym  lam=0.1    seed=3 | pair_rho=-0.045 seq_rho=-0.052 loop=2.727 (5s)
+[15/175] n=  16 antisym  lam=0.1    seed=4 | pair_rho=-0.097 seq_rho=-0.172 loop=0.821 (6s)
+[16/175] n=  16 antisym  lam=1.0    seed=0 | pair_rho=-0.316 seq_rho=-0.277 loop=1.063 (6s)
+[17/175] n=  16 antisym  lam=1.0    seed=1 | pair_rho=-0.079 seq_rho=-0.031 loop=2.551 (7s)
+[18/175] n=  16 antisym  lam=1.0    seed=2 | pair_rho=-0.062 seq_rho=-0.067 loop=4.610 (8s)
+[19/175] n=  16 antisym  lam=1.0    seed=3 | pair_rho=-0.069 seq_rho=-0.105 loop=1.851 (8s)
+[20/175] n=  16 antisym  lam=1.0    seed=4 | pair_rho=-0.098 seq_rho=-0.172 loop=0.818 (8s)
+[21/175] n=  16 antisym  lam=10.0   seed=0 | pair_rho=-0.215 seq_rho=-0.183 loop=1.295 (9s)
+[22/175] n=  16 antisym  lam=10.0   seed=1 | pair_rho=-0.144 seq_rho=-0.074 loop=2.010 (9s)
+[23/175] n=  16 antisym  lam=10.0   seed=2 | pair_rho=-0.056 seq_rho=-0.049 loop=2.793 (10s)
+[24/175] n=  16 antisym  lam=10.0   seed=3 | pair_rho=-0.082 seq_rho=-0.103 loop=1.101 (11s)
+[25/175] n=  16 antisym  lam=10.0   seed=4 | pair_rho=-0.103 seq_rho=-0.171 loop=0.795 (11s)
+[26/175] n=  32 antisym  lam=0.0    seed=0 | pair_rho=+0.298 seq_rho=+0.332 loop=0.945 (11s)
+[27/175] n=  32 antisym  lam=0.0    seed=1 | pair_rho=-0.089 seq_rho=-0.053 loop=1.108 (12s)
+[28/175] n=  32 antisym  lam=0.0    seed=2 | pair_rho=-0.279 seq_rho=-0.324 loop=2.286 (12s)
+[29/175] n=  32 antisym  lam=0.0    seed=3 | pair_rho=+0.004 seq_rho=+0.007 loop=4.348 (12s)
+[30/175] n=  32 antisym  lam=0.0    seed=4 | pair_rho=-0.234 seq_rho=-0.280 loop=2.246 (12s)
+[31/175] n=  32 antisym  lam=0.01   seed=0 | pair_rho=+0.298 seq_rho=+0.321 loop=0.939 (13s)
+[32/175] n=  32 antisym  lam=0.01   seed=1 | pair_rho=-0.083 seq_rho=-0.048 loop=1.087 (13s)
+[33/175] n=  32 antisym  lam=0.01   seed=2 | pair_rho=-0.123 seq_rho=-0.155 loop=10.145 (14s)
+[34/175] n=  32 antisym  lam=0.01   seed=3 | pair_rho=-0.007 seq_rho=-0.023 loop=4.234 (14s)
+[35/175] n=  32 antisym  lam=0.01   seed=4 | pair_rho=-0.261 seq_rho=-0.323 loop=1.734 (15s)
+[36/175] n=  32 antisym  lam=0.1    seed=0 | pair_rho=+0.298 seq_rho=+0.321 loop=0.932 (15s)
+[37/175] n=  32 antisym  lam=0.1    seed=1 | pair_rho=-0.083 seq_rho=-0.039 loop=1.086 (16s)
+[38/175] n=  32 antisym  lam=0.1    seed=2 | pair_rho=-0.141 seq_rho=-0.151 loop=8.900 (16s)
+[39/175] n=  32 antisym  lam=0.1    seed=3 | pair_rho=-0.002 seq_rho=-0.026 loop=3.978 (17s)
+[40/175] n=  32 antisym  lam=0.1    seed=4 | pair_rho=-0.261 seq_rho=-0.321 loop=1.702 (17s)
+[41/175] n=  32 antisym  lam=1.0    seed=0 | pair_rho=+0.295 seq_rho=+0.329 loop=0.864 (18s)
+[42/175] n=  32 antisym  lam=1.0    seed=1 | pair_rho=-0.080 seq_rho=-0.032 loop=1.071 (19s)
+[43/175] n=  32 antisym  lam=1.0    seed=2 | pair_rho=-0.267 seq_rho=-0.273 loop=2.467 (20s)
+[44/175] n=  32 antisym  lam=1.0    seed=3 | pair_rho=-0.036 seq_rho=-0.012 loop=2.303 (21s)
+[45/175] n=  32 antisym  lam=1.0    seed=4 | pair_rho=-0.245 seq_rho=-0.331 loop=1.528 (22s)
+[46/175] n=  32 antisym  lam=10.0   seed=0 | pair_rho=+0.280 seq_rho=+0.330 loop=0.548 (22s)
+[47/175] n=  32 antisym  lam=10.0   seed=1 | pair_rho=+0.034 seq_rho=+0.090 loop=1.311 (23s)
+[48/175] n=  32 antisym  lam=10.0   seed=2 | pair_rho=-0.231 seq_rho=-0.270 loop=1.344 (23s)
+[49/175] n=  32 antisym  lam=10.0   seed=3 | pair_rho=-0.019 seq_rho=+0.032 loop=1.431 (24s)
+[50/175] n=  32 antisym  lam=10.0   seed=4 | pair_rho=-0.310 seq_rho=-0.384 loop=0.863 (24s)
+[51/175] n=  64 antisym  lam=0.0    seed=0 | pair_rho=+0.184 seq_rho=+0.277 loop=2.191 (25s)
+[52/175] n=  64 antisym  lam=0.0    seed=1 | pair_rho=+0.223 seq_rho=+0.263 loop=3.972 (26s)
+[53/175] n=  64 antisym  lam=0.0    seed=2 | pair_rho=+0.034 seq_rho=+0.040 loop=8.164 (27s)
+[54/175] n=  64 antisym  lam=0.0    seed=3 | pair_rho=+0.222 seq_rho=+0.206 loop=4.069 (28s)
+[55/175] n=  64 antisym  lam=0.0    seed=4 | pair_rho=+0.215 seq_rho=+0.261 loop=2.624 (28s)
+[56/175] n=  64 antisym  lam=0.01   seed=0 | pair_rho=+0.201 seq_rho=+0.290 loop=2.134 (30s)
+[57/175] n=  64 antisym  lam=0.01   seed=1 | pair_rho=+0.218 seq_rho=+0.253 loop=3.962 (31s)
+[58/175] n=  64 antisym  lam=0.01   seed=2 | pair_rho=+0.050 seq_rho=+0.044 loop=8.705 (33s)
+[59/175] n=  64 antisym  lam=0.01   seed=3 | pair_rho=+0.270 seq_rho=+0.194 loop=5.980 (35s)
+[60/175] n=  64 antisym  lam=0.01   seed=4 | pair_rho=+0.201 seq_rho=+0.254 loop=2.629 (36s)
+[61/175] n=  64 antisym  lam=0.1    seed=0 | pair_rho=+0.202 seq_rho=+0.282 loop=2.113 (38s)
+[62/175] n=  64 antisym  lam=0.1    seed=1 | pair_rho=+0.218 seq_rho=+0.253 loop=3.947 (40s)
+[63/175] n=  64 antisym  lam=0.1    seed=2 | pair_rho=+0.121 seq_rho=+0.127 loop=7.635 (42s)
+[64/175] n=  64 antisym  lam=0.1    seed=3 | pair_rho=+0.275 seq_rho=+0.185 loop=6.895 (44s)
+[65/175] n=  64 antisym  lam=0.1    seed=4 | pair_rho=+0.201 seq_rho=+0.250 loop=2.594 (45s)
+[66/175] n=  64 antisym  lam=1.0    seed=0 | pair_rho=+0.228 seq_rho=+0.263 loop=3.440 (47s)
+[67/175] n=  64 antisym  lam=1.0    seed=1 | pair_rho=+0.219 seq_rho=+0.242 loop=3.802 (49s)
+[68/175] n=  64 antisym  lam=1.0    seed=2 | pair_rho=+0.162 seq_rho=+0.177 loop=5.585 (51s)
+[69/175] n=  64 antisym  lam=1.0    seed=3 | pair_rho=+0.145 seq_rho=+0.068 loop=4.635 (54s)
+[70/175] n=  64 antisym  lam=1.0    seed=4 | pair_rho=+0.193 seq_rho=+0.221 loop=2.302 (56s)
+[71/175] n=  64 antisym  lam=10.0   seed=0 | pair_rho=+0.242 seq_rho=+0.343 loop=1.887 (58s)
+[72/175] n=  64 antisym  lam=10.0   seed=1 | pair_rho=+0.219 seq_rho=+0.294 loop=2.608 (59s)
+[73/175] n=  64 antisym  lam=10.0   seed=2 | pair_rho=+0.144 seq_rho=+0.076 loop=4.023 (63s)
+[74/175] n=  64 antisym  lam=10.0   seed=3 | pair_rho=+0.257 seq_rho=+0.188 loop=3.921 (65s)
+[75/175] n=  64 antisym  lam=10.0   seed=4 | pair_rho=+0.215 seq_rho=+0.211 loop=2.144 (66s)
+[76/175] n= 128 antisym  lam=0.0    seed=0 | pair_rho=+0.023 seq_rho=+0.040 loop=6.693 (68s)
+[77/175] n= 128 antisym  lam=0.0    seed=1 | pair_rho=+0.175 seq_rho=+0.195 loop=4.924 (70s)
+[78/175] n= 128 antisym  lam=0.0    seed=2 | pair_rho=+0.199 seq_rho=+0.207 loop=8.523 (74s)
+[79/175] n= 128 antisym  lam=0.0    seed=3 | pair_rho=+0.084 seq_rho=+0.130 loop=8.213 (77s)
+[80/175] n= 128 antisym  lam=0.0    seed=4 | pair_rho=+0.134 seq_rho=+0.140 loop=6.013 (78s)
+[81/175] n= 128 antisym  lam=0.01   seed=0 | pair_rho=-0.015 seq_rho=-0.021 loop=6.320 (85s)
+[82/175] n= 128 antisym  lam=0.01   seed=1 | pair_rho=+0.149 seq_rho=+0.179 loop=4.708 (92s)
+[83/175] n= 128 antisym  lam=0.01   seed=2 | pair_rho=+0.185 seq_rho=+0.179 loop=11.168 (101s)
+[84/175] n= 128 antisym  lam=0.01   seed=3 | pair_rho=+0.088 seq_rho=+0.132 loop=8.387 (110s)
+[85/175] n= 128 antisym  lam=0.01   seed=4 | pair_rho=+0.130 seq_rho=+0.145 loop=6.375 (116s)
+[86/175] n= 128 antisym  lam=0.1    seed=0 | pair_rho=-0.014 seq_rho=-0.012 loop=6.787 (123s)
+[87/175] n= 128 antisym  lam=0.1    seed=1 | pair_rho=+0.144 seq_rho=+0.176 loop=4.519 (130s)
+[88/175] n= 128 antisym  lam=0.1    seed=2 | pair_rho=+0.131 seq_rho=+0.149 loop=7.667 (137s)
+[89/175] n= 128 antisym  lam=0.1    seed=3 | pair_rho=+0.064 seq_rho=+0.062 loop=8.910 (146s)
+[90/175] n= 128 antisym  lam=0.1    seed=4 | pair_rho=+0.135 seq_rho=+0.141 loop=6.098 (153s)
+[91/175] n= 128 antisym  lam=1.0    seed=0 | pair_rho=+0.064 seq_rho=+0.038 loop=4.319 (161s)
+[92/175] n= 128 antisym  lam=1.0    seed=1 | pair_rho=+0.128 seq_rho=+0.176 loop=3.310 (167s)
+[93/175] n= 128 antisym  lam=1.0    seed=2 | pair_rho=+0.164 seq_rho=+0.183 loop=6.079 (174s)
+[94/175] n= 128 antisym  lam=1.0    seed=3 | pair_rho=+0.144 seq_rho=+0.126 loop=5.576 (181s)
+[95/175] n= 128 antisym  lam=1.0    seed=4 | pair_rho=+0.182 seq_rho=+0.136 loop=5.038 (187s)
+[96/175] n= 128 antisym  lam=10.0   seed=0 | pair_rho=+0.066 seq_rho=+0.082 loop=2.187 (196s)
+[97/175] n= 128 antisym  lam=10.0   seed=1 | pair_rho=+0.242 seq_rho=+0.261 loop=1.944 (202s)
+[98/175] n= 128 antisym  lam=10.0   seed=2 | pair_rho=+0.158 seq_rho=+0.227 loop=3.623 (208s)
+[99/175] n= 128 antisym  lam=10.0   seed=3 | pair_rho=+0.107 seq_rho=+0.179 loop=2.445 (221s)
+[100/175] n= 128 antisym  lam=10.0   seed=4 | pair_rho=+0.191 seq_rho=+0.185 loop=6.217 (230s)
+[101/175] n=  -1 antisym  lam=0.0    seed=0 | pair_rho=+0.081 seq_rho=+0.087 loop=8.388 (237s)
+[102/175] n=  -1 antisym  lam=0.0    seed=1 | pair_rho=+0.219 seq_rho=+0.183 loop=2.850 (254s)
+[103/175] n=  -1 antisym  lam=0.0    seed=2 | pair_rho=+0.194 seq_rho=+0.260 loop=6.748 (261s)
+[104/175] n=  -1 antisym  lam=0.0    seed=3 | pair_rho=+0.254 seq_rho=+0.308 loop=5.818 (268s)
+[105/175] n=  -1 antisym  lam=0.0    seed=4 | pair_rho=+0.157 seq_rho=+0.220 loop=7.306 (273s)
+[106/175] n=  -1 antisym  lam=0.01   seed=0 | pair_rho=+0.104 seq_rho=+0.112 loop=6.521 (287s)
+[107/175] n=  -1 antisym  lam=0.01   seed=1 | pair_rho=+0.174 seq_rho=+0.177 loop=2.350 (326s)
+[108/175] n=  -1 antisym  lam=0.01   seed=2 | pair_rho=+0.239 seq_rho=+0.289 loop=7.416 (343s)
+[109/175] n=  -1 antisym  lam=0.01   seed=3 | pair_rho=+0.189 seq_rho=+0.208 loop=2.263 (402s)
+[110/175] n=  -1 antisym  lam=0.01   seed=4 | pair_rho=+0.177 seq_rho=+0.215 loop=6.845 (419s)
+[111/175] n=  -1 antisym  lam=0.1    seed=0 | pair_rho=+0.167 seq_rho=+0.218 loop=6.056 (438s)
+[112/175] n=  -1 antisym  lam=0.1    seed=1 | pair_rho=+0.129 seq_rho=+0.177 loop=2.175 (497s)
+[113/175] n=  -1 antisym  lam=0.1    seed=2 | pair_rho=+0.202 seq_rho=+0.288 loop=7.213 (513s)
+[114/175] n=  -1 antisym  lam=0.1    seed=3 | pair_rho=+0.213 seq_rho=+0.244 loop=2.246 (563s)
+[115/175] n=  -1 antisym  lam=0.1    seed=4 | pair_rho=+0.164 seq_rho=+0.193 loop=6.769 (577s)
+[116/175] n=  -1 antisym  lam=1.0    seed=0 | pair_rho=+0.118 seq_rho=+0.174 loop=2.336 (597s)
+[117/175] n=  -1 antisym  lam=1.0    seed=1 | pair_rho=+0.237 seq_rho=+0.307 loop=4.392 (643s)
+[118/175] n=  -1 antisym  lam=1.0    seed=2 | pair_rho=+0.214 seq_rho=+0.302 loop=5.831 (665s)
+[119/175] n=  -1 antisym  lam=1.0    seed=3 | pair_rho=+0.222 seq_rho=+0.255 loop=2.088 (712s)
+[120/175] n=  -1 antisym  lam=1.0    seed=4 | pair_rho=+0.124 seq_rho=+0.197 loop=5.794 (736s)
+[121/175] n=  -1 antisym  lam=10.0   seed=0 | pair_rho=+0.047 seq_rho=+0.082 loop=3.271 (759s)
+[122/175] n=  -1 antisym  lam=10.0   seed=1 | pair_rho=+0.099 seq_rho=+0.190 loop=1.939 (834s)
+[123/175] n=  -1 antisym  lam=10.0   seed=2 | pair_rho=+0.228 seq_rho=+0.337 loop=3.090 (858s)
+[124/175] n=  -1 antisym  lam=10.0   seed=3 | pair_rho=+0.238 seq_rho=+0.261 loop=3.621 (875s)
+[125/175] n=  -1 antisym  lam=10.0   seed=4 | pair_rho=+0.166 seq_rho=+0.218 loop=3.744 (899s)
+[126/175] n=  16 siamese  lam=0.0    seed=0 | pair_rho=-0.409 seq_rho=-0.406 loop=0.000 (899s)
+[127/175] n=  16 siamese  lam=0.0    seed=1 | pair_rho=-0.180 seq_rho=-0.232 loop=0.000 (900s)
+[128/175] n=  16 siamese  lam=0.0    seed=2 | pair_rho=-0.161 seq_rho=-0.183 loop=0.000 (900s)
+[129/175] n=  16 siamese  lam=0.0    seed=3 | pair_rho=-0.191 seq_rho=-0.252 loop=0.000 (900s)
+[130/175] n=  16 siamese  lam=0.0    seed=4 | pair_rho=-0.049 seq_rho=-0.038 loop=0.000 (900s)
+[131/175] n=  16 freeform lam=0.0    seed=0 | pair_rho=-0.138 seq_rho=-0.314 loop=6.954 (900s)
+[132/175] n=  16 freeform lam=0.0    seed=1 | pair_rho=-0.099 seq_rho=+0.154 loop=7.107 (901s)
+[133/175] n=  16 freeform lam=0.0    seed=2 | pair_rho=-0.156 seq_rho=+0.037 loop=1.316 (901s)
+[134/175] n=  16 freeform lam=0.0    seed=3 | pair_rho=-0.149 seq_rho=-0.031 loop=3.744 (901s)
+[135/175] n=  16 freeform lam=0.0    seed=4 | pair_rho=-0.104 seq_rho=+0.259 loop=1.417 (901s)
+[136/175] n=  32 siamese  lam=0.0    seed=0 | pair_rho=+0.340 seq_rho=+0.380 loop=0.000 (902s)
+[137/175] n=  32 siamese  lam=0.0    seed=1 | pair_rho=+0.145 seq_rho=+0.138 loop=0.000 (902s)
+[138/175] n=  32 siamese  lam=0.0    seed=2 | pair_rho=-0.240 seq_rho=-0.268 loop=0.000 (902s)
+[139/175] n=  32 siamese  lam=0.0    seed=3 | pair_rho=-0.095 seq_rho=-0.116 loop=0.000 (902s)
+[140/175] n=  32 siamese  lam=0.0    seed=4 | pair_rho=-0.223 seq_rho=-0.284 loop=0.000 (903s)
+[141/175] n=  32 freeform lam=0.0    seed=0 | pair_rho=+0.279 seq_rho=+0.351 loop=2.609 (903s)
+[142/175] n=  32 freeform lam=0.0    seed=1 | pair_rho=-0.130 seq_rho=-0.067 loop=3.504 (904s)
+[143/175] n=  32 freeform lam=0.0    seed=2 | pair_rho=-0.146 seq_rho=-0.251 loop=4.747 (904s)
+[144/175] n=  32 freeform lam=0.0    seed=3 | pair_rho=+0.075 seq_rho=-0.001 loop=10.191 (905s)
+[145/175] n=  32 freeform lam=0.0    seed=4 | pair_rho=-0.030 seq_rho=-0.133 loop=7.684 (905s)
+[146/175] n=  64 siamese  lam=0.0    seed=0 | pair_rho=+0.075 seq_rho=+0.091 loop=0.000 (906s)
+[147/175] n=  64 siamese  lam=0.0    seed=1 | pair_rho=+0.196 seq_rho=+0.175 loop=0.000 (907s)
+[148/175] n=  64 siamese  lam=0.0    seed=2 | pair_rho=+0.125 seq_rho=+0.139 loop=0.000 (909s)
+[149/175] n=  64 siamese  lam=0.0    seed=3 | pair_rho=+0.248 seq_rho=+0.215 loop=0.000 (910s)
+[150/175] n=  64 siamese  lam=0.0    seed=4 | pair_rho=+0.230 seq_rho=+0.198 loop=0.000 (910s)
+[151/175] n=  64 freeform lam=0.0    seed=0 | pair_rho=+0.122 seq_rho=+0.145 loop=2.597 (911s)
+[152/175] n=  64 freeform lam=0.0    seed=1 | pair_rho=+0.113 seq_rho=+0.060 loop=2.754 (911s)
+[153/175] n=  64 freeform lam=0.0    seed=2 | pair_rho=+0.098 seq_rho=-0.018 loop=17.710 (912s)
+[154/175] n=  64 freeform lam=0.0    seed=3 | pair_rho=+0.204 seq_rho=+0.186 loop=25.777 (913s)
+[155/175] n=  64 freeform lam=0.0    seed=4 | pair_rho=+0.035 seq_rho=+0.158 loop=5.967 (914s)
+[156/175] n= 128 siamese  lam=0.0    seed=0 | pair_rho=+0.077 seq_rho=+0.095 loop=0.000 (917s)
+[157/175] n= 128 siamese  lam=0.0    seed=1 | pair_rho=+0.192 seq_rho=+0.200 loop=0.000 (919s)
+[158/175] n= 128 siamese  lam=0.0    seed=2 | pair_rho=+0.062 seq_rho=+0.069 loop=0.000 (923s)
+[159/175] n= 128 siamese  lam=0.0    seed=3 | pair_rho=+0.013 seq_rho=+0.054 loop=0.000 (931s)
+[160/175] n= 128 siamese  lam=0.0    seed=4 | pair_rho=+0.030 seq_rho=+0.061 loop=0.000 (934s)
+[161/175] n= 128 freeform lam=0.0    seed=0 | pair_rho=+0.014 seq_rho=+0.107 loop=29.538 (941s)
+[162/175] n= 128 freeform lam=0.0    seed=1 | pair_rho=+0.178 seq_rho=+0.330 loop=8.572 (943s)
+[163/175] n= 128 freeform lam=0.0    seed=2 | pair_rho=+0.243 seq_rho=+0.233 loop=16.297 (953s)
+[164/175] n= 128 freeform lam=0.0    seed=3 | pair_rho=-0.000 seq_rho=+0.111 loop=13.853 (955s)
+[165/175] n= 128 freeform lam=0.0    seed=4 | pair_rho=+0.081 seq_rho=+0.052 loop=12.457 (957s)
+[166/175] n=  -1 siamese  lam=0.0    seed=0 | pair_rho=-0.017 seq_rho=-0.046 loop=0.000 (964s)
+[167/175] n=  -1 siamese  lam=0.0    seed=1 | pair_rho=+0.096 seq_rho=+0.117 loop=0.000 (982s)
+[168/175] n=  -1 siamese  lam=0.0    seed=2 | pair_rho=+0.085 seq_rho=+0.085 loop=0.000 (1014s)
+[169/175] n=  -1 siamese  lam=0.0    seed=3 | pair_rho=+0.180 seq_rho=+0.182 loop=0.000 (1022s)
+[170/175] n=  -1 siamese  lam=0.0    seed=4 | pair_rho=+0.157 seq_rho=+0.199 loop=0.000 (1031s)
+[171/175] n=  -1 freeform lam=0.0    seed=0 | pair_rho=+0.033 seq_rho=+0.094 loop=19.633 (1037s)
+[172/175] n=  -1 freeform lam=0.0    seed=1 | pair_rho=+0.206 seq_rho=+0.218 loop=12.691 (1042s)
+[173/175] n=  -1 freeform lam=0.0    seed=2 | pair_rho=+0.146 seq_rho=+0.275 loop=12.384 (1049s)
+[174/175] n=  -1 freeform lam=0.0    seed=3 | pair_rho=+0.148 seq_rho=+0.197 loop=19.348 (1055s)
+[175/175] n=  -1 freeform lam=0.0    seed=4 | pair_rho=+0.132 seq_rho=+0.144 loop=17.952 (1061s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=16
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=32
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=64
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=128
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:35: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "seq_spearman": float(spearmanr(pred_seq[te], y[te]).statistic),
+/home/hailemicaelyimer/Pictures/sdl/src/baselines.py:38: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  "pair_spearman": float(spearmanr(d_pred, d_true).statistic),
+baselines done for n=-1
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/sweep_real_spot_to_block.csv  (250 runs, 1063s total)
+ALLDONE

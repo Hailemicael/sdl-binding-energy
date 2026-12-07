@@ -1,0 +1,34 @@
+stage=skempi encoder=gru arch=antisym lam=0.0 seed=1
+  train 3096 (labelled 3096) val 417 test 1179  pairs 60000
+  GRU parameters: 1.23M (ESM-2 35M for reference)
+  ep0 sup=6.133 con=0.000 val_group_rho=+0.068 (41s)
+  ep1 sup=3.991 con=0.000 val_group_rho=-0.006 (81s)
+  ep2 sup=2.862 con=0.000 val_group_rho=-0.012 (122s)
+  ep3 sup=1.665 con=0.000 val_group_rho=+0.126 (162s)
+  ep4 sup=1.284 con=0.000 val_group_rho=+0.084 (203s)
+  ep5 sup=1.046 con=0.000 val_group_rho=+0.078 (243s)
+  ep6 sup=0.870 con=0.000 val_group_rho=+0.049 (284s)
+  ep7 sup=0.655 con=0.000 val_group_rho=+0.122 (324s)
+  ep8 sup=0.604 con=0.000 val_group_rho=+0.157 (364s)
+  ep9 sup=0.510 con=0.000 val_group_rho=+0.174 (405s)
+  ep10 sup=0.402 con=0.000 val_group_rho=+0.120 (445s)
+  ep11 sup=0.348 con=0.000 val_group_rho=+0.146 (486s)
+  ep12 sup=0.301 con=0.000 val_group_rho=+0.137 (526s)
+  ep13 sup=0.250 con=0.000 val_group_rho=+0.110 (567s)
+  ep14 sup=0.225 con=0.000 val_group_rho=+0.129 (607s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines_seq.py:248: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=dev)["model"])
+  early stop at ep14 (best ep9)
+
+TEST {
+  "test_pair_spearman": 0.5333302127554629,
+  "test_pair_rmse": 1.931326387652162,
+  "test_pair_mae": 1.3236966747441692,
+  "test_group_spearman_mean": 0.11479974697031248,
+  "test_group_spearman_median": 0.07142857142857144,
+  "test_n_groups_scored": 21,
+  "test_loop_violation": 0.23703035712242126,
+  "test_pred_sd": 2.4622199535369873,
+  "test_norm_loop_violation": 0.09626693049169972
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_gru_antisym_lam0.0_all_seed1.json  (10.5 min)

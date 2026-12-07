@@ -1,0 +1,23 @@
+stage=hbd2 esm=facebook/esm2_t12_35M_UR50D arch=antisym lam=0.0 seed=1
+  rows 281  groups 1  train 183 (labelled 183) val 42 test 56
+  pairs train 16653 val 861 test 1540  triples 40000
+  ep0 sup=265.915 con=0.000 val_group_rho=+0.306 val_pair_rho=+0.306 (5s)
+  ep1 sup=170.780 con=0.000 val_group_rho=+0.031 val_pair_rho=+0.031 (10s)
+  ep2 sup=91.779 con=0.000 val_group_rho=+0.013 val_pair_rho=+0.013 (14s)
+  ep3 sup=47.395 con=0.000 val_group_rho=-0.051 val_pair_rho=-0.051 (18s)
+  early stop at ep3 (best ep0)
+/home/hailemicaelyimer/Pictures/sdl/src/finetune.py:400: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(out_dir, f"best_{tag}.pt"), map_location=dev)
+
+TEST {
+  "test_pair_spearman": 0.13079947037967524,
+  "test_pair_rmse": 17.63695139042578,
+  "test_pair_mae": 14.072617428329083,
+  "test_group_spearman_mean": 0.13079947037967524,
+  "test_group_spearman_median": 0.13079947037967524,
+  "test_n_groups_scored": 1,
+  "test_loop_violation": 2.0386428833007812,
+  "test_pred_sd": 5.345987796783447,
+  "test_norm_loop_violation": 0.38134072893458226
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_hbd2_direct/result_antisym_lam0.0_all_seed1.json  (0.3 min)

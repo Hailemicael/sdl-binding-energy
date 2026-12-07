@@ -1,0 +1,20 @@
+target=hbd2 seed=2 k=8
+meta-train tasks: 73 complexes  (of 100 train / 23 val / 31 test)
+reptile: 400 iters x 50 inner steps (inner lr 0.001, meta lr 0.1)
+paired fine-tuned init: best_antisym_lam0.0_k8_seed2.pt
+  meta iter 0/400  (7s)
+  meta iter 100/400  (468s)
+  meta iter 200/400  (928s)
+  meta iter 300/400  (1388s)
+meta-training done (1841s)
+eval tasks: 1
+  meta       n=  1  pooled rho = +0.133 +- 0.000   support loss 412.93 -> 61.32
+  meta_noad  n=  1  pooled rho = -0.120 +- 0.000
+  ft         n=  1  pooled rho = +0.085 +- 0.000   support loss 417.01 -> 78.24
+  ft_noad    n=  1  pooled rho = +0.095 +- 0.000
+
+meta - ft (paired over 1 tasks): +0.048  improved 1/1
+adaptation gain for meta (1 tasks): +0.253  improved 1/1
+adaptation gain for ft (1 tasks): -0.010  improved 0/1
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/meta_hbd2/result_k8_seed2.json  (1844.7s)

@@ -1,0 +1,84 @@
+{
+  "args": {
+    "target": "hbd2",
+    "esm": "facebook/esm2_t12_35M_UR50D",
+    "seed": 1,
+    "labels_per_group": 3,
+    "meta_iters": 400,
+    "meta_lr": 0.1,
+    "inner_steps": 50,
+    "inner_lr": 0.001,
+    "inner_batch": 8,
+    "inner_opt": "adam",
+    "inner_head_only": true,
+    "eval_pairs": 400,
+    "freeze_layers": 4,
+    "max_len": 300,
+    "min_group": 6,
+    "eval_split": "test",
+    "arms": "",
+    "ft_ckpt": "",
+    "out": "",
+    "device": "cuda"
+  },
+  "result": {
+    "meta": {
+      "n_tasks": 1,
+      "pooled_mean": 0.2506003787523672,
+      "pooled_sd": 0.0,
+      "per_task_mean": 0.2506003787523672,
+      "pooled": [
+        0.2506003787523672
+      ],
+      "support_loss": {
+        "first": 510.5177917480469,
+        "last": 42.78940963745117
+      }
+    },
+    "meta_noad": {
+      "n_tasks": 1,
+      "pooled_mean": 0.21673522959518499,
+      "pooled_sd": 0.0,
+      "per_task_mean": 0.21673522959518499,
+      "pooled": [
+        0.21673522959518499
+      ]
+    },
+    "ft": {
+      "n_tasks": 1,
+      "pooled_mean": 0.22970956068475423,
+      "pooled_sd": 0.0,
+      "per_task_mean": 0.22970956068475423,
+      "pooled": [
+        0.22970956068475423
+      ],
+      "support_loss": {
+        "first": 506.068603515625,
+        "last": 36.185394287109375
+      }
+    },
+    "ft_noad": {
+      "n_tasks": 1,
+      "pooled_mean": 0.2507031293945587,
+      "pooled_sd": 0.0,
+      "per_task_mean": 0.2507031293945587,
+      "pooled": [
+        0.2507031293945587
+      ]
+    },
+    "meta_minus_ft": {
+      "mean": 0.02089081806761295,
+      "improved": 1,
+      "n": 1
+    },
+    "adaptation_gain_meta": {
+      "mean": 0.033865149157182195,
+      "improved": 1
+    },
+    "adaptation_gain_ft": {
+      "mean": -0.020993568709804455,
+      "improved": 0
+    }
+  },
+  "seconds": 970.1
+}

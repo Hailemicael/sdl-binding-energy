@@ -1,0 +1,43 @@
+  seed 0 done
+  seed 1 done
+  seed 2 done
+  seed 3 done
+  seed 4 done
+  seed 5 done
+  seed 6 done
+  seed 7 done
+  seed 8 done
+  seed 9 done
+
+label-efficiency (pair rho, mean ± sd over seeds)
+  n                    random        gp_uncertainty             diversity     extreme_magnitude
+  20           +0.085 ± 0.098        +0.085 ± 0.098        +0.085 ± 0.098        +0.085 ± 0.098
+  40           +0.045 ± 0.104        +0.057 ± 0.090        +0.077 ± 0.094        +0.106 ± 0.071
+  60           +0.117 ± 0.086        +0.076 ± 0.079        +0.128 ± 0.109        +0.135 ± 0.078
+  80           +0.086 ± 0.052        +0.080 ± 0.128        +0.132 ± 0.074        +0.132 ± 0.080
+  100          +0.110 ± 0.083        +0.141 ± 0.112        +0.144 ± 0.080        +0.148 ± 0.076
+  120          +0.097 ± 0.081        +0.128 ± 0.077        +0.163 ± 0.081        +0.164 ± 0.071
+  140          +0.112 ± 0.109        +0.121 ± 0.110        +0.140 ± 0.069        +0.149 ± 0.087
+  160          +0.088 ± 0.109        +0.109 ± 0.109        +0.111 ± 0.076        +0.120 ± 0.114
+  180          +0.129 ± 0.140        +0.130 ± 0.089        +0.148 ± 0.094        +0.112 ± 0.147
+
+top 15 to re-simulate (large unexplained residual × expected noise, single-run):
+  id      sequence  energy  oof_pred  residual_sd  n_runs  frame_sd  priority
+S103 VFCPRRYFQIGTC  -59.94    -21.28        -3.22     1.0      8.48      8.06
+S075 VFCPRLYKQIGTC  -57.92    -20.46        -3.12     1.0      6.93      7.57
+S244 VFKPRRYKQIGTC  -53.66    -20.03        -2.81     1.0      6.96      6.34
+S184 VFCPRRYKQIYTC  -52.40    -20.78        -2.64     1.0     11.63      5.83
+S222 VFCPWRYKQIGTC  -50.29    -19.85        -2.54     1.0      8.79      5.41
+S237 VFIPRRYKQIGTC  -48.84    -20.85        -2.34     1.0      9.74      4.84
+S146 VFCPRRYKQIGRC  -45.74    -20.72        -2.09     1.0      6.08      4.08
+S156 VFCPRRYKQIGTK  -45.04    -20.46        -2.05     1.0      9.19      3.95
+S072 VFCPRHYKQIGTC  -44.77    -21.31        -1.96     1.0      7.53      3.75
+S105 VFCPRRYHQIGTC  -44.18    -21.68        -1.88     1.0      8.23      3.55
+S114 VFCPRRYKIIGTC  -42.24    -21.02        -1.77     1.0      6.98      3.22
+B242 VFKPRLLKQIYTK  -41.48    -20.72        -1.73     1.0      9.26      3.10
+S189 VFCPRRYKQPGTC  -40.96    -20.00        -1.75     1.0      5.70      3.09
+S089 VFCPRRLKQIGTC  -41.72    -21.36        -1.70     1.0      5.69      3.06
+B246 VFKPWHYKQIGRK  -40.67    -21.02        -1.64     1.0      5.24      2.88
+
+flag vs real replicate disagreement (19 replicated peptides): rho -0.27 p=0.27
+wrote /home/hailemicaelyimer/Pictures/sdl/results/lastchance/al.json

@@ -1,0 +1,106 @@
+\begin{thebibliography}{10}\itemsep=-1pt
+
+\bibitem{benevenuta2021antisymmetry}
+S.~Benevenuta, C.~Pancotti, P.~Fariselli, G.~Birolo, and T.~Sanavia.
+\newblock On the behaviour of machine learning algorithms when facing the
+  antisymmetry property of protein stability predictors.
+\newblock {\em International Journal of Molecular Sciences}, 22(19):10596,
+  2021.
+
+\bibitem{finn2017maml}
+C.~Finn, P.~Abbeel, and S.~Levine.
+\newblock Model-agnostic meta-learning for fast adaptation of deep networks.
+\newblock In {\em ICML}, 2017.
+
+\bibitem{frenay2014noise}
+B.~Fr{\'e}nay and M.~Verleysen.
+\newblock Classification in the presence of label noise: a survey.
+\newblock {\em IEEE Transactions on Neural Networks and Learning Systems},
+  25(5):845--869, 2014.
+
+\bibitem{genheden2015mmgbsa}
+S.~Genheden and U.~Ryde.
+\newblock The {MM/PBSA} and {MM/GBSA} methods to estimate ligand-binding
+  affinities.
+\newblock {\em Expert Opinion on Drug Discovery}, 10(5):449--461, 2015.
+
+\bibitem{hu2022lora}
+E.~J. Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and
+  W.~Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In {\em ICLR}, 2022.
+
+\bibitem{huber1964robust}
+P.~J. Huber.
+\newblock Robust estimation of a location parameter.
+\newblock {\em Annals of Mathematical Statistics}, 35(1):73--101, 1964.
+
+\bibitem{jankauskaite2019skempi}
+J.~Jankauskait{\.e}, B.~Jim{\'e}nez-Garc{\'\i}a, J.~Dapk{\=u}nas,
+  J.~Fern{\'a}ndez-Recio, and I.~H. Moal.
+\newblock {SKEMPI} 2.0: an updated benchmark of changes in protein--protein
+  binding energy, kinetics and thermodynamics upon mutation.
+\newblock {\em Bioinformatics}, 35(3):462--469, 2019.
+
+\bibitem{kennedy2001mf}
+M.~C. Kennedy and A.~O'Hagan.
+\newblock Predicting the output from a complex computer code when fast
+  approximations are available.
+\newblock {\em Biometrika}, 88(1):1--13, 2001.
+
+\bibitem{lin2023esm2}
+Z.~Lin, H.~Akin, R.~Rao, B.~Hie, Z.~Zhu, W.~Lu, et~al.
+\newblock Evolutionary-scale prediction of atomic-level protein structure with
+  a language model.
+\newblock {\em Science}, 379(6637):1123--1130, 2023.
+
+\bibitem{meier2021zeroshot}
+J.~Meier, R.~Rao, R.~Verkuil, J.~Liu, T.~Sercu, and A.~Rives.
+\newblock Language models enable zero-shot prediction of the effects of
+  mutations on protein function.
+\newblock In {\em NeurIPS}, 2021.
+
+\bibitem{nichol2018reptile}
+A.~Nichol, J.~Achiam, and J.~Schulman.
+\newblock On first-order meta-learning algorithms.
+\newblock {\em arXiv preprint arXiv:1803.02999}, 2018.
+
+\bibitem{paszke2019pytorch}
+A.~Paszke et~al.
+\newblock {PyTorch}: an imperative style, high-performance deep learning
+  library.
+\newblock In {\em NeurIPS}, 2019.
+
+\bibitem{pedregosa2011sklearn}
+F.~Pedregosa et~al.
+\newblock Scikit-learn: machine learning in {Python}.
+\newblock {\em Journal of Machine Learning Research}, 12:2825--2830, 2011.
+
+\bibitem{rasmussen2006gp}
+C.~E. Rasmussen and C.~K.~I. Williams.
+\newblock {\em Gaussian Processes for Machine Learning}.
+\newblock MIT Press, 2006.
+
+\bibitem{rives2021esm1b}
+A.~Rives et~al.
+\newblock Biological structure and function emerge from scaling unsupervised
+  learning to 250 million protein sequences.
+\newblock {\em Proceedings of the National Academy of Sciences},
+  118(15):e2016239118, 2021.
+
+\bibitem{settles2009al}
+B.~Settles.
+\newblock Active learning literature survey.
+\newblock Technical Report 1648, University of Wisconsin--Madison, 2009.
+
+\bibitem{spearman1904}
+C.~Spearman.
+\newblock The proof and measurement of association between two things.
+\newblock {\em American Journal of Psychology}, 15(1):72--101, 1904.
+
+\bibitem{wolf2020transformers}
+T.~Wolf et~al.
+\newblock Transformers: state-of-the-art natural language processing.
+\newblock In {\em EMNLP: System Demonstrations}, 2020.
+
+\end{thebibliography}

@@ -1,0 +1,22 @@
+seed=1 k=8 split=test  encoder=best_antisym_lam0.0_k8_seed1.pt  Z=(4692, 480)  (29s)
+  meta iter 0/500  query loss 4.892  (30s)
+  meta iter 100/500  query loss 2.805  (45s)
+  meta iter 200/500  query loss 2.255  (60s)
+  meta iter 300/500  query loss 2.242  (75s)
+  meta iter 400/500  query loss 2.376  (90s)
+eval tasks: 22
+  ft_noad       n= 20  rho = +0.155 +- 0.335
+  ft            n= 20  rho = +0.222 +- 0.310  support 6.43 -> 1.15
+  ft_sgd        n= 20  rho = +0.115 +- 0.347  support 4.52 -> 3.27
+  maml_noad     n= 20  rho = +0.153 +- 0.348
+  maml          n= 20  rho = +0.154 +- 0.331  support 6.20 -> 2.68
+  reptile_noad  n= 20  rho = +0.205 +- 0.350
+  reptile       n= 20  rho = +0.294 +- 0.289  support 6.65 -> 0.97
+
+  maml_minus_ft_sgd          +0.040  improved 13/20
+  maml_minus_ft              -0.068  improved 10/20
+  maml_gain_from_adapting    +0.001  improved 13/20
+  ft_sgd_gain_from_adapting  -0.040  improved 10/20
+  maml_minus_reptile         -0.139  improved 4/20
+
+wrote /home/hailemicaelyimer/Pictures/sdl/results/maml_skempi/result_test_k8_seed1.json  (111s)

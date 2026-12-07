@@ -1,0 +1,37 @@
+stage=skempi encoder=lstm arch=antisym lam=0.0 seed=2
+  train 3226 (labelled 785) val 694 test 772  pairs 2699
+  LSTM parameters: 1.55M (ESM-2 35M for reference)
+  ep0 sup=3.527 con=0.000 val_group_rho=+0.105 (57s)
+  ep1 sup=2.562 con=0.000 val_group_rho=+0.037 (113s)
+  ep2 sup=1.304 con=0.000 val_group_rho=+0.168 (169s)
+  ep3 sup=0.630 con=0.000 val_group_rho=+0.166 (225s)
+  ep4 sup=0.308 con=0.000 val_group_rho=+0.176 (282s)
+  ep5 sup=0.179 con=0.000 val_group_rho=+0.168 (338s)
+  ep6 sup=0.112 con=0.000 val_group_rho=+0.166 (394s)
+  ep7 sup=0.073 con=0.000 val_group_rho=+0.141 (450s)
+  ep8 sup=0.057 con=0.000 val_group_rho=+0.182 (506s)
+  ep9 sup=0.043 con=0.000 val_group_rho=+0.156 (562s)
+  ep10 sup=0.037 con=0.000 val_group_rho=+0.140 (619s)
+  ep11 sup=0.031 con=0.000 val_group_rho=+0.164 (675s)
+  ep12 sup=0.027 con=0.000 val_group_rho=+0.192 (731s)
+  ep13 sup=0.022 con=0.000 val_group_rho=+0.179 (787s)
+  ep14 sup=0.020 con=0.000 val_group_rho=+0.188 (844s)
+  ep15 sup=0.017 con=0.000 val_group_rho=+0.183 (900s)
+  ep16 sup=0.016 con=0.000 val_group_rho=+0.184 (956s)
+  ep17 sup=0.014 con=0.000 val_group_rho=+0.183 (1012s)
+/home/hailemicaelyimer/Pictures/sdl/src/baselines_seq.py:248: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(ckpt, map_location=dev)["model"])
+  early stop at ep17 (best ep12)
+
+TEST {
+  "test_pair_spearman": 0.4859107340259426,
+  "test_pair_rmse": 3.266826959816006,
+  "test_pair_mae": 2.546672903447004,
+  "test_group_spearman_mean": 0.3251239642712298,
+  "test_group_spearman_median": 0.3214533212251979,
+  "test_n_groups_scored": 24,
+  "test_loop_violation": 0.0952288806438446,
+  "test_pred_sd": 2.1324362754821777,
+  "test_norm_loop_violation": 0.04465731601865188
+}
+wrote /home/hailemicaelyimer/Pictures/sdl/results/ft_skempi/result_lstm_antisym_lam0.0_k8_seed2.json  (17.4 min)
