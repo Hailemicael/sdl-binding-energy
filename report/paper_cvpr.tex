@@ -189,7 +189,7 @@ over all test pairs pooled over the test complexes (averaged per complex in the
 meta-learning tables).
 \item \textbf{MAE and RMSE.} $\frac1n\sum_i|\hat y_i-y_i|$ and $\sqrt{\frac1n\sum_i(\hat y_i-y_i)^2}$
 in kcal/mol, on pair differences (SKEMPI) and on energies (hBD-2, against the
-``predict the training mean'' baseline); MAE is in Table~\ref{tab:mae}.
+``predict the training mean'' baseline); MAE is in Tables~\ref{tab:mae} and~\ref{tab:hmae}.
 \item \textbf{Out-of-fold $\rho$.} Repeated five-fold Spearman on hBD-2, with a bootstrap 95\% interval.
 \end{itemize}
 We give mean $\pm$ SD over seeds and use paired Wilcoxon signed-rank tests, with each
@@ -374,8 +374,8 @@ Every method reaches $\rho\approx0.1$ on hBD-2 (Table~\ref{tab:app},
 Fig.~\ref{fig:results}). The natural guess is that 281 peptides is too few. The control
 says otherwise: SKEMPI cut to 183 labels gives $0.27$ for the GP and LoRA, three
 times as much. Data size matters on clean data (Fig.~\ref{fig:curve}), but it is not the
-main limit here. In RMSE terms, predicting the training mean gives $12.4$ kcal/mol on
-hBD-2 and ridge gives $12.6$, so no model beats a constant. Five-fold out-of-fold
+main limit here. Predicting the training mean gives MAE $9.8$ and RMSE $12.4$ kcal/mol on
+hBD-2, and ridge gives $9.9$ and $12.6$ (Table~\ref{tab:hmae}), so no model beats a constant. Five-fold out-of-fold
 $\rho$ over all 281 peptides lies between $-0.09$ and $+0.10$. Transfer from SKEMPI is no
 better than starting from ESM-2 ($0.05$ against $0.10$).
 
@@ -555,6 +555,26 @@ $\sigma_{\rm between}=12.01$. $R=1$ is the present data.}\label{tab:ceiling}
 \end{table}
 
 \subsection{Gaussian process and ridge on hBD-2}
+
+\begin{table}[H]
+\caption{hBD-2 error in kcal/mol (lower is better), mean $\pm$ SD. ``Pair'' is the error on
+predicted versus true energy differences over 8{,}000 test pairs; ``sequence'' is the error
+on the 56 test energies. Frozen-embedding rows: 10 splits; fine-tuned rows: 3 seeds, pair
+error only. Predicting the training mean (a difference of zero) is not beaten by any model.}
+\label{tab:hmae}
+\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& Pair MAE & Pair RMSE & Seq. MAE & Seq. RMSE\\
+\midrule
+Training mean & $\mathbf{14.00}\pm.97$ & $\mathbf{17.58}\pm1.29$ & $\mathbf{9.78}\pm.67$ & $\mathbf{12.40}\pm.87$\\
+Ridge & $14.33\pm.96$ & $17.94\pm1.25$ & $9.94\pm.65$ & $12.64\pm.83$\\
+GP (learned noise) & $14.01\pm.99$ & $17.58\pm1.29$ & $9.79\pm.68$ & $12.40\pm.87$\\
+Fine-tuned ESM-2 & $14.60\pm1.03$ & $18.07\pm1.10$ & -- & --\\
+Two-stage transfer & $14.90\pm1.53$ & $18.43\pm1.91$ & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{table}[H]
 \caption{Frozen-embedding models on hBD-2. Pair $\rho$ and RMSE (kcal/mol) over 10 splits

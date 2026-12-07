@@ -236,7 +236,7 @@ gf = s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.6)
 style_chart(ch); color_series(ch, [CORAL, TEAL, "9AA8B5"]); ch.plots[0].gap_width = 60
 ch.plots[0].has_data_labels = True; dl = ch.plots[0].data_labels; dl.number_format = '0.00'; dl.number_format_is_linked = False; dl.font.size = Pt(13); dl.position = XL_LABEL_POSITION.OUTSIDE_END
 ch.value_axis.maximum_scale = 0.55; ch.value_axis.minimum_scale = 0; grid(ch.value_axis)
-stat(s, 9.3, 1.9, 3.5, "≈ 0.1", "every method on hBD-2, no better than predicting the mean (RMSE 12.4 vs 12.6)", color=CORAL, big_size=48)
+stat(s, 9.3, 1.9, 3.5, "≈ 0.1", "every method on hBD-2, no better than predicting the mean (MAE 9.8 vs 9.9 kcal/mol)", color=CORAL, big_size=48)
 stat(s, 9.3, 4.2, 3.5, "0.27", "SKEMPI with the same 183 labels: size is not the main problem", color=TEAL, big_size=48)
 
 # ---------------------------------------------------------------- 12 noise ceiling
