@@ -1,6 +1,6 @@
-# Learning Binding-Energy Changes from Few Labels
+# Few-Label Binding-Energy Prediction with Protein Language Models
 
-A SKEMPI study and a SARS-CoV-2 peptide application.
+From SKEMPI to SARS-CoV-2 peptides.
 Statistical Deep Learning course project, Department of Applied Engineering
 Technology, North Carolina A&T State University.
 
